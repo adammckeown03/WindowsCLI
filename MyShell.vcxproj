@@ -128,7 +128,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="CommandExecutor.cpp" />
+    <ClCompile Include="src\core\CommandExecutor.cpp" />
     <ClCompile Include="src\commands\ClsCommand.cpp" />
     <ClCompile Include="src\commands\EchoCommand.cpp" />
     <ClCompile Include="src\commands\FileCommand.cpp" />
@@ -149,7 +149,7 @@
     <ClCompile Include="src\utils\ShellUtils.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="CommandExecutor.h" />
+    <ClInclude Include="src\core\CommandExecutor.h" />
     <ClInclude Include="src\commands\ClsCommand.h" />
     <ClInclude Include="src\commands\Command.h" />
     <ClInclude Include="src\commands\EchoCommand.h" />
@@ -172,7 +172,7 @@
   <ItemGroup>
     <None Include=".gitattributes" />
     <None Include="config\shell_config.yaml" />
-    <None Include="gitignore" />
+    <None Include=".gitignore" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

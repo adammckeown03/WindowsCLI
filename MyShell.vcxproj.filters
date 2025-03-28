@@ -98,7 +98,7 @@
     <ClCompile Include="src\commands\TypeCommand.cpp">
       <Filter>Source Files\src\commands</Filter>
     </ClCompile>
-    <ClCompile Include="CommandExecutor.cpp">
+    <ClCompile Include="src\core\CommandExecutor.cpp">
       <Filter>Source Files\src\core</Filter>
     </ClCompile>
   </ItemGroup>
@@ -157,13 +157,13 @@
     <ClInclude Include="src\utils\ShellUtils.h">
       <Filter>Header Files\src\utils</Filter>
     </ClInclude>
-    <ClInclude Include="CommandExecutor.h">
+    <ClInclude Include="src\core\CommandExecutor.h">
       <Filter>Header Files\src\core</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include=".gitattributes" />
-    <None Include="gitignore" />
+    <None Include=".gitignore" />
     <None Include="config\shell_config.yaml">
       <Filter>Config</Filter>
     </None>
