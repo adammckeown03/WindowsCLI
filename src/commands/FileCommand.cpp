@@ -5,7 +5,7 @@
 
 #include "FileCommand.h"
 
-bool FileCommand::fileExists(const std::string& path)
+bool FileCommand::fileExists(const std::string& path) const
 {
     if (!&path)
     {
@@ -15,7 +15,7 @@ bool FileCommand::fileExists(const std::string& path)
     return _file.good();
 }
 
-bool FileCommand::openFile(const std::string& path)
+bool FileCommand::openFile(const std::string& path) const
 {
     _file.open(path);
 

@@ -5,8 +5,8 @@ class ShellUtils
 {
 public:
 	void welcome();
-	std::string getCurrentTime();
-	std::string getCurrentDirectory();
+	static std::string getCurrentTime();
+	static std::string getCurrentDirectory();
 
 private:
 	ShellUtils() = delete;

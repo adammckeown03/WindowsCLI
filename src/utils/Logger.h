@@ -12,16 +12,18 @@ public:
 
     enum class LogLevel
     {
+        Debug,
         Info,
         Warning,
         Error
     };
 
-    static void log(LogLevel loglevel, std::string& message);
+    static void log(const LogLevel& loglevel, const std::string& message);
     static void startTestCase(const std::string& testCaseName);
 
 private:
-    static std::ofstream logFile;
+    static std::ofstream _logFile;
+    static std::string logLevelToString(const LogLevel level);
 };
 
 #endif
