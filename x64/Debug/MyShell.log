@@ -1,7 +1,0 @@
-﻿  FileCommand.cpp
-C:\Users\amckeown\source\repos\MyShell\FileCommand.cpp(42,19): error C2511: 'void FileCommand::openAndPrintPaged(const char *,int)': overloaded member function not found in 'FileCommand'
-      C:\Users\amckeown\source\repos\MyShell\FileCommand.h(6,7):
-      see declaration of 'FileCommand'
-  
-  ShellUtils.cpp
-  Generating Code...
