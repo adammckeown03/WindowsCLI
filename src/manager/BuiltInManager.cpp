@@ -5,7 +5,7 @@
 #include "EchoCommand.h"
 #include "ClsCommand.h"
 #include "PauseCommand.h"
-#include "RemCommand.h"
+#include "WhoamiCommand.h"
 #include "TypeCommand.h"
 #include "MoreCommand.h"
 #include "HelpCommand.h"
@@ -16,7 +16,7 @@ BuiltInManager::BuiltInManager()
     _builtins["echo"] = new EchoCommand();
     _builtins["cls"] = new ClsCommand();
     _builtins["pause"] = new PauseCommand();
-    //_builtins["rem"] = new RemCommand();
+    _builtins["whoami"] = new WhoamiCommand();
     //_builtins["type"] = new TypeCommand();
     //_builtins["more"] = new MoreCommand();
     _builtins["quit"] = new QuitCommand();

@@ -105,6 +105,7 @@
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <AdditionalIncludeDirectories>C:\Users\amckeown\source\repos\MyShell\src;C:\Users\amckeown\source\repos\MyShell\src\commands;C:\Users\amckeown\source\repos\MyShell\src\core;C:\Users\amckeown\source\repos\MyShell\src\manager;C:\Users\amckeown\source\repos\MyShell\src\utils</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -136,7 +137,7 @@
     <ClCompile Include="src\commands\MoreCommand.cpp" />
     <ClCompile Include="src\commands\PauseCommand.cpp" />
     <ClCompile Include="src\commands\QuitCommand.cpp" />
-    <ClCompile Include="src\commands\RemCommand.cpp" />
+    <ClCompile Include="src\commands\WhoamiCommand.cpp" />
     <ClCompile Include="src\commands\TypeCommand.cpp" />
     <ClCompile Include="src\core\CommandProcessor.cpp" />
     <ClCompile Include="src\core\ShellConfig.cpp" />
@@ -158,7 +159,7 @@
     <ClInclude Include="src\commands\MoreCommand.h" />
     <ClInclude Include="src\commands\PauseCommand.h" />
     <ClInclude Include="src\commands\QuitCommand.h" />
-    <ClInclude Include="src\commands\RemCommand.h" />
+    <ClInclude Include="src\commands\Whoamicommand.h" />
     <ClInclude Include="src\commands\TypeCommand.h" />
     <ClInclude Include="src\core\CommandProcessor.h" />
     <ClInclude Include="src\core\ShellConfig.h" />

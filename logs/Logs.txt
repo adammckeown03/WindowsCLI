@@ -1,29 +1,34 @@
-Mon Mar 31 13:35:13 2025 [INFO] | Log file opened successfully
-Mon Mar 31 13:35:13 2025 [DEBUG] | Clear Command created
-Mon Mar 31 13:35:13 2025 [DEBUG] | Echo Command Created
-Mon Mar 31 13:35:13 2025 [DEBUG] | Clear Command created
-Mon Mar 31 13:35:13 2025 [DEBUG] | Pause Command Created
-Mon Mar 31 13:35:13 2025 [DEBUG] | Quit Command Created
-Mon Mar 31 13:35:13 2025 [DEBUG] | Help Command created
-Mon Mar 31 13:35:13 2025 [DEBUG] | Built-in Manager created
-Mon Mar 31 13:35:13 2025 [Test] | This will not be displayed
-Mon Mar 31 13:35:13 2025 [DEBUG] | ClsCommand executed
-Mon Mar 31 13:35:13 2025 [Test] | This will be displayed
-Mon Mar 31 13:35:13 2025 [DEBUG] | Echo Command Created
-Mon Mar 31 13:35:13 2025 [DEBUG] | EchoCommand executed
-Mon Mar 31 13:35:13 2025 [DEBUG] | HelpCommand executed
-Mon Mar 31 13:35:13 2025 [DEBUG] | Pause Command Created
-Mon Mar 31 13:35:16 2025 [DEBUG] | PauseCommand executed
-Mon Mar 31 13:35:16 2025 [DEBUG] | Quit Command Created
-Mon Mar 31 13:35:16 2025 [DEBUG] | Quit Command Executed
-Mon Mar 31 13:35:16 2025 [DEBUG] | Quit Command Destroyed
-Mon Mar 31 13:35:16 2025 [DEBUG] | Pause Command Destroyed
-Mon Mar 31 13:35:16 2025 [DEBUG] | Echo Command Destroyed
-Mon Mar 31 13:35:16 2025 [DEBUG] | Clear Command Destroyed
-Mon Mar 31 13:35:16 2025 [DEBUG] | Echo Command Destroyed
-Mon Mar 31 13:35:16 2025 [DEBUG] | Help Command Destroyed
-Mon Mar 31 13:35:16 2025 [DEBUG] | Pause Command Destroyed
-Mon Mar 31 13:35:16 2025 [DEBUG] | Quit Command Destroyed
-Mon Mar 31 13:35:16 2025 [DEBUG] | Built-in Manager destroyed
-Mon Mar 31 13:35:16 2025 [DEBUG] | Clear Command Destroyed
-Mon Mar 31 13:35:16 2025 [INFO] | Log file closing
+Mon Mar 31 16:18:33 2025 [INFO] | Log file opened successfully
+Mon Mar 31 16:18:33 2025 [DEBUG] | Clear Command created
+Mon Mar 31 16:18:33 2025 [DEBUG] | Echo Command Created
+Mon Mar 31 16:18:33 2025 [DEBUG] | Clear Command created
+Mon Mar 31 16:18:33 2025 [DEBUG] | Pause Command Created
+Mon Mar 31 16:18:33 2025 [DEBUG] | WhoamiCommand Created
+Mon Mar 31 16:18:33 2025 [DEBUG] | Quit Command Created
+Mon Mar 31 16:18:33 2025 [DEBUG] | Help Command created
+Mon Mar 31 16:18:33 2025 [DEBUG] | Built-in Manager created
+Mon Mar 31 16:18:33 2025 [Test] | This will not be displayed
+Mon Mar 31 16:18:34 2025 [DEBUG] | ClsCommand executed
+Mon Mar 31 16:18:34 2025 [Test] | This will be displayed
+Mon Mar 31 16:18:34 2025 [DEBUG] | Echo Command Created
+Mon Mar 31 16:18:34 2025 [DEBUG] | EchoCommand executed
+Mon Mar 31 16:18:34 2025 [DEBUG] | HelpCommand executed
+Mon Mar 31 16:18:34 2025 [DEBUG] | Pause Command Created
+Mon Mar 31 16:18:40 2025 [DEBUG] | PauseCommand executed
+Mon Mar 31 16:18:40 2025 [DEBUG] | Quit Command Created
+Mon Mar 31 16:18:40 2025 [DEBUG] | Quit Command Executed
+Mon Mar 31 16:18:40 2025 [DEBUG] | WhoamiCommand Created
+Mon Mar 31 16:18:40 2025 [DEBUG] | WhoamiCommand executed
+Mon Mar 31 16:18:40 2025 [DEBUG] | WhoamiCommand Destroyed
+Mon Mar 31 16:18:40 2025 [DEBUG] | Quit Command Destroyed
+Mon Mar 31 16:18:40 2025 [DEBUG] | Pause Command Destroyed
+Mon Mar 31 16:18:40 2025 [DEBUG] | Echo Command Destroyed
+Mon Mar 31 16:18:40 2025 [DEBUG] | Clear Command Destroyed
+Mon Mar 31 16:18:40 2025 [DEBUG] | Echo Command Destroyed
+Mon Mar 31 16:18:40 2025 [DEBUG] | Help Command Destroyed
+Mon Mar 31 16:18:40 2025 [DEBUG] | Pause Command Destroyed
+Mon Mar 31 16:18:40 2025 [DEBUG] | Quit Command Destroyed
+Mon Mar 31 16:18:40 2025 [DEBUG] | WhoamiCommand Destroyed
+Mon Mar 31 16:18:40 2025 [DEBUG] | Built-in Manager destroyed
+Mon Mar 31 16:18:40 2025 [DEBUG] | Clear Command Destroyed
+Mon Mar 31 16:18:40 2025 [INFO] | Log file closing

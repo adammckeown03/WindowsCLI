@@ -1,3 +1,5 @@
+#define _CRT_SECURE_NO_WARNINGS
+
 #include <iostream>
 #include <fstream>
 #include <chrono>
@@ -5,6 +7,7 @@
 #include <string>
 #include <direct.h>
 #include <windows.h>
+#include <cstdlib> 
 
 #include "ShellUtils.h"
 
@@ -65,4 +68,10 @@ std::string ShellUtils::getCurrentDirectory()
         perror("getcwd error");
         return "";
     }
+}
+
+std::string ShellUtils::getUsername()
+{
+    const char* name = std::getenv("USERNAME");
+    return name ? std::string(name) : "Unknown";
 }

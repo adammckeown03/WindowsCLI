@@ -3,6 +3,7 @@
 #include "HelpCommand.h"
 #include "PauseCommand.h"
 #include "QuitCommand.h"
+#include "WhoamiCommand.h"
 #include "BuiltinManager.h"
 #include "Logger.h"
 
@@ -34,6 +35,10 @@ int main()
 	QuitCommand quit;
 	std::vector<std::string> args3 = { "quit" };
 	quit.execute(args3);
+
+	WhoamiCommand whoami;
+	std::vector<std::string> args4 = { "whoami" };
+	whoami.execute(args4);
 
 	return 0;
 }

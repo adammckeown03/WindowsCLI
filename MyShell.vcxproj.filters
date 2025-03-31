@@ -83,7 +83,7 @@
     <ClCompile Include="src\commands\QuitCommand.cpp">
       <Filter>Source Files\src\commands</Filter>
     </ClCompile>
-    <ClCompile Include="src\commands\RemCommand.cpp">
+    <ClCompile Include="src\commands\WhoamiCommand.cpp">
       <Filter>Source Files\src\commands</Filter>
     </ClCompile>
     <ClCompile Include="src\core\ShellConfig.cpp">
@@ -142,7 +142,7 @@
     <ClInclude Include="src\commands\QuitCommand.h">
       <Filter>Header Files\src\commands</Filter>
     </ClInclude>
-    <ClInclude Include="src\commands\RemCommand.h">
+    <ClInclude Include="src\commands\Whoamicommand.h">
       <Filter>Header Files\src\commands</Filter>
     </ClInclude>
     <ClInclude Include="src\core\ShellEngine.h">
