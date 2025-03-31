@@ -22,5 +22,5 @@ void EchoCommand::execute(const std::vector<std::string>& args)
     }
     std::cout << std::endl;
 
-    Logger::log(Logger::LogLevel::Debug, "EchoCommand executed");
+    Logger::log(Logger::LogLevel::Debug, "Echo Command Executed");
 }

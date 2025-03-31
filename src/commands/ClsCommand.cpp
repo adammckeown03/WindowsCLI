@@ -4,9 +4,9 @@
 #include "Logger.h"
 
 ClsCommand::ClsCommand() : 
-    Command("cls", "Clears the consoles screen")
+    Command("cls", "clears the consoles screen")
 {
-    Logger::log(Logger::LogLevel::Debug, "Clear Command created");
+    Logger::log(Logger::LogLevel::Debug, "Clear Command Created");
 }
 
 ClsCommand::~ClsCommand()
@@ -21,5 +21,5 @@ void ClsCommand::execute(const std::vector<std::string>& args)
 #else
     system("clear");
 #endif
-    Logger::log(Logger::LogLevel::Debug, "ClsCommand executed");
+    Logger::log(Logger::LogLevel::Debug, "Cls Command Executed");
 }

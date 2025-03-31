@@ -7,7 +7,7 @@ class MoreCommand : public FileCommand
 {
 public:
     MoreCommand();
-    ~MoreCommand() override = default;
+    ~MoreCommand() override;
 
     void execute(const std::vector<std::string>& args) override;
 };

@@ -5,10 +5,10 @@
 #include "Logger.h"
 
 HelpCommand::HelpCommand(BuiltInManager& manager) : 
-    Command("help", "Displays all available built-in commands"),
+    Command("help", "displays all available built-in commands"),
     _builtInManager(manager)
 {
-    Logger::log(Logger::LogLevel::Debug, "Help Command created");
+    Logger::log(Logger::LogLevel::Debug, "Help Command Created");
 }
 
 HelpCommand::~HelpCommand()
@@ -27,9 +27,9 @@ void HelpCommand::execute(const std::vector<std::string>& args)
         std::cout << "\nNAME\n";
         std::cout << "    " << cmd->getName() << "\n\n";
 
-        std::cout << "SYNOPSIS\n";
+        std::cout << "DESCRIPTION\n";
         std::cout << "    " << cmd->getDescription() << "\n";
     }
 
-    Logger::log(Logger::LogLevel::Debug, "HelpCommand executed");
+    Logger::log(Logger::LogLevel::Debug, "Help Command Executed");
 }

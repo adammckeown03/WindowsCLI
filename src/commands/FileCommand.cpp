@@ -59,7 +59,6 @@ void FileCommand::printPaged(const std::string& path, size_t _maxLines)
         {
             std::cout << "-- More -- (press Enter to continue)" << std::flush;
             
-            // Waits for user input
             std::cin.get();
         }
     }

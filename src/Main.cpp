@@ -4,6 +4,8 @@
 #include "PauseCommand.h"
 #include "QuitCommand.h"
 #include "WhoamiCommand.h"
+#include "MoreCommand.h"
+#include "TypeCommand.h"
 #include "BuiltinManager.h"
 #include "Logger.h"
 
@@ -39,6 +41,14 @@ int main()
 	WhoamiCommand whoami;
 	std::vector<std::string> args4 = { "whoami" };
 	whoami.execute(args4);
+
+	MoreCommand more;
+	std::vector<std::string> args5 = { "more", "logs/Logs.txt"};
+	more.execute(args5);
+
+	TypeCommand type;
+	std::vector<std::string> args6 = { "type", "logs/Logs.txt" };
+	type.execute(args6);
 
 	return 0;
 }

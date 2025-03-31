@@ -17,12 +17,12 @@ BuiltInManager::BuiltInManager()
     _builtins["cls"] = new ClsCommand();
     _builtins["pause"] = new PauseCommand();
     _builtins["whoami"] = new WhoamiCommand();
-    //_builtins["type"] = new TypeCommand();
-    //_builtins["more"] = new MoreCommand();
+    _builtins["type"] = new TypeCommand();
+    _builtins["more"] = new MoreCommand();
     _builtins["quit"] = new QuitCommand();
     _builtins["help"] = new HelpCommand(*this);
 
-    Logger::log(Logger::LogLevel::Debug, "Built-in Manager created");
+    Logger::log(Logger::LogLevel::Debug, "Built-in Manager Created");
 }
 
 BuiltInManager::~BuiltInManager()
@@ -31,7 +31,7 @@ BuiltInManager::~BuiltInManager()
     {
         delete pair.second;
     }
-    Logger::log(Logger::LogLevel::Debug, "Built-in Manager destroyed");
+    Logger::log(Logger::LogLevel::Debug, "Built-in Manager Destroyed");
 }
 
 Command* BuiltInManager::getBuiltIn(const std::string& name) const
