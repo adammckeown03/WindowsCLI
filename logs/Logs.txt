@@ -1,7 +1,10 @@
-Mon Mar 31 11:02:56 2025 [INFO] | Log file opened successfully
-Mon Mar 31 11:02:56 2025 [DEBUG] | Clear Command created
-Mon Mar 31 11:02:56 2025 [Test] | This will not be displayed
-Mon Mar 31 11:02:56 2025 [DEBUG] | ClsCommand executed
-Mon Mar 31 11:02:56 2025 [Test] | This will be displayed
-Mon Mar 31 11:02:56 2025 [DEBUG] | Clear Command Destroyed
-Mon Mar 31 11:02:56 2025 [INFO] | Log file closing
+Mon Mar 31 11:23:23 2025 [INFO] | Log file opened successfully
+Mon Mar 31 11:23:23 2025 [DEBUG] | Clear Command created
+Mon Mar 31 11:23:23 2025 [Test] | This will not be displayed
+Mon Mar 31 11:23:23 2025 [DEBUG] | ClsCommand executed
+Mon Mar 31 11:23:23 2025 [Test] | This will be displayed
+Mon Mar 31 11:23:23 2025 [DEBUG] | Echo Command Created
+Mon Mar 31 11:23:23 2025 [DEBUG] | EchoCommand executed
+Mon Mar 31 11:23:23 2025 [DEBUG] | Echo Command Destroyed
+Mon Mar 31 11:23:23 2025 [DEBUG] | Clear Command Destroyed
+Mon Mar 31 11:23:23 2025 [INFO] | Log file closing

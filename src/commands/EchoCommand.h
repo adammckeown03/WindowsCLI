@@ -7,7 +7,7 @@ class EchoCommand : public Command
 {
 public:
     EchoCommand();
-    ~EchoCommand() override = default;
+    ~EchoCommand() override;
 
     void execute(const std::vector<std::string>& args) override;
 };
