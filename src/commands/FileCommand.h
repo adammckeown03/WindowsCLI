@@ -13,13 +13,16 @@ public:
 
 protected:
     bool fileExists(const std::string& path) const;
-    bool openFile(const std::string& path) const;
+    bool openFile(const std::string& path);
     void closeFile();
 
     void printFile(const std::string& path);
-    void printPaged(const std::string& path, int linesPerPage = 20);
+    void printPaged(const std::string& path, size_t _maxlines);
 
-    std::ifstream _file;
+    std::ifstream _file;        // File
+    std::string _line;          // Line of File
+    size_t _lineCount = 0;      // Number of Lines Counter
+    size_t _maxLines = 20;
 };
 
 #endif

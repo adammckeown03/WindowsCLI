@@ -15,7 +15,7 @@ bool FileCommand::fileExists(const std::string& path) const
     return _file.good();
 }
 
-bool FileCommand::openFile(const std::string& path) const
+bool FileCommand::openFile(const std::string& path)
 {
     _file.open(path);
 
@@ -39,15 +39,34 @@ void FileCommand::printFile(const std::string& path)
 {
     openFile(path);
 
-    std::string line;
-    while (std::getline(inputfile, line))
+    while (std::getline(_file, _line))
     {
-        std::cout << line << std::endl;
+        std::cout << _line << std::endl;
     }
     closeFile();
 }
 
-void FileCommand::printPaged(const std::string& path, int linesPerPage = 20)
+void FileCommand::printPaged(const std::string& path, size_t _maxLines)
 {
+    openFile(path);
 
+    while (std::getline(_file, _line))
+    {
+        std::cout << _line << std::endl;
+        _lineCount++;
+
+        if (_lineCount % _maxLines == 0)
+        {
+            std::cout << "-- More -- (press Enter to continue)" << std::flush;
+            
+            // Waits for user input
+            std::cin.get();
+        }
+    }
+
+    if (_lineCount == 0)
+    {
+        std::cout << "File is empty or unreadable" << std::endl;
+    }
+    closeFile();
 }

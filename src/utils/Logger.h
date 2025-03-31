@@ -15,7 +15,8 @@ public:
         Debug,
         Info,
         Warning,
-        Error
+        Error,
+        Test
     };
 
     static void log(const LogLevel& loglevel, const std::string& message);

@@ -9,7 +9,7 @@ public:
     MoreCommand();
     ~MoreCommand() override = default;
 
-    void execute(char** args) override;
+    void execute(const std::vector<std::string>& args) override;
 };
 
 #endif

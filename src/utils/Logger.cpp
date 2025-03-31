@@ -1,14 +1,17 @@
 #include <iostream>
 #include <fstream>
 #include <string>
+#include <filesystem>
 
 #include "Logger.h"
 #include "ShellUtils.h"
 
+std::ofstream Logger::_logFile;
+
 // Constructor: Open the log file once for the lifetime of the Logger instance.
 Logger::Logger()
 {
-    _logFile.open("Logs.txt", std::ios::trunc); // Overwrite logs on each run
+    _logFile.open("logs/Logs.txt", std::ios::trunc); // Overwrite logs on each run
     if (!_logFile.is_open())
     {
         std::cerr << "Error opening log file" << std::endl;
@@ -38,6 +41,7 @@ std::string Logger::logLevelToString(const LogLevel level)
     case LogLevel::Info:    return "[INFO]";
     case LogLevel::Warning: return "[WARNING]";
     case LogLevel::Error:   return "[ERROR]";
+    case LogLevel::Test:    return "[Test]";
     default:                return "[UNKNOWN]";
     }
 }

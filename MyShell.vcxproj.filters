@@ -168,4 +168,7 @@
       <Filter>Config</Filter>
     </None>
   </ItemGroup>
+  <ItemGroup>
+    <Text Include="logs\Logs.txt" />
+  </ItemGroup>
 </Project>
