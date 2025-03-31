@@ -1,6 +1,7 @@
 #include "ClsCommand.h"
 #include "EchoCommand.h"
 #include "HelpCommand.h"
+#include "PauseCommand.h"
 #include "BuiltinManager.h"
 #include "Logger.h"
 
@@ -24,6 +25,10 @@ int main()
 	{
 		help->execute(args);
 	}
+
+	PauseCommand pause;
+	std::vector<std::string> args2 = { "pause" };
+	pause.execute(args2);
 
 	return 0;
 }

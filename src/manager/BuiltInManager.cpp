@@ -14,7 +14,7 @@ BuiltInManager::BuiltInManager()
 {
     _builtins["echo"] = new EchoCommand();
     _builtins["cls"] = new ClsCommand();
-    //_builtins["pause"] = new PauseCommand();
+    _builtins["pause"] = new PauseCommand();
     //_builtins["rem"] = new RemCommand();
     //_builtins["type"] = new TypeCommand();
     //_builtins["more"] = new MoreCommand();
