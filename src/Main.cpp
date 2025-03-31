@@ -2,6 +2,7 @@
 #include "EchoCommand.h"
 #include "HelpCommand.h"
 #include "PauseCommand.h"
+#include "QuitCommand.h"
 #include "BuiltinManager.h"
 #include "Logger.h"
 
@@ -29,6 +30,10 @@ int main()
 	PauseCommand pause;
 	std::vector<std::string> args2 = { "pause" };
 	pause.execute(args2);
+
+	QuitCommand quit;
+	std::vector<std::string> args3 = { "quit" };
+	quit.execute(args3);
 
 	return 0;
 }

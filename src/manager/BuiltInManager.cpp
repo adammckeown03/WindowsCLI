@@ -9,6 +9,7 @@
 #include "TypeCommand.h"
 #include "MoreCommand.h"
 #include "HelpCommand.h"
+#include "QuitCommand.h"
 
 BuiltInManager::BuiltInManager()
 {
@@ -18,6 +19,7 @@ BuiltInManager::BuiltInManager()
     //_builtins["rem"] = new RemCommand();
     //_builtins["type"] = new TypeCommand();
     //_builtins["more"] = new MoreCommand();
+    _builtins["quit"] = new QuitCommand();
     _builtins["help"] = new HelpCommand(*this);
 
     Logger::log(Logger::LogLevel::Debug, "Built-in Manager created");

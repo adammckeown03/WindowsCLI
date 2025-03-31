@@ -31,7 +31,5 @@ void HelpCommand::execute(const std::vector<std::string>& args)
         std::cout << "    " << cmd->getDescription() << "\n";
     }
 
-    std::cout << "\nType 'quit' to exit the shell.\n";
-
     Logger::log(Logger::LogLevel::Debug, "HelpCommand executed");
 }

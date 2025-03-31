@@ -7,7 +7,7 @@ class QuitCommand : public Command
 {
 public:
     QuitCommand();
-    ~QuitCommand() override = default;
+    ~QuitCommand() override;
 
     void execute(const std::vector<std::string>& args) override;
 };
