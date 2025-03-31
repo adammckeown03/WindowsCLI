@@ -1,10 +1,19 @@
-Mon Mar 31 11:23:23 2025 [INFO] | Log file opened successfully
-Mon Mar 31 11:23:23 2025 [DEBUG] | Clear Command created
-Mon Mar 31 11:23:23 2025 [Test] | This will not be displayed
-Mon Mar 31 11:23:23 2025 [DEBUG] | ClsCommand executed
-Mon Mar 31 11:23:23 2025 [Test] | This will be displayed
-Mon Mar 31 11:23:23 2025 [DEBUG] | Echo Command Created
-Mon Mar 31 11:23:23 2025 [DEBUG] | EchoCommand executed
-Mon Mar 31 11:23:23 2025 [DEBUG] | Echo Command Destroyed
-Mon Mar 31 11:23:23 2025 [DEBUG] | Clear Command Destroyed
-Mon Mar 31 11:23:23 2025 [INFO] | Log file closing
+Mon Mar 31 12:45:47 2025 [INFO] | Log file opened successfully
+Mon Mar 31 12:45:47 2025 [DEBUG] | Clear Command created
+Mon Mar 31 12:45:47 2025 [DEBUG] | Echo Command Created
+Mon Mar 31 12:45:47 2025 [DEBUG] | Clear Command created
+Mon Mar 31 12:45:47 2025 [DEBUG] | Help Command created
+Mon Mar 31 12:45:47 2025 [DEBUG] | Built-in Manager created
+Mon Mar 31 12:45:47 2025 [Test] | This will not be displayed
+Mon Mar 31 12:45:47 2025 [DEBUG] | ClsCommand executed
+Mon Mar 31 12:45:47 2025 [Test] | This will be displayed
+Mon Mar 31 12:45:47 2025 [DEBUG] | Echo Command Created
+Mon Mar 31 12:45:47 2025 [DEBUG] | EchoCommand executed
+Mon Mar 31 12:45:47 2025 [DEBUG] | HelpCommand executed
+Mon Mar 31 12:45:47 2025 [DEBUG] | Echo Command Destroyed
+Mon Mar 31 12:45:47 2025 [DEBUG] | Clear Command Destroyed
+Mon Mar 31 12:45:47 2025 [DEBUG] | Echo Command Destroyed
+Mon Mar 31 12:45:47 2025 [DEBUG] | Help Command Destroyed
+Mon Mar 31 12:45:47 2025 [DEBUG] | Built-in Manager destroyed
+Mon Mar 31 12:45:47 2025 [DEBUG] | Clear Command Destroyed
+Mon Mar 31 12:45:47 2025 [INFO] | Log file closing

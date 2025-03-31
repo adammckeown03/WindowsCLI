@@ -1,11 +1,14 @@
 #include "ClsCommand.h"
 #include "EchoCommand.h"
+#include "HelpCommand.h"
+#include "BuiltinManager.h"
 #include "Logger.h"
 
 int main()
 {
 	Logger log;
 	ClsCommand cls;
+	BuiltInManager manager;
 
 	std::vector<std::string> args = { "cls" };
 	log.log(Logger::LogLevel::Test, "This will not be displayed");
@@ -15,6 +18,12 @@ int main()
 	EchoCommand echo;
 	std::vector<std::string> args1 = { "echo", "print this message" };
 	echo.execute(args1);
+	
+	Command* help = manager.getBuiltIn("help");
+	if (help)
+	{
+		help->execute(args);
+	}
 
 	return 0;
 }

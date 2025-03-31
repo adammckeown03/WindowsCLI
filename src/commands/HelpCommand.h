@@ -2,14 +2,18 @@
 #define HELPCOMMAND_H
 
 #include "Command.h"
+#include "BuiltInManager.h"
 
 class HelpCommand : public Command
 {
 public:
-    HelpCommand();
-    ~HelpCommand() override = default;
+    HelpCommand(BuiltInManager& manager);
+    ~HelpCommand() override;
 
     void execute(const std::vector<std::string>& args) override;
+
+private:
+    BuiltInManager& _builtInManager;
 };
 
 #endif
