@@ -11,17 +11,17 @@ class CommandProcessor
 {
 public:
     CommandProcessor(BuiltInManager& builtInManager, CommandExecutor& executor);
+    
+    void processInput(const std::string& input);
 
 private:
     BuiltInManager& _builtInManager;
     CommandExecutor& _executor;
 
     void tokeniseInput(const std::string& input);
-    void processInput(const std::string& input);
 
     std::vector<std::string> _tokens;
     std::string _token;
-    std::string _cmdName = _tokens[0];
 };
 
 #endif

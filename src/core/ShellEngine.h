@@ -4,24 +4,25 @@
 #include <string>
 
 class CommandProcessor;
-class HistoryManager;
+//class HistoryManager;
 class ShellConfig;
 
 class ShellEngine
 {
 public:
-    ShellEngine(CommandProcessor& processor, HistoryManager& history, ShellConfig& config);
-    ~ShellEngine() = default;
+    ShellEngine(CommandProcessor& processor, ShellConfig& config);
+    ~ShellEngine();
 
     void run();
+    void requestShutdown();
 
 private:
     CommandProcessor& _processor;
-    HistoryManager& _history;
+    //HistoryManager& _history;
     ShellConfig& _config;
 
     std::string _inputLine;
-    bool _isRunning;
+    bool _isRunning = false;
 };
 
 #endif

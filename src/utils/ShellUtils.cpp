@@ -16,14 +16,15 @@ using namespace chrono;
 
 void ShellUtils::welcome()
 {
-	cout << "+---------------------------------------+\n";
-	cout << "|                                       |\n";
-	cout << "|                MyShell                |\n";
-	cout << "|                                       |\n";
-	cout << "|          Name: Adam Mckeown           |\n";
-	cout << "|                                       |\n";
-	cout << "|                                       |\n";
-    cout << "+---------------------------------------+\n" << endl;
+	cout << "+---------------------------------------+" << endl;
+	cout << "|                                       |" << endl;
+	cout << "|                MyShell                |" << endl;
+	cout << "|                                       |" << endl;
+	cout << "|          Name: " << getUsername() << "|" << endl;
+	cout << "|                                       |" << endl;
+	cout << "|                                       |" << endl;
+    cout << "+---------------------------------------+" << endl;
+    cout << getCurrentTime() << "\n" << endl;
 }
 
 string ShellUtils::getCurrentTime()

@@ -2,6 +2,7 @@
 #define QUITCOMMAND_H
 
 #include "Command.h"
+#include "ShellEngine.h"
 
 class QuitCommand : public Command
 {

@@ -15,4 +15,5 @@ QuitCommand::~QuitCommand()
 void QuitCommand::execute(const std::vector<std::string>& args)
 {
     Logger::log(Logger::LogLevel::Debug, "Quit Command Executed");
+    exit(0);
 }

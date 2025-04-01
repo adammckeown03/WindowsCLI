@@ -4,7 +4,7 @@
 class ShellUtils
 {
 public:
-	void welcome();
+	static void welcome();
 	static std::string getCurrentTime();
 	static std::string getCurrentDirectory();
 	static std::string getUsername();

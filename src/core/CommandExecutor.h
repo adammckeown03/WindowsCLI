@@ -4,17 +4,19 @@
 #include <string>
 #include <vector>
 
-class IOManager;
+//class IOManager;
 
 class CommandExecutor
 {
 public:
-    CommandExecutor(IOManager& ioManager);
+    CommandExecutor();
+    ~CommandExecutor();
+    //(IOManager& ioManager)
 
     void execute(const std::vector<std::string>& args);
 
 private:
-    IOManager& _ioManager;
+    //IOManager& _ioManager;
 };
 
 #endif

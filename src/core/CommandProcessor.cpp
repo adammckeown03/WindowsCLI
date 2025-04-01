@@ -38,6 +38,8 @@ void CommandProcessor::processInput(const std::string& input)
 
     if (_tokens.empty()) return;
 
+    std::string _cmdName = _tokens[0];
+
     if (_builtInManager.isBuiltIn(_cmdName))
     {
         Command* cmd = _builtInManager.getBuiltIn(_cmdName);

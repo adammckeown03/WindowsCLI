@@ -64,18 +64,6 @@ void Logger::log(const LogLevel& loglevel, const std::string& message)
     {
         std::cerr << "Error: log file is not open" << std::endl;
     }
-
-    // Console Output Formatting
-    if (loglevel == LogLevel::Debug ||
-        loglevel == LogLevel::Info ||
-        loglevel == LogLevel::Warning ||
-        loglevel == LogLevel::Error)
-    {
-        std::cout << std::endl;
-    }
-
-
-    std::cout << message << std::endl;
 }
 
 // Start of a test case block.
