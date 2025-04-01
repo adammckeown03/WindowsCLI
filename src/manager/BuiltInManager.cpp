@@ -12,30 +12,32 @@
 #include "QuitCommand.h"
 
 BuiltInManager::BuiltInManager()
+    : _help(*this)
 {
-    _builtins["echo"] = new EchoCommand();
-    _builtins["cls"] = new ClsCommand();
-    _builtins["pause"] = new PauseCommand();
-    _builtins["whoami"] = new WhoamiCommand();
-    _builtins["type"] = new TypeCommand();
-    _builtins["more"] = new MoreCommand();
-    _builtins["quit"] = new QuitCommand();
-    _builtins["help"] = new HelpCommand(*this);
+    _builtins["echo"] = &_echo;
+    _builtins["cls"] = &_cls;
+    _builtins["pause"] = &_pause;
+    _builtins["whoami"] = &_whoami;
+    _builtins["type"] = &_type;
+    _builtins["more"] = &_more;
+    _builtins["quit"] = &_quit;
+    _builtins["help"] = &_help;
 
-    Logger::log(Logger::LogLevel::Debug, "Built-in Manager Created");
+    Logger::log(Logger::LogLevel::Debug, "BuiltinManager created");
 }
 
-BuiltInManager::~BuiltInManager()
+bool BuiltInManager::isBuiltIn(const std::string& name) const
 {
-    for (auto& pair : _builtins)
-    {
-        delete pair.second;
-    }
-    Logger::log(Logger::LogLevel::Debug, "Built-in Manager Destroyed");
+    return _builtins.find(name) != _builtins.end();
 }
 
 Command* BuiltInManager::getBuiltIn(const std::string& name) const
 {
     auto it = _builtins.find(name);
     return (it != _builtins.end()) ? it->second : nullptr;
+}
+
+const std::map<std::string, Command*>& BuiltInManager::getAllCommands() const
+{
+    return _builtins;
 }

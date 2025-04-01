@@ -5,24 +5,35 @@
 #include <map>
 
 #include "Command.h"
-
-class ClsCommand;
-class EchoCommand;
-class HelpCommand;
+#include "EchoCommand.h"
+#include "ClsCommand.h"
+#include "PauseCommand.h"
+#include "QuitCommand.h"
+#include "HelpCommand.h"
+#include "MoreCommand.h"
+#include "TypeCommand.h"
+#include "WhoamiCommand.h"
 
 class BuiltInManager
 {
 public:
     BuiltInManager();
-    ~BuiltInManager();
 
-    bool isBuiltIn(const std::string& name) const { return _builtins.find(name) != _builtins.end(); }
+    bool isBuiltIn(const std::string& name) const;
     Command* getBuiltIn(const std::string& name) const;
-
-    const std::map<std::string, Command*>& getAllCommands() const { return _builtins; }
+    const std::map<std::string, Command*>& getAllCommands() const;
 
 private:
     std::map<std::string, Command*> _builtins;
+
+    EchoCommand _echo;
+    ClsCommand _cls;
+    PauseCommand _pause;
+    QuitCommand _quit;
+    HelpCommand _help;
+    MoreCommand _more;
+    TypeCommand _type;
+    WhoamiCommand _whoami;
 };
 
 #endif

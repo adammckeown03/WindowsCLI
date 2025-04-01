@@ -4,6 +4,7 @@
 #include "CommandExecutor.h"
 #include "CommandProcessor.h"
 #include "ShellEngine.h"
+#include "QuitCommand.h"
 
 int main()
 {
@@ -13,6 +14,13 @@ int main()
     CommandExecutor executor;
     CommandProcessor processor(manager, executor);
     ShellEngine shell(processor, config);
+
+    // Set ShellEngine pointer in QuitCommand
+    QuitCommand* quitCmd = static_cast<QuitCommand*>(manager.getBuiltIn("quit"));
+    if (quitCmd)
+    {
+        quitCmd->setShellEngine(shell);
+    }
 
     shell.run();
 

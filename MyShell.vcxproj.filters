@@ -142,7 +142,7 @@
     <ClInclude Include="src\commands\QuitCommand.h">
       <Filter>Header Files\src\commands</Filter>
     </ClInclude>
-    <ClInclude Include="src\commands\Whoamicommand.h">
+    <ClInclude Include="src\commands\WhoamiCommand.h">
       <Filter>Header Files\src\commands</Filter>
     </ClInclude>
     <ClInclude Include="src\core\ShellEngine.h">

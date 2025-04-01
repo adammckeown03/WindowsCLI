@@ -159,7 +159,7 @@
     <ClInclude Include="src\commands\MoreCommand.h" />
     <ClInclude Include="src\commands\PauseCommand.h" />
     <ClInclude Include="src\commands\QuitCommand.h" />
-    <ClInclude Include="src\commands\Whoamicommand.h" />
+    <ClInclude Include="src\commands\WhoamiCommand.h" />
     <ClInclude Include="src\commands\TypeCommand.h" />
     <ClInclude Include="src\core\CommandProcessor.h" />
     <ClInclude Include="src\core\ShellConfig.h" />

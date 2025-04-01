@@ -19,7 +19,7 @@ ShellEngine::~ShellEngine()
 
 void ShellEngine::run()
 {
-    bool _isRunning = true;
+    _isRunning = true;
 
     ShellUtils::welcome();
 

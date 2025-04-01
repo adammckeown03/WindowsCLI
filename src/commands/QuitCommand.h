@@ -11,6 +11,10 @@ public:
     ~QuitCommand() override;
 
     void execute(const std::vector<std::string>& args) override;
+    void setShellEngine(ShellEngine& engine);
+
+private:
+    ShellEngine* _engine = nullptr;
 };
 
 #endif

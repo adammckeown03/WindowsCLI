@@ -2,7 +2,8 @@
 #define HELPCOMMAND_H
 
 #include "Command.h"
-#include "BuiltInManager.h"
+
+class BuiltInManager;
 
 class HelpCommand : public Command
 {
@@ -13,7 +14,7 @@ public:
     void execute(const std::vector<std::string>& args) override;
 
 private:
-    BuiltInManager& _builtInManager;
+    BuiltInManager &_builtInManager;
 };
 
 #endif
