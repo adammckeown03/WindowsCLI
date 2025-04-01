@@ -1,6 +1,9 @@
 #ifndef COMMANDEXECUTOR_H
 #define COMMANDEXECUTOR_H
 
+#include <string>
+#include <vector>
+
 class IOManager;
 
 class CommandExecutor
@@ -8,7 +11,7 @@ class CommandExecutor
 public:
     CommandExecutor(IOManager& ioManager);
 
-    void executeExternal(char** args);
+    void execute(const std::vector<std::string>& args);
 
 private:
     IOManager& _ioManager;

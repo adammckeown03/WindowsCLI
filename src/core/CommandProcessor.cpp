@@ -1,1 +1,54 @@
+#include <iostream>     
+#include <sstream>   
+
 #include "CommandProcessor.h"
+#include "BuiltInManager.h"
+#include "CommandExecutor.h"
+#include "Logger.h"
+
+CommandProcessor::CommandProcessor(BuiltInManager& builtInManager, CommandExecutor& executor) :
+    _builtInManager(builtInManager),  _executor(executor)
+{
+    Logger::log(Logger::LogLevel::Debug, "Command Processor Created");
+}
+
+void CommandProcessor::tokeniseInput(const std::string& input)
+{
+    _tokens.clear();
+
+    // Breaks up input into tokens
+    std::istringstream stream(input);
+
+    // Checks all tokens from the input
+    while (stream >> _token)
+    {
+        // Stores tokens in vector
+        _tokens.push_back(_token);
+    }
+
+    if (_tokens.empty())
+    {
+        return;
+    }
+}
+
+void CommandProcessor::processInput(const std::string& input)
+{
+    tokeniseInput(input);
+
+    if (_tokens.empty()) return;
+
+    if (_builtInManager.isBuiltIn(_cmdName))
+    {
+        Command* cmd = _builtInManager.getBuiltIn(_cmdName);
+        
+        if (cmd)
+        {
+            cmd->execute(_tokens);
+        }
+    }
+    else
+    {
+        _executor.execute(_tokens);
+    }
+}

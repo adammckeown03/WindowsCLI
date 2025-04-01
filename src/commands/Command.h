@@ -9,7 +9,7 @@ class Command
 public:
     virtual ~Command() = default;
 
-    virtual void execute(const std::vector<std::string>& args) = 0;;
+    virtual void execute(const std::vector<std::string>& args) = 0;
 
     const char* getName() const { return _name; }
     const char* getDescription() const { return _description; }
