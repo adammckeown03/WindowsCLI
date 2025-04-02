@@ -2,9 +2,9 @@
 
 #include "BuiltInManager.h"
 #include "Logger.h"
-#include "CommandMeta.h"
 #include "ShellEngine.h"
 #include "EchoCommand.h"
+#include "CdCommand.h"
 #include "ClsCommand.h"
 #include "PauseCommand.h"
 #include "WhoamiCommand.h"
@@ -17,6 +17,7 @@ BuiltInManager::BuiltInManager(bool* isRunning) :
     _isRunning(isRunning)
 {
     _registry["echo"] = []() { return new EchoCommand(); };
+    _registry["cd"] = []() { return new CdCommand(); };
     _registry["cls"] = []() { return new ClsCommand(); };
     _registry["pause"] = []() { return new PauseCommand(); };
     _registry["whoami"] = []() { return new WhoamiCommand(); };

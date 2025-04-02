@@ -8,10 +8,9 @@
 
 std::ofstream Logger::_logFile;
 
-// Constructor: Open the log file once for the lifetime of the Logger instance.
 Logger::Logger()
 {
-    _logFile.open("logs/Logs.txt", std::ios::trunc); // Overwrite logs on each run
+    _logFile.open("logs/Logs.txt", std::ios::trunc);
     if (!_logFile.is_open())
     {
         std::cerr << "Error opening log file" << std::endl;
@@ -22,7 +21,6 @@ Logger::Logger()
     }
 }
 
-// Destructor: Close the log file at program exit.
 Logger::~Logger()
 {
     if (_logFile.is_open())
@@ -32,7 +30,6 @@ Logger::~Logger()
     }
 }
 
-// Converts enums to strings
 std::string Logger::logLevelToString(const LogLevel level)
 {
     switch (level)
@@ -46,7 +43,6 @@ std::string Logger::logLevelToString(const LogLevel level)
     }
 }
 
-// Log function that allows different console and log file messages.
 void Logger::log(const LogLevel& loglevel, const std::string& message)
 {
     std::string timestamp = ShellUtils::getCurrentTime();
@@ -55,7 +51,6 @@ void Logger::log(const LogLevel& loglevel, const std::string& message)
     std::string logMessage = timestamp + " " + levelTag + " | " + message;
 
 
-    // Log File Output
     if (_logFile.is_open())
     {
         _logFile << logMessage << std::endl;
@@ -66,7 +61,6 @@ void Logger::log(const LogLevel& loglevel, const std::string& message)
     }
 }
 
-// Start of a test case block.
 void Logger::startTestCase(const std::string& testCaseName)
 {
     std::string header = "\n-- " + testCaseName + " --";

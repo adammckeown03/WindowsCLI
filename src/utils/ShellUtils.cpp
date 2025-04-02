@@ -8,26 +8,28 @@
 #include <direct.h>
 #include <windows.h>
 #include <cstdlib> 
+#include <iomanip> 
 
 #include "ShellUtils.h"
 
-using namespace std;
-using namespace chrono;
+using namespace std::chrono;
 
 void ShellUtils::welcome()
 {
-	cout << "+---------------------------------------+" << endl;
-	cout << "|                                       |" << endl;
-	cout << "|                MyShell                |" << endl;
-	cout << "|                                       |" << endl;
-	cout << "|          Name: " << getUsername() << "|" << endl;
-	cout << "|                                       |" << endl;
-	cout << "|                                       |" << endl;
-    cout << "+---------------------------------------+" << endl;
-    cout << getCurrentTime() << "\n" << endl;
+    std::cout << "+---------------------------------------+" << std::endl;
+    std::cout << "|                                       |" << std::endl;
+    std::cout << "|              MyShell                  |" << std::endl;
+    std::cout << "|                                       |" << std::endl;
+
+    std::cout << "|           Name: " << std::left << std::setw(22) << getUsername() << "|" << std::endl;
+
+    std::cout << "|                                       |" << std::endl;
+    std::cout << "|                                       |" << std::endl;
+    std::cout << "+---------------------------------------+" << std::endl;
+    std::cout << getCurrentTime() << "\n" << std::endl;
 }
 
-string ShellUtils::getCurrentTime()
+std::string ShellUtils::getCurrentTime()
 {
     // Get current system time
     auto now = system_clock::now();
@@ -46,7 +48,7 @@ string ShellUtils::getCurrentTime()
     }
 
     // Create a string for the buffer
-    string timeStr(buf);
+    std::string timeStr(buf);
 
     // Remove trailing newline character
     if (!timeStr.empty() && timeStr.back() == '\n')

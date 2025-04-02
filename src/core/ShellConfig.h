@@ -3,22 +3,20 @@
 
 #include <string>
 
-class ShellConfig
-{
+class ShellConfig {
 public:
     ShellConfig() = default;
-    ~ShellConfig() = default;
 
-    bool loadConfig(const std::string& path);
+    bool load(const std::string& path);
 
-    const std::string& getPrompt() const;
-    const std::string& getVersion() const;
-    const std::string& getWelcomeMessage() const;
+    const std::string& getPrompt() const { return _prompt; }
+    const std::string& getVersion() const { return _version; }
+    const std::string& getWelcomeMessage() const { return _welcome; }
 
 private:
-    std::string _prompt = "MyShell> ";
-    std::string _version = "1.0.0";
-    std::string _welcomeMessage = "Welcome to MyShell!";
+    std::string _prompt;
+    std::string _version;
+    std::string _welcome;
 };
 
 #endif

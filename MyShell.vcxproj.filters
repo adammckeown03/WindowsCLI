@@ -101,6 +101,9 @@
     <ClCompile Include="src\core\CommandExecutor.cpp">
       <Filter>Source Files\src\core</Filter>
     </ClCompile>
+    <ClCompile Include="src\commands\CdCommand.cpp">
+      <Filter>Source Files\src\commands</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\manager\BuiltInManager.h">
@@ -163,11 +166,14 @@
     <ClInclude Include="src\commands\CommandMeta.h">
       <Filter>Header Files\src\commands</Filter>
     </ClInclude>
+    <ClInclude Include="src\commands\CdCommand.h">
+      <Filter>Header Files\src\commands</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include=".gitattributes" />
     <None Include=".gitignore" />
-    <None Include="config\shell_config.yaml">
+    <None Include="shell_config.yaml">
       <Filter>Config</Filter>
     </None>
   </ItemGroup>

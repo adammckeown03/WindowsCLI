@@ -43,7 +43,6 @@ void CommandProcessor::processInput(const std::string& input)
     if (_builtInManager.isBuiltIn(_cmdName))
     {
         Command* cmd = _builtInManager.createCommand(_cmdName);
-        
         if (cmd)
         {
             cmd->execute(_tokens);

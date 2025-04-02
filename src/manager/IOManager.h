@@ -11,7 +11,6 @@ public:
 
     bool redirectInput(const std::string& filePath);
     bool redirectoutput(const std::string& filePath);
-
     void restoreIO();
 
 private:

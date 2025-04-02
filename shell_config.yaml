@@ -1,0 +1,3 @@
+prompt: "MyShell> "
+version: "1.0.0"
+welcome_message: "Welcome to MyShell! Ready for commands."

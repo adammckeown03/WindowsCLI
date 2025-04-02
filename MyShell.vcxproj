@@ -104,7 +104,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <AdditionalIncludeDirectories>C:\Users\amckeown\source\repos\MyShell\src;C:\Users\amckeown\source\repos\MyShell\src\commands;C:\Users\amckeown\source\repos\MyShell\src\core;C:\Users\amckeown\source\repos\MyShell\src\manager;C:\Users\amckeown\source\repos\MyShell\src\utils</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\amckeown\vcpkg;C:\Users\amckeown\source\repos\MyShell\src;C:\Users\amckeown\source\repos\MyShell\src\commands;C:\Users\amckeown\source\repos\MyShell\src\core;C:\Users\amckeown\source\repos\MyShell\src\manager;C:\Users\amckeown\source\repos\MyShell\src\utils</AdditionalIncludeDirectories>
       <LanguageStandard>stdcpp17</LanguageStandard>
     </ClCompile>
     <Link>
@@ -129,6 +129,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="src\commands\CdCommand.cpp" />
     <ClCompile Include="src\core\CommandExecutor.cpp" />
     <ClCompile Include="src\commands\ClsCommand.cpp" />
     <ClCompile Include="src\commands\EchoCommand.cpp" />
@@ -150,6 +151,7 @@
     <ClCompile Include="src\utils\ShellUtils.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="src\commands\CdCommand.h" />
     <ClInclude Include="src\commands\CommandMeta.h" />
     <ClInclude Include="src\core\CommandExecutor.h" />
     <ClInclude Include="src\commands\ClsCommand.h" />
@@ -173,7 +175,7 @@
   </ItemGroup>
   <ItemGroup>
     <None Include=".gitattributes" />
-    <None Include="config\shell_config.yaml" />
+    <None Include="shell_config.yaml" />
     <None Include=".gitignore" />
   </ItemGroup>
   <ItemGroup>

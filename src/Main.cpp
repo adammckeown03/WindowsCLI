@@ -18,6 +18,8 @@ int main()
     CommandProcessor processor(manager, executor);
 
     shell.initialise(processor, config);
+
+    config.load("shell_config.yaml");
     shell.run();
 
     return 0;
