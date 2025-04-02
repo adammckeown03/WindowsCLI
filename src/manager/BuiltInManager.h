@@ -11,7 +11,7 @@
 class BuiltInManager
 {
 public:
-    BuiltInManager(ShellEngine& shell);
+    BuiltInManager(bool* isRunning);
 
     bool isBuiltIn(const std::string& name) const { return _registry.find(name) != _registry.end(); }
     Command* createCommand(const std::string& name) const;
@@ -19,7 +19,7 @@ public:
     const std::map<std::string, std::function<Command* ()>>& getRegistry() const { return _registry; }
 
 private:
-    ShellEngine& _shell;
+    bool* _isRunning = nullptr;
     std::map<std::string, std::function<Command*()>> _registry;
 };
 

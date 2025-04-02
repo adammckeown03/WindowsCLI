@@ -11,18 +11,14 @@ int main()
     ShellConfig config;
     CommandExecutor executor;
 
-    // Create ShellEngine first (no longer tied to CommandProcessor in constructor)
     ShellEngine shell;
 
-    // Create BuiltinManager and inject ShellEngine
-    BuiltInManager manager(shell);
+    BuiltInManager manager(shell.getRunningFlag());
 
-    // Create CommandProcessor with all needed dependencies
     CommandProcessor processor(manager, executor);
 
-    // Inject CommandProcessor into ShellEngine
-    shell.initialise(processor, config);  // new init method instead of constructor dependency
-
+    shell.initialise(processor, config);
     shell.run();
+
     return 0;
 }

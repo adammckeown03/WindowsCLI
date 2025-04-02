@@ -13,8 +13,8 @@
 #include "HelpCommand.h"
 #include "QuitCommand.h"
 
-BuiltInManager::BuiltInManager(ShellEngine& shell) :
-    _shell(shell)
+BuiltInManager::BuiltInManager(bool* isRunning) :
+    _isRunning(isRunning)
 {
     _registry["echo"] = []() { return new EchoCommand(); };
     _registry["cls"] = []() { return new ClsCommand(); };
@@ -24,9 +24,7 @@ BuiltInManager::BuiltInManager(ShellEngine& shell) :
     _registry["more"] = []() { return new MoreCommand(); };
     _registry["quit"] = [this]()
         {
-            QuitCommand* quit = new QuitCommand();
-            quit->setShellEngine(_shell);
-            return quit;
+            return new QuitCommand(_isRunning);
         };
     _registry["help"] = [this]() { return new HelpCommand(*this); };
 }

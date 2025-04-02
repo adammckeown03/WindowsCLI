@@ -15,7 +15,7 @@ public:
 
     void initialise(CommandProcessor& processor, ShellConfig& config);
     void run();
-    void requestShutdown();
+    bool* getRunningFlag() { return &_isRunning; }
 
 private:
     CommandProcessor* _processor = nullptr;

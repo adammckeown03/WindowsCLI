@@ -38,8 +38,3 @@ void ShellEngine::run()
     }
     Logger::log(Logger::LogLevel::Info, "Shell Engine main loop exited");
 }
-
-void ShellEngine::requestShutdown()
-{
-    _isRunning = false;
-}

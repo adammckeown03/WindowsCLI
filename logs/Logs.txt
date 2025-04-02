@@ -1,20 +1,10 @@
-Wed Apr  2 12:50:14 2025 [INFO] | Log file opened successfully
-Wed Apr  2 12:50:14 2025 [DEBUG] | Command Executor Created
-Wed Apr  2 12:50:14 2025 [DEBUG] | Shell Engine Created
-Wed Apr  2 12:50:14 2025 [DEBUG] | Command Processor Created
-Wed Apr  2 12:50:34 2025 [DEBUG] | Echo Command Created
-Wed Apr  2 12:50:34 2025 [DEBUG] | Echo Command Executed
-Wed Apr  2 12:50:34 2025 [DEBUG] | Echo Command Destroyed
-Wed Apr  2 12:50:37 2025 [DEBUG] | Pause Command Created
-Wed Apr  2 12:50:37 2025 [DEBUG] | Pause Command Executed
-Wed Apr  2 12:50:37 2025 [DEBUG] | Pause Command Destroyed
-Wed Apr  2 12:50:40 2025 [DEBUG] | Whoami Command Created
-Wed Apr  2 12:50:40 2025 [DEBUG] | Whoami Command Executed
-Wed Apr  2 12:50:40 2025 [DEBUG] | Whoami Command Destroyed
-Wed Apr  2 12:50:44 2025 [DEBUG] | Quit Command Created
-Wed Apr  2 12:50:44 2025 [INFO] | QuitCommand executed. Requesting shutdown...
-Wed Apr  2 12:50:44 2025 [DEBUG] | Quit Command Destroyed
-Wed Apr  2 12:50:44 2025 [INFO] | Shell Engine main loop exited
-Wed Apr  2 12:50:44 2025 [DEBUG] | Shell Engine Destroyed
-Wed Apr  2 12:50:44 2025 [DEBUG] | Command Executor Destroyed
-Wed Apr  2 12:50:44 2025 [INFO] | Log file closing
+Wed Apr  2 13:40:18 2025 [INFO] | Log file opened successfully
+Wed Apr  2 13:40:18 2025 [DEBUG] | Command Executor Created
+Wed Apr  2 13:40:18 2025 [DEBUG] | Shell Engine Created
+Wed Apr  2 13:40:18 2025 [DEBUG] | Command Processor Created
+Wed Apr  2 13:40:19 2025 [DEBUG] | Quit Command Created
+Wed Apr  2 13:40:19 2025 [DEBUG] | Quit Command Destroyed
+Wed Apr  2 13:40:19 2025 [INFO] | Shell Engine main loop exited
+Wed Apr  2 13:40:19 2025 [DEBUG] | Shell Engine Destroyed
+Wed Apr  2 13:40:19 2025 [DEBUG] | Command Executor Destroyed
+Wed Apr  2 13:40:19 2025 [INFO] | Log file closing

@@ -1,8 +1,8 @@
 #include "QuitCommand.h"
 #include "Logger.h"
 
-QuitCommand::QuitCommand() :
-    Command("quit", "exits the terminal")
+QuitCommand::QuitCommand(bool* isRunning) :
+    Command("quit", "exits the terminal"), _isRunning(isRunning)
 {
     Logger::log(Logger::LogLevel::Debug, "Quit Command Created");
 }
@@ -14,18 +14,9 @@ QuitCommand::~QuitCommand()
 
 void QuitCommand::execute(const std::vector<std::string>& args)
 {
-    Logger::log(Logger::LogLevel::Info, "QuitCommand executed. Requesting shutdown...");
-    if (_engine)
+    if (_isRunning)
     {
-        _engine->requestShutdown();
+        *_isRunning = false;
     }
-    else
-    {
-        Logger::log(Logger::LogLevel::Error, "ShellEngine not set in QuitCommand");
-    }
-}
-
-void QuitCommand::setShellEngine(ShellEngine& engine)
-{
-    _engine = &engine;
+    Logger::log(Logger::LogLevel::Debug, "Quit Command Executed");
 }

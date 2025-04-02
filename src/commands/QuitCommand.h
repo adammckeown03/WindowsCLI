@@ -7,14 +7,13 @@
 class QuitCommand : public Command
 {
 public:
-    QuitCommand();
+    QuitCommand(bool* isRunning);
     ~QuitCommand() override;
 
     void execute(const std::vector<std::string>& args) override;
-    void setShellEngine(ShellEngine& engine);
 
 private:
-    ShellEngine* _engine = nullptr;
+    bool* _isRunning;
 };
 
 #endif
