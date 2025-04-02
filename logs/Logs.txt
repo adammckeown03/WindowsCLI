@@ -1,4 +1,59 @@
-Wed Apr  2 17:40:36 2025 [INFO] | Log file opened successfully
-Wed Apr  2 17:40:36 2025 [DEBUG] | Command Executor Created
-Wed Apr  2 17:40:36 2025 [DEBUG] | Shell Engine Created
-Wed Apr  2 17:40:36 2025 [DEBUG] | Command Processor Created
+Wed Apr  2 17:50:28 2025 [INFO] | Log file opened successfully
+Wed Apr  2 17:50:28 2025 [DEBUG] | Command Executor Created
+Wed Apr  2 17:50:28 2025 [DEBUG] | Shell Engine Created
+Wed Apr  2 17:50:28 2025 [DEBUG] | Command Processor Created
+Wed Apr  2 17:50:39 2025 [DEBUG] | CdCommand created
+Wed Apr  2 17:50:39 2025 [DEBUG] | CdCommand destroyed
+Wed Apr  2 17:50:46 2025 [DEBUG] | CdCommand created
+Wed Apr  2 17:50:46 2025 [DEBUG] | CdCommand destroyed
+Wed Apr  2 17:50:50 2025 [DEBUG] | Clear Command Created
+Wed Apr  2 17:50:50 2025 [DEBUG] | Cls Command Executed
+Wed Apr  2 17:50:50 2025 [DEBUG] | Clear Command Destroyed
+Wed Apr  2 17:50:54 2025 [DEBUG] | Echo Command Created
+Wed Apr  2 17:50:54 2025 [DEBUG] | Echo Command Executed
+Wed Apr  2 17:50:54 2025 [DEBUG] | Echo Command Destroyed
+Wed Apr  2 17:50:59 2025 [DEBUG] | Help Command Created
+Wed Apr  2 17:50:59 2025 [DEBUG] | CdCommand created
+Wed Apr  2 17:50:59 2025 [DEBUG] | CdCommand destroyed
+Wed Apr  2 17:50:59 2025 [DEBUG] | Clear Command Created
+Wed Apr  2 17:50:59 2025 [DEBUG] | Clear Command Destroyed
+Wed Apr  2 17:50:59 2025 [DEBUG] | Echo Command Created
+Wed Apr  2 17:50:59 2025 [DEBUG] | Echo Command Destroyed
+Wed Apr  2 17:50:59 2025 [DEBUG] | Help Command Created
+Wed Apr  2 17:50:59 2025 [DEBUG] | Help Command Destroyed
+Wed Apr  2 17:50:59 2025 [DEBUG] | More Command Created
+Wed Apr  2 17:50:59 2025 [DEBUG] | More Command Destroyed
+Wed Apr  2 17:50:59 2025 [DEBUG] | Pause Command Created
+Wed Apr  2 17:50:59 2025 [DEBUG] | Pause Command Destroyed
+Wed Apr  2 17:50:59 2025 [DEBUG] | Quit Command Created
+Wed Apr  2 17:50:59 2025 [DEBUG] | Quit Command Destroyed
+Wed Apr  2 17:50:59 2025 [DEBUG] | Type Command Created
+Wed Apr  2 17:50:59 2025 [DEBUG] | Type Command Destroyed
+Wed Apr  2 17:50:59 2025 [DEBUG] | Whoami Command Created
+Wed Apr  2 17:50:59 2025 [DEBUG] | Whoami Command Destroyed
+Wed Apr  2 17:50:59 2025 [INFO] | HelpCommand executed
+Wed Apr  2 17:50:59 2025 [DEBUG] | Help Command Destroyed
+Wed Apr  2 17:51:06 2025 [DEBUG] | More Command Created
+Wed Apr  2 17:51:06 2025 [DEBUG] | More Command Executed
+Wed Apr  2 17:51:06 2025 [DEBUG] | More Command Destroyed
+Wed Apr  2 17:51:15 2025 [DEBUG] | CdCommand created
+Wed Apr  2 17:51:15 2025 [DEBUG] | CdCommand destroyed
+Wed Apr  2 17:51:17 2025 [DEBUG] | More Command Created
+Wed Apr  2 17:51:18 2025 [DEBUG] | More Command Executed
+Wed Apr  2 17:51:18 2025 [DEBUG] | More Command Destroyed
+Wed Apr  2 17:51:21 2025 [DEBUG] | Pause Command Created
+Wed Apr  2 17:51:22 2025 [DEBUG] | Pause Command Executed
+Wed Apr  2 17:51:22 2025 [DEBUG] | Pause Command Destroyed
+Wed Apr  2 17:51:29 2025 [DEBUG] | Type Command Created
+Wed Apr  2 17:51:29 2025 [DEBUG] | Type Command Executed
+Wed Apr  2 17:51:29 2025 [DEBUG] | Type Command Destroyed
+Wed Apr  2 17:51:32 2025 [DEBUG] | Whoami Command Created
+Wed Apr  2 17:51:32 2025 [DEBUG] | Whoami Command Executed
+Wed Apr  2 17:51:32 2025 [DEBUG] | Whoami Command Destroyed
+Wed Apr  2 17:51:35 2025 [DEBUG] | Quit Command Created
+Wed Apr  2 17:51:35 2025 [DEBUG] | Quit Command Executed
+Wed Apr  2 17:51:35 2025 [DEBUG] | Quit Command Destroyed
+Wed Apr  2 17:51:35 2025 [INFO] | Shell Engine main loop exited
+Wed Apr  2 17:51:35 2025 [DEBUG] | Shell Engine Destroyed
+Wed Apr  2 17:51:35 2025 [DEBUG] | Command Executor Destroyed
+Wed Apr  2 17:51:35 2025 [INFO] | Log file closing
