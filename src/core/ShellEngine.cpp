@@ -5,9 +5,7 @@
 #include "CommandProcessor.h"
 #include "Logger.h"
 
-
-ShellEngine::ShellEngine(CommandProcessor& processor, ShellConfig& config) :
-    _processor(processor), _config(config)
+ShellEngine::ShellEngine()
 {
     Logger::log(Logger::LogLevel::Debug, "Shell Engine Created");
 }
@@ -15,6 +13,12 @@ ShellEngine::ShellEngine(CommandProcessor& processor, ShellConfig& config) :
 ShellEngine::~ShellEngine()
 {
     Logger::log(Logger::LogLevel::Debug, "Shell Engine Destroyed");
+}
+
+void ShellEngine::initialise(CommandProcessor& processor, ShellConfig& config)
+{
+    _processor = &processor;
+    _config = &config;
 }
 
 void ShellEngine::run()
@@ -30,7 +34,7 @@ void ShellEngine::run()
         std::getline(std::cin, _inputLine);
         if (_inputLine.empty()) continue;
 
-        _processor.processInput(_inputLine);
+        _processor->processInput(_inputLine);
     }
     Logger::log(Logger::LogLevel::Info, "Shell Engine main loop exited");
 }

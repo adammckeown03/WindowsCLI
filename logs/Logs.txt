@@ -1,26 +1,20 @@
-Tue Apr  1 17:21:13 2025 [INFO] | Log file opened successfully
-Tue Apr  1 17:21:13 2025 [DEBUG] | Echo Command Created
-Tue Apr  1 17:21:13 2025 [DEBUG] | Clear Command Created
-Tue Apr  1 17:21:13 2025 [DEBUG] | Pause Command Created
-Tue Apr  1 17:21:13 2025 [DEBUG] | Quit Command Created
-Tue Apr  1 17:21:13 2025 [DEBUG] | Help Command Created
-Tue Apr  1 17:21:13 2025 [DEBUG] | More Command Created
-Tue Apr  1 17:21:13 2025 [DEBUG] | Type Command Created
-Tue Apr  1 17:21:13 2025 [DEBUG] | Whoami Command Created
-Tue Apr  1 17:21:13 2025 [DEBUG] | BuiltinManager created
-Tue Apr  1 17:21:13 2025 [DEBUG] | Command Executor Created
-Tue Apr  1 17:21:13 2025 [DEBUG] | Command Processor Created
-Tue Apr  1 17:21:13 2025 [DEBUG] | Shell Engine Created
-Tue Apr  1 17:21:15 2025 [INFO] | QuitCommand executed. Requesting shutdown...
-Tue Apr  1 17:21:15 2025 [INFO] | Shell Engine main loop exited
-Tue Apr  1 17:21:15 2025 [DEBUG] | Shell Engine Destroyed
-Tue Apr  1 17:21:15 2025 [DEBUG] | Command Executor Destroyed
-Tue Apr  1 17:21:15 2025 [DEBUG] | Whoami Command Destroyed
-Tue Apr  1 17:21:15 2025 [DEBUG] | Type Command Destroyed
-Tue Apr  1 17:21:15 2025 [DEBUG] | More Command Destroyed
-Tue Apr  1 17:21:15 2025 [DEBUG] | Help Command Destroyed
-Tue Apr  1 17:21:15 2025 [DEBUG] | Quit Command Destroyed
-Tue Apr  1 17:21:15 2025 [DEBUG] | Pause Command Destroyed
-Tue Apr  1 17:21:15 2025 [DEBUG] | Clear Command Destroyed
-Tue Apr  1 17:21:15 2025 [DEBUG] | Echo Command Destroyed
-Tue Apr  1 17:21:15 2025 [INFO] | Log file closing
+Wed Apr  2 12:50:14 2025 [INFO] | Log file opened successfully
+Wed Apr  2 12:50:14 2025 [DEBUG] | Command Executor Created
+Wed Apr  2 12:50:14 2025 [DEBUG] | Shell Engine Created
+Wed Apr  2 12:50:14 2025 [DEBUG] | Command Processor Created
+Wed Apr  2 12:50:34 2025 [DEBUG] | Echo Command Created
+Wed Apr  2 12:50:34 2025 [DEBUG] | Echo Command Executed
+Wed Apr  2 12:50:34 2025 [DEBUG] | Echo Command Destroyed
+Wed Apr  2 12:50:37 2025 [DEBUG] | Pause Command Created
+Wed Apr  2 12:50:37 2025 [DEBUG] | Pause Command Executed
+Wed Apr  2 12:50:37 2025 [DEBUG] | Pause Command Destroyed
+Wed Apr  2 12:50:40 2025 [DEBUG] | Whoami Command Created
+Wed Apr  2 12:50:40 2025 [DEBUG] | Whoami Command Executed
+Wed Apr  2 12:50:40 2025 [DEBUG] | Whoami Command Destroyed
+Wed Apr  2 12:50:44 2025 [DEBUG] | Quit Command Created
+Wed Apr  2 12:50:44 2025 [INFO] | QuitCommand executed. Requesting shutdown...
+Wed Apr  2 12:50:44 2025 [DEBUG] | Quit Command Destroyed
+Wed Apr  2 12:50:44 2025 [INFO] | Shell Engine main loop exited
+Wed Apr  2 12:50:44 2025 [DEBUG] | Shell Engine Destroyed
+Wed Apr  2 12:50:44 2025 [DEBUG] | Command Executor Destroyed
+Wed Apr  2 12:50:44 2025 [INFO] | Log file closing

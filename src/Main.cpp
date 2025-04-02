@@ -4,25 +4,25 @@
 #include "CommandExecutor.h"
 #include "CommandProcessor.h"
 #include "ShellEngine.h"
-#include "QuitCommand.h"
 
 int main()
 {
     Logger logger;
     ShellConfig config;
-    BuiltInManager manager;
     CommandExecutor executor;
-    CommandProcessor processor(manager, executor);
-    ShellEngine shell(processor, config);
 
-    // Set ShellEngine pointer in QuitCommand
-    QuitCommand* quitCmd = static_cast<QuitCommand*>(manager.getBuiltIn("quit"));
-    if (quitCmd)
-    {
-        quitCmd->setShellEngine(shell);
-    }
+    // Create ShellEngine first (no longer tied to CommandProcessor in constructor)
+    ShellEngine shell;
+
+    // Create BuiltinManager and inject ShellEngine
+    BuiltInManager manager(shell);
+
+    // Create CommandProcessor with all needed dependencies
+    CommandProcessor processor(manager, executor);
+
+    // Inject CommandProcessor into ShellEngine
+    shell.initialise(processor, config);  // new init method instead of constructor dependency
 
     shell.run();
-
     return 0;
 }

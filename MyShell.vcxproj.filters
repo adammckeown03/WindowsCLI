@@ -160,6 +160,9 @@
     <ClInclude Include="src\core\CommandExecutor.h">
       <Filter>Header Files\src\core</Filter>
     </ClInclude>
+    <ClInclude Include="src\commands\CommandMeta.h">
+      <Filter>Header Files\src\commands</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include=".gitattributes" />

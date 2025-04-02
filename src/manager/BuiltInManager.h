@@ -4,36 +4,23 @@
 #include <string>
 #include <map>
 
+#include "ShellEngine.h"
+#include "CommandMeta.h"
 #include "Command.h"
-#include "EchoCommand.h"
-#include "ClsCommand.h"
-#include "PauseCommand.h"
-#include "QuitCommand.h"
-#include "HelpCommand.h"
-#include "MoreCommand.h"
-#include "TypeCommand.h"
-#include "WhoamiCommand.h"
 
 class BuiltInManager
 {
 public:
-    BuiltInManager();
+    BuiltInManager(ShellEngine& shell);
 
-    bool isBuiltIn(const std::string& name) const;
-    Command* getBuiltIn(const std::string& name) const;
-    const std::map<std::string, Command*>& getAllCommands() const;
+    bool isBuiltIn(const std::string& name) const { return _registry.find(name) != _registry.end(); }
+    Command* createCommand(const std::string& name) const;
+    
+    const std::map<std::string, std::function<Command* ()>>& getRegistry() const { return _registry; }
 
 private:
-    std::map<std::string, Command*> _builtins;
-
-    EchoCommand _echo;
-    ClsCommand _cls;
-    PauseCommand _pause;
-    QuitCommand _quit;
-    HelpCommand _help;
-    MoreCommand _more;
-    TypeCommand _type;
-    WhoamiCommand _whoami;
+    ShellEngine& _shell;
+    std::map<std::string, std::function<Command*()>> _registry;
 };
 
 #endif

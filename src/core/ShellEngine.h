@@ -3,23 +3,24 @@
 
 #include <string>
 
-class CommandProcessor;
+#include "CommandProcessor.h"
 //class HistoryManager;
-class ShellConfig;
+#include "ShellConfig.h"
 
 class ShellEngine
 {
 public:
-    ShellEngine(CommandProcessor& processor, ShellConfig& config);
+    ShellEngine();
     ~ShellEngine();
 
+    void initialise(CommandProcessor& processor, ShellConfig& config);
     void run();
     void requestShutdown();
 
 private:
-    CommandProcessor& _processor;
+    CommandProcessor* _processor = nullptr;
     //HistoryManager& _history;
-    ShellConfig& _config;
+    ShellConfig* _config = nullptr;
 
     std::string _inputLine;
     bool _isRunning = false;

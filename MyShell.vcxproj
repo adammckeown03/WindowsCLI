@@ -150,6 +150,7 @@
     <ClCompile Include="src\utils\ShellUtils.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="src\commands\CommandMeta.h" />
     <ClInclude Include="src\core\CommandExecutor.h" />
     <ClInclude Include="src\commands\ClsCommand.h" />
     <ClInclude Include="src\commands\Command.h" />

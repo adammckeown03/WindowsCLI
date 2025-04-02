@@ -20,16 +20,16 @@ void HelpCommand::execute(const std::vector<std::string>& args)
 {
     std::cout << "\nBUILT-IN COMMANDS\n==================\n";
 
-    for (const auto& pair : _builtInManager.getAllCommands())
+    for (const auto& [name, factory] : _builtInManager.getRegistry())
     {
-        Command* cmd = pair.second;
-
-        std::cout << "\nNAME\n";
-        std::cout << "    " << cmd->getName() << "\n\n";
-
-        std::cout << "DESCRIPTION\n";
-        std::cout << "    " << cmd->getDescription() << "\n";
+        Command* cmd = factory();
+        if (cmd)
+        {
+            std::cout << "\nNAME\n    " << cmd->getName() << "\n";
+            std::cout << "\nSYNOPSIS\n    " << cmd->getDescription() << "\n";
+            delete cmd;
+        }
     }
 
-    Logger::log(Logger::LogLevel::Debug, "Help Command Executed");
+    Logger::log(Logger::LogLevel::Info, "HelpCommand executed");
 }
