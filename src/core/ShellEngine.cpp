@@ -29,6 +29,8 @@ void ShellEngine::run()
 
     while (_isRunning)
     {
+        Logger::log(Logger::LogLevel::Debug, "Shell Engine main loop running");
+
         std::cout << ShellUtils::getCurrentDirectory() << " > ";
 
         std::getline(std::cin, _inputLine);

@@ -30,6 +30,8 @@ void CommandProcessor::tokeniseInput(const std::string& input)
     {
         return;
     }
+
+    Logger::log(Logger::LogLevel::Debug, "Input Tokenised");
 }
 
 void CommandProcessor::processInput(const std::string& input)
@@ -45,12 +47,16 @@ void CommandProcessor::processInput(const std::string& input)
         Command* cmd = _builtInManager.createCommand(_cmdName);
         if (cmd)
         {
+            Logger::log(Logger::LogLevel::Debug, "Built-in Command Detected, Passed to Built-In Manager");
+
             cmd->execute(_tokens);
             delete cmd;
         }
     }
     else
     {
+        Logger::log(Logger::LogLevel::Debug, "External Command Detected, Passed to Command Executor");
+
         _executor.execute(_tokens);
     }
 }

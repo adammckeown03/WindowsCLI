@@ -28,10 +28,21 @@ BuiltInManager::BuiltInManager(bool* isRunning) :
             return new QuitCommand(_isRunning);
         };
     _registry["help"] = [this]() { return new HelpCommand(*this); };
+
+    Logger::log(Logger::LogLevel::Debug, "Built-In Manager Created");
 }
 
 Command* BuiltInManager::createCommand(const std::string& name) const
 {
     auto it = _registry.find(name);
-    return (it != _registry.end()) ? it->second() : nullptr;
+    if (it != _registry.end())
+    {
+        Logger::log(Logger::LogLevel::Debug, "Command Found: " + name);
+        return it->second();
+    }
+    else
+    {
+        Logger::log(Logger::LogLevel::Warning, "Unknown command: " + name);
+        return nullptr;
+    }
 }

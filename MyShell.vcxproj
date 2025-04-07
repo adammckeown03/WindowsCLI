@@ -104,7 +104,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <AdditionalIncludeDirectories>C:\Users\amckeown\vcpkg;C:\Users\amckeown\source\repos\MyShell\src;C:\Users\amckeown\source\repos\MyShell\src\commands;C:\Users\amckeown\source\repos\MyShell\src\core;C:\Users\amckeown\source\repos\MyShell\src\manager;C:\Users\amckeown\source\repos\MyShell\src\utils</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\amckeown\vcpkg;C:\Users\amckeown\source\repos\MyShell\src;C:\Users\amckeown\source\repos\MyShell\src\commands;C:\Users\amckeown\source\repos\MyShell\src\core;C:\Users\amckeown\source\repos\MyShell\src\manager;C:\Users\amckeown\source\repos\MyShell\src\utils;C:\Users\amckeown\source\repos\MyShell\src\testcases</AdditionalIncludeDirectories>
       <LanguageStandard>stdcpp17</LanguageStandard>
     </ClCompile>
     <Link>
@@ -149,10 +149,10 @@
     <ClCompile Include="src\manager\IOManager.cpp" />
     <ClCompile Include="src\utils\Logger.cpp" />
     <ClCompile Include="src\utils\ShellUtils.cpp" />
+    <ClCompile Include="src\testcases\TestCases.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\commands\CdCommand.h" />
-    <ClInclude Include="src\commands\CommandMeta.h" />
     <ClInclude Include="src\core\CommandExecutor.h" />
     <ClInclude Include="src\commands\ClsCommand.h" />
     <ClInclude Include="src\commands\Command.h" />
@@ -172,6 +172,7 @@
     <ClInclude Include="src\manager\IOManager.h" />
     <ClInclude Include="src\utils\Logger.h" />
     <ClInclude Include="src\utils\ShellUtils.h" />
+    <ClInclude Include="src\testcases\TestCases.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include=".gitattributes" />

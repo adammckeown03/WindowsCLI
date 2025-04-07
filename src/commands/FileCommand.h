@@ -5,6 +5,7 @@
 #include <fstream>
 
 #include "Command.h"
+#include "Logger.h"
 
 class FileCommand : public Command
 {
@@ -13,7 +14,10 @@ public:
 
 protected:
     FileCommand(const char* name, const char* description)
-        : Command(name, description) {}
+        : Command(name, description) 
+    {
+        Logger::log(Logger::LogLevel::Debug, "File Command created");
+    }
 
     bool fileExists(const std::string& path) const;
     bool openFile(const std::string& path);

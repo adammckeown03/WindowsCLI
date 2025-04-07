@@ -42,6 +42,12 @@
     <Filter Include="Config">
       <UniqueIdentifier>{52c3be9d-ab8a-4782-b254-f1797ec448aa}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Header Files\src\testcases">
+      <UniqueIdentifier>{88bdbcbe-2554-4ff5-83c9-eede19ea6f10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\testcases">
+      <UniqueIdentifier>{a16fbf99-855b-412c-b3a2-acb3d29fe974}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\Main.cpp">
@@ -104,6 +110,9 @@
     <ClCompile Include="src\commands\CdCommand.cpp">
       <Filter>Source Files\src\commands</Filter>
     </ClCompile>
+    <ClCompile Include="src\testcases\TestCases.cpp">
+      <Filter>Source Files\src\testcases</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\manager\BuiltInManager.h">
@@ -163,11 +172,11 @@
     <ClInclude Include="src\core\CommandExecutor.h">
       <Filter>Header Files\src\core</Filter>
     </ClInclude>
-    <ClInclude Include="src\commands\CommandMeta.h">
-      <Filter>Header Files\src\commands</Filter>
-    </ClInclude>
     <ClInclude Include="src\commands\CdCommand.h">
       <Filter>Header Files\src\commands</Filter>
+    </ClInclude>
+    <ClInclude Include="src\testcases\TestCases.h">
+      <Filter>Header Files\src\testcases</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

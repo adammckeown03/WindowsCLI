@@ -10,7 +10,10 @@
 #include <cstdlib> 
 #include <iomanip> 
 
+#include "Command.h"
+#include "BuiltInManager.h"
 #include "ShellUtils.h"
+#include "Logger.h"
 
 using namespace std::chrono;
 
@@ -20,9 +23,7 @@ void ShellUtils::welcome()
     std::cout << "|                                       |" << std::endl;
     std::cout << "|              MyShell                  |" << std::endl;
     std::cout << "|                                       |" << std::endl;
-
     std::cout << "|           Name: " << std::left << std::setw(22) << getUsername() << "|" << std::endl;
-
     std::cout << "|                                       |" << std::endl;
     std::cout << "|                                       |" << std::endl;
     std::cout << "+---------------------------------------+" << std::endl;
@@ -65,6 +66,8 @@ std::string ShellUtils::getCurrentDirectory()
     if (_getcwd(buffer, sizeof(buffer)) != nullptr)
     {
         return std::string(buffer);
+
+        Logger::log(Logger::LogLevel::Info, "Current Working Directory: " + getCurrentDirectory());
     }
     else
     {
@@ -77,4 +80,21 @@ std::string ShellUtils::getUsername()
 {
     const char* name = std::getenv("USERNAME");
     return name ? std::string(name) : "Unknown";
+
+    Logger::log(Logger::LogLevel::Info, "Username: " + getUsername());
+}
+
+void ShellUtils::CreateAndRunCommand(BuiltInManager& manager, const std::string& name)
+{
+    Command* cmd = manager.createCommand(name);
+    if (cmd)
+    {
+        Logger::log(Logger::LogLevel::Test, "Executing command: " + name);
+        cmd->execute({ name });
+        delete cmd;
+    }
+    else
+    {
+        Logger::log(Logger::LogLevel::Warning, "Command not found: " + name);
+    }
 }

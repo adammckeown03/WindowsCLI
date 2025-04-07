@@ -69,5 +69,4 @@ void Logger::startTestCase(const std::string& testCaseName)
     {
         _logFile << header << std::endl;
     }
-    std::cout << header << std::endl;
 }

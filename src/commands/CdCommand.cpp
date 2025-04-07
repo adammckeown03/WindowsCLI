@@ -8,12 +8,12 @@
 CdCommand::CdCommand() : 
     Command("cd", "Changes the current working directory")
 {
-    Logger::log(Logger::LogLevel::Debug, "CdCommand created");
+    Logger::log(Logger::LogLevel::Debug, "Cd Command created");
 }
 
 CdCommand::~CdCommand()
 {
-    Logger::log(Logger::LogLevel::Debug, "CdCommand destroyed");
+    Logger::log(Logger::LogLevel::Debug, "Cd Command destroyed");
 }
 
 void CdCommand::execute(const std::vector<std::string>& args)
@@ -43,4 +43,5 @@ void CdCommand::execute(const std::vector<std::string>& args)
 #endif
         perror("cd error");
     }
+    Logger::log(Logger::LogLevel::Debug, "Cd Command Executed");
 }

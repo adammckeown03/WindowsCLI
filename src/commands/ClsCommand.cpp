@@ -19,5 +19,5 @@ void ClsCommand::execute(const std::vector<std::string>& args)
 #ifdef _WIN32
     system("cls");
 #endif
-    Logger::log(Logger::LogLevel::Debug, "Cls Command Executed");
+    Logger::log(Logger::LogLevel::Debug, "Clear Command Executed");
 }

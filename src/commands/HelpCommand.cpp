@@ -30,6 +30,5 @@ void HelpCommand::execute(const std::vector<std::string>& args)
             delete cmd;
         }
     }
-
-    Logger::log(Logger::LogLevel::Info, "HelpCommand executed");
+    Logger::log(Logger::LogLevel::Info, "Help Command executed");
 }

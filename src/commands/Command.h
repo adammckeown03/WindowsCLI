@@ -4,6 +4,8 @@
 #include <vector>
 #include <string>
 
+#include "Logger.h"
+
 class Command
 {
 public:
@@ -16,7 +18,10 @@ public:
 
 protected:
     Command(const char* name, const char* description)
-        : _name(name), _description(description) {}
+        : _name(name), _description(description)
+    {
+        Logger::log(Logger::LogLevel::Debug, "Abstract Command created");
+    }
 
     const char* _name = nullptr;
     const char* _description = nullptr;

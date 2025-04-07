@@ -3,8 +3,8 @@
 
 #include <string>
 #include <map>
+#include <functional>
 
-#include "CommandMeta.h"
 #include "Command.h"
 
 class BuiltInManager
