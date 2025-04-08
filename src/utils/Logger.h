@@ -20,7 +20,7 @@ public:
     };
 
     static void log(const LogLevel& loglevel, const std::string& message);
-    static void startTestCase(const std::string& testCaseName);
+    static void header(const std::string& testCaseName);
 
 private:
     static std::ofstream _logFile;

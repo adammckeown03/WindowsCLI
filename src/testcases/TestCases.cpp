@@ -23,7 +23,7 @@ namespace TestCases
 {
     void testCase1_CreateCommandsOnStack()
     {
-        Logger::startTestCase("Test Case 1: Creating Commands on Stack");
+        Logger::header("Test Case 1: Creating Commands on Stack");
 
         CdCommand cd;
         EchoCommand echo;
@@ -34,7 +34,7 @@ namespace TestCases
 
     void testCase2_CreateCommandsOnHeap()
     {
-        Logger::startTestCase("Test Case 2: Creating Commands on Heap");
+        Logger::header("Test Case 2: Creating Commands on Heap");
 
         PauseCommand* pause = new PauseCommand;
         WhoamiCommand* whoami = new WhoamiCommand;
@@ -49,7 +49,7 @@ namespace TestCases
 
     void testCase3_TypeCommand()
     {
-        Logger::startTestCase("Test Case 3: Type Command Execution");
+        Logger::header("Test Case 3: Type Command Execution");
 
         TypeCommand type;
         type.execute({ "type", "shell_config.yaml" });
@@ -59,7 +59,7 @@ namespace TestCases
     
     void testCase4_MoreCommand()
     {
-        Logger::startTestCase("Test Case 4: More Command Execution");
+        Logger::header("Test Case 4: More Command Execution");
 
         MoreCommand more;
         more.execute({ "more", "shell_config.yaml" });
@@ -69,19 +69,22 @@ namespace TestCases
 
     void testCase5_CdCommand()
     {
-        Logger::startTestCase("Test Case 5: Changing Directory");
+        Logger::header("Test Case 5: Changing Directory");
 
-        Logger::log(Logger::LogLevel::Test, "Before change: " + ShellUtils::getCurrentDirectory());
+        Logger::log(Logger::LogLevel::Test, "Current Directory: " + ShellUtils::getCurrentDirectory());
         CdCommand cd;
         cd.execute({ "cd", "src" });
-        Logger::log(Logger::LogLevel::Test, "After change: " + ShellUtils::getCurrentDirectory());
+        Logger::log(Logger::LogLevel::Test, "cd src : " + ShellUtils::getCurrentDirectory());
+
+        cd.execute({ "cd", "." });
+        Logger::log(Logger::LogLevel::Test, "cd . : " + ShellUtils::getCurrentDirectory());
 
         Logger::log(Logger::LogLevel::Test, "Test Case 5 Completed");
     }
 
     void testCase6_CommandProcessing()
     {
-        Logger::startTestCase("Test Case 6: Processing Input");
+        Logger::header("Test Case 6: Processing Input");
 
         ShellEngine engine;
         CommandExecutor executor;
@@ -96,28 +99,28 @@ namespace TestCases
 
     void testCase7_CreateAndRunCommands()
     {
-        Logger::startTestCase("Test Case 7: Create and Run Commands");
+        Logger::header("Test Case 7: Create and Run Commands");
 
         ShellEngine shell;
         BuiltInManager manager(shell.getRunningFlag());
 
-        Logger::startTestCase("Test Case: Create and Run cls");
-        ShellUtils::CreateAndRunCommand(manager, "cls");
-
-        Logger::startTestCase("Test Case: Create and Run pause");
+        Logger::header("Test Case: Create and Run pause");
         ShellUtils::CreateAndRunCommand(manager, "pause");
 
-        Logger::startTestCase("Test Case: Create and Run whoami");
+        Logger::header("Test Case: Create and Run whoami");
         ShellUtils::CreateAndRunCommand(manager, "whoami");
 
-        Logger::startTestCase("Test Case: Create and Run help");
+        Logger::header("Test Case: Create and Run help");
         ShellUtils::CreateAndRunCommand(manager, "help");
 
-        Logger::startTestCase("Test Case: Create and Run Unknown Command");
+        Logger::header("Test Case: Create and Run Unknown Command");
         ShellUtils::CreateAndRunCommand(manager, "slc");
 
-        Logger::startTestCase("Test Case: Create and Run quit");
+        Logger::header("Test Case: Create and Run quit");
         ShellUtils::CreateAndRunCommand(manager, "quit");
+
+        Logger::header("Test Case: Create and Run cls");
+        ShellUtils::CreateAndRunCommand(manager, "cls");
 
         Logger::log(Logger::LogLevel::Test, "Test Case 7 completed");
     }

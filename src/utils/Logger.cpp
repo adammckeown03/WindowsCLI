@@ -61,7 +61,7 @@ void Logger::log(const LogLevel& loglevel, const std::string& message)
     }
 }
 
-void Logger::startTestCase(const std::string& testCaseName)
+void Logger::header(const std::string& testCaseName)
 {
     std::string header = "\n-- " + testCaseName + " --";
 

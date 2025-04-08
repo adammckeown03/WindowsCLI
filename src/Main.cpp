@@ -12,7 +12,7 @@ int main()
 {
     Logger logger;
 
-    Logger::startTestCase("Starting test execution");
+    Logger::header("Starting test execution");
 
     testCase1_CreateCommandsOnStack();
     testCase2_CreateCommandsOnHeap();
@@ -24,7 +24,7 @@ int main()
 
     Logger::log(Logger::LogLevel::Info, "Ending test execution");
 
-    Logger::startTestCase("Starting Shell Execution");
+    Logger::header("Starting Shell Execution");
 
     ShellConfig config;
     CommandExecutor executor;
