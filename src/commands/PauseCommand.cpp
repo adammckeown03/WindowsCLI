@@ -1,5 +1,6 @@
 #include <cstdlib> 
 
+#include "Command.h"
 #include "PauseCommand.h"
 #include "Logger.h"
 

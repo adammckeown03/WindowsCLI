@@ -1,7 +1,7 @@
 #ifndef ECHOCOMMAND_H
 #define ECHOCOMMAND_H
 
-#include "Command.h"
+class Command;
 
 class EchoCommand : public Command
 {

@@ -53,7 +53,6 @@ void Logger::log(const LogLevel& loglevel, const string& message)
     string levelTag = logLevelToString(loglevel);
     string logMessage = timestamp + " " + levelTag + " | " + message;
 
-
     if (_logFile.is_open())
     {
         _logFile << logMessage << endl;

@@ -1,7 +1,7 @@
 #ifndef CDCOMMAND_H
 #define CDCOMMAND_H
 
-#include "Command.h"
+class Command;
 
 class CdCommand : public Command
 {

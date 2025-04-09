@@ -1,7 +1,7 @@
 #ifndef WHOAMI_H
 #define WHOAMI_H
 
-#include "Command.h"
+class Command;
 
 class WhoamiCommand : public Command
 {

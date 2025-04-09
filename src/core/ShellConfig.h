@@ -27,15 +27,11 @@ private:
     static ShellConfig* _instance;
 
     std::string _version;
-    
     bool _showTime = false;
     bool _showLogs = false;
-
     std::string _textColour = "default";
     std::string _backgroundColour = "default";
-    
     std::map<std::string, std::string> _aliases;
-
     bool _showTokens = false;
     std::string _logLevel = "info";
 };

@@ -2,6 +2,7 @@
 #include <direct.h>
 #include <filesystem>
 
+#include "Command.h"
 #include "CdCommand.h"
 #include "Logger.h"
 

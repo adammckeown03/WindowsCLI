@@ -1,7 +1,7 @@
 #ifndef QUITCOMMAND_H
 #define QUITCOMMAND_H
 
-#include "Command.h"
+class Command;
 
 class QuitCommand : public Command
 {

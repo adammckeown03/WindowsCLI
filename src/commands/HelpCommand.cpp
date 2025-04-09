@@ -1,5 +1,6 @@
 #include <iostream>
 
+#include "Command.h"
 #include "HelpCommand.h"
 #include "BuiltInManager.h"
 #include "Logger.h"
@@ -22,15 +23,10 @@ void HelpCommand::execute(const vector<string>& args)
 {
     cout << "\nBUILT-IN COMMANDS\n==================" << endl;
 
-    for (const auto& [name, factory] : _builtInManager.getRegistry())
+    for (const auto& [name, cmdPtr] : _builtInManager.getAllCommands())
     {
-        Command* cmd = factory();
-        if (cmd)
-        {
-            cout << "\nNAME\n    " << cmd->getName() << endl;
-            cout << "\nSYNOPSIS\n    " << cmd->getDescription() << endl;
-            delete cmd;
-        }
+        cout << "\nNAME\n    " << cmdPtr->getName() << endl;
+        cout << "\nSYNOPSIS\n    " << cmdPtr->getDescription() << endl;
     }
     Logger::log(Logger::LogLevel::Info, "Help Command executed");
 }

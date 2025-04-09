@@ -1,6 +1,7 @@
 #include <iostream>
 #include <sstream>
 
+#include "Command.h"
 #include "EchoCommand.h"
 #include "Logger.h"
 
@@ -25,7 +26,6 @@ void EchoCommand::execute(const vector<string>& args)
     {
         cout << args[i] << " ";
         oss << args[i] << " ";
-
     }
     cout << endl;
 

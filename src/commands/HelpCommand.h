@@ -1,7 +1,7 @@
 #ifndef HELPCOMMAND_H
 #define HELPCOMMAND_H
 
-#include "Command.h"
+class Command;
 
 class BuiltInManager;
 

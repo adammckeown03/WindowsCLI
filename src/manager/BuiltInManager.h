@@ -3,7 +3,7 @@
 
 #include <string>
 #include <map>
-#include <functional>
+#include <memory>
 
 #include "Command.h"
 
@@ -13,12 +13,11 @@ public:
     BuiltInManager();
 
     bool isBuiltIn(const std::string& name) const { return _registry.find(name) != _registry.cend(); }
-    Command* createCommand(const std::string& name) const;
-    const std::map<std::string, std::function<Command* ()>>& getRegistry() const { return _registry; }
+    Command* getCommand(const std::string& name);
+    const std::map<std::string, std::unique_ptr<Command>>& getAllCommands() const { return _registry; }
 
 private:
-    std::map<std::string, std::function<Command*()>> _registry;
-
+    std::map<std::string, std::unique_ptr<Command>> _registry;
 };
 
 #endif

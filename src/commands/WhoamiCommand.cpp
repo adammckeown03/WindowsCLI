@@ -1,5 +1,6 @@
 #include <iostream>
 
+#include "Command.h"
 #include "WhoamiCommand.h"
 #include "ShellUtils.h"
 #include "Logger.h"

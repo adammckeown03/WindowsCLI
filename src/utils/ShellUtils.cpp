@@ -71,12 +71,11 @@ string ShellUtils::getUsername()
 
 void ShellUtils::CreateAndRunCommand(BuiltInManager& manager, const string& name)
 {
-    Command* cmd = manager.createCommand(name);
+    Command* cmd = manager.getCommand(name);
     if (cmd)
     {
         Logger::log(Logger::LogLevel::Test, "Executing command: " + name);
-        cmd->execute({ name });
-        delete cmd;
+        cmd->execute(std::vector<std::string>{ name });
     }
     else
     {

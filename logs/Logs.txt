@@ -1,291 +1,260 @@
-Mon Apr  7 16:50:56 2025 [INFO] | Log file opened successfully
+2025-04-09 19:30:14 [INFO] | Log file opened successfully
 
 -- Starting test execution --
 
 -- Test Case 1: Creating Commands on Stack --
-Mon Apr  7 16:50:56 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Cd Command created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Echo Command Created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Clear Command Created
-Mon Apr  7 16:50:56 2025 [Test] | Test Case 1 Completed
-Mon Apr  7 16:50:56 2025 [DEBUG] | Clear Command Destroyed
-Mon Apr  7 16:50:56 2025 [DEBUG] | Echo Command Destroyed
-Mon Apr  7 16:50:56 2025 [DEBUG] | Cd Command destroyed
+2025-04-09 19:30:14 [DEBUG] | Cd Command created
+2025-04-09 19:30:14 [DEBUG] | Echo Command Created
+2025-04-09 19:30:14 [DEBUG] | Clear Command Created
+2025-04-09 19:30:14 [Test] | Test Case 1 Completed
+2025-04-09 19:30:14 [DEBUG] | Clear Command Destroyed
+2025-04-09 19:30:14 [DEBUG] | Echo Command Destroyed
+2025-04-09 19:30:14 [DEBUG] | Cd Command destroyed
 
 -- Test Case 2: Creating Commands on Heap --
-Mon Apr  7 16:50:56 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Pause Command Created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Whoami Command Created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:56 2025 [DEBUG] | File Command created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Type Command Created
-Mon Apr  7 16:50:56 2025 [Test] | Test Case 2 Completed
-Mon Apr  7 16:50:56 2025 [DEBUG] | Pause Command Destroyed
-Mon Apr  7 16:50:56 2025 [DEBUG] | Whoami Command Destroyed
-Mon Apr  7 16:50:56 2025 [DEBUG] | Type Command Destroyed
+2025-04-09 19:30:14 [DEBUG] | Pause Command Created
+2025-04-09 19:30:14 [DEBUG] | Whoami Command Created
+2025-04-09 19:30:14 [DEBUG] | Type Command Created
+2025-04-09 19:30:14 [Test] | Test Case 2 Completed
+2025-04-09 19:30:14 [DEBUG] | Pause Command Destroyed
+2025-04-09 19:30:14 [DEBUG] | Whoami Command Destroyed
+2025-04-09 19:30:14 [DEBUG] | Type Command Destroyed
 
 -- Test Case 3: Type Command Execution --
-Mon Apr  7 16:50:56 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:56 2025 [DEBUG] | File Command created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Type Command Created
-Mon Apr  7 16:50:56 2025 [INFO] | prompt: "MyShell> "
-Mon Apr  7 16:50:56 2025 [INFO] | version: "1.0.0"
-Mon Apr  7 16:50:56 2025 [INFO] | welcome_message: "Welcome to MyShell! Ready for commands."
-Mon Apr  7 16:50:56 2025 [DEBUG] | File Closed
-Mon Apr  7 16:50:56 2025 [DEBUG] | Type Command Executed
-Mon Apr  7 16:50:56 2025 [Test] | Test Case 3 Completed
-Mon Apr  7 16:50:56 2025 [DEBUG] | Type Command Destroyed
+2025-04-09 19:30:14 [DEBUG] | Type Command Created
+2025-04-09 19:30:14 [INFO] | version: "1.0.0"
+2025-04-09 19:30:14 [INFO] | 
+2025-04-09 19:30:14 [INFO] | show_time_on_start: true
+2025-04-09 19:30:14 [INFO] | show_logs_in_terminal: true
+2025-04-09 19:30:14 [INFO] | 
+2025-04-09 19:30:14 [INFO] | text_colour: green
+2025-04-09 19:30:14 [INFO] | background_colour: black
+2025-04-09 19:30:14 [INFO] | 
+2025-04-09 19:30:14 [INFO] | aliases:
+2025-04-09 19:30:14 [INFO] |   clear: cls
+2025-04-09 19:30:14 [INFO] |   q: quit
+2025-04-09 19:30:14 [INFO] |   h: help
+2025-04-09 19:30:14 [INFO] |   p: pause
+2025-04-09 19:30:14 [INFO] |   e: echo
+2025-04-09 19:30:14 [INFO] |   who: whoami
+2025-04-09 19:30:14 [INFO] | 
+2025-04-09 19:30:14 [INFO] | debug:
+2025-04-09 19:30:14 [INFO] |   show_tokens: true
+2025-04-09 19:30:14 [INFO] |   log_level: info
+2025-04-09 19:30:14 [DEBUG] | File Closed
+2025-04-09 19:30:14 [DEBUG] | Type Command Executed
+2025-04-09 19:30:14 [Test] | Test Case 3 Completed
+2025-04-09 19:30:14 [DEBUG] | Type Command Destroyed
 
 -- Test Case 4: More Command Execution --
-Mon Apr  7 16:50:56 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:56 2025 [DEBUG] | File Command created
-Mon Apr  7 16:50:56 2025 [DEBUG] | More Command Created
-Mon Apr  7 16:50:56 2025 [INFO] | prompt: "MyShell> "
-Mon Apr  7 16:50:56 2025 [INFO] | version: "1.0.0"
-Mon Apr  7 16:50:56 2025 [INFO] | welcome_message: "Welcome to MyShell! Ready for commands."
-Mon Apr  7 16:50:56 2025 [DEBUG] | File Closed
-Mon Apr  7 16:50:56 2025 [DEBUG] | More Command Executed
-Mon Apr  7 16:50:56 2025 [Test] | Test Case 4 Completed
-Mon Apr  7 16:50:56 2025 [DEBUG] | More Command Destroyed
+2025-04-09 19:30:14 [DEBUG] | More Command Created
+2025-04-09 19:30:14 [INFO] | version: "1.0.0"
+2025-04-09 19:30:14 [INFO] | 
+2025-04-09 19:30:14 [INFO] | show_time_on_start: true
+2025-04-09 19:30:14 [INFO] | show_logs_in_terminal: true
+2025-04-09 19:30:14 [INFO] | 
+2025-04-09 19:30:14 [INFO] | text_colour: green
+2025-04-09 19:30:14 [INFO] | background_colour: black
+2025-04-09 19:30:14 [INFO] | 
+2025-04-09 19:30:14 [INFO] | aliases:
+2025-04-09 19:30:14 [INFO] |   clear: cls
+2025-04-09 19:30:14 [INFO] |   q: quit
+2025-04-09 19:30:14 [INFO] |   h: help
+2025-04-09 19:30:14 [INFO] |   p: pause
+2025-04-09 19:30:14 [INFO] |   e: echo
+2025-04-09 19:30:14 [INFO] |   who: whoami
+2025-04-09 19:30:14 [INFO] | 
+2025-04-09 19:30:14 [INFO] | debug:
+2025-04-09 19:30:14 [INFO] |   show_tokens: true
+2025-04-09 19:30:14 [INFO] |   log_level: info
+2025-04-09 19:30:14 [DEBUG] | File Closed
+2025-04-09 19:30:14 [DEBUG] | More Command Executed
+2025-04-09 19:30:14 [Test] | Test Case 4 Completed
+2025-04-09 19:30:14 [DEBUG] | More Command Destroyed
 
 -- Test Case 5: Changing Directory --
-Mon Apr  7 16:50:56 2025 [Test] | Before change: C:\Users\amckeown\source\repos\MyShell
-Mon Apr  7 16:50:56 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Cd Command created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Cd Command Executed
-Mon Apr  7 16:50:56 2025 [Test] | After change: C:\Users\amckeown\source\repos\MyShell\src
-Mon Apr  7 16:50:56 2025 [Test] | Test Case 5 Completed
-Mon Apr  7 16:50:56 2025 [DEBUG] | Cd Command destroyed
+2025-04-09 19:30:14 [Test] | Current Directory: C:\Users\amckeown\source\repos\MyShell
+2025-04-09 19:30:14 [DEBUG] | Cd Command created
+2025-04-09 19:30:14 [DEBUG] | Cd Command Executed
+2025-04-09 19:30:14 [Test] | cd src : C:\Users\amckeown\source\repos\MyShell\src
+2025-04-09 19:30:14 [DEBUG] | Cd Command Executed
+2025-04-09 19:30:14 [Test] | cd . : C:\Users\amckeown\source\repos\MyShell
+2025-04-09 19:30:14 [Test] | Test Case 5 Completed
+2025-04-09 19:30:14 [DEBUG] | Cd Command destroyed
 
 -- Test Case 6: Processing Input --
-Mon Apr  7 16:50:56 2025 [DEBUG] | Shell Engine Created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Command Executor Created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Built-In Manager Created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Command Processor Created
-Mon Apr  7 16:50:56 2025 [Test] | Testing processor: echo Hello World
-Mon Apr  7 16:50:56 2025 [DEBUG] | Input Tokenised
-Mon Apr  7 16:50:56 2025 [DEBUG] | Command Found: echo
-Mon Apr  7 16:50:56 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Echo Command Created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
-Mon Apr  7 16:50:56 2025 [INFO] | Echo Command Input: Hello World 
-Mon Apr  7 16:50:56 2025 [DEBUG] | Echo Command Executed
-Mon Apr  7 16:50:56 2025 [DEBUG] | Echo Command Destroyed
-Mon Apr  7 16:50:56 2025 [Test] | Test Case 6 Completed
-Mon Apr  7 16:50:56 2025 [DEBUG] | Command Executor Destroyed
-Mon Apr  7 16:50:56 2025 [DEBUG] | Shell Engine Destroyed
+2025-04-09 19:30:14 [DEBUG] | Command Executor Created
+2025-04-09 19:30:14 [DEBUG] | Echo Command Created
+2025-04-09 19:30:14 [DEBUG] | Cd Command created
+2025-04-09 19:30:14 [DEBUG] | Clear Command Created
+2025-04-09 19:30:14 [DEBUG] | Pause Command Created
+2025-04-09 19:30:14 [DEBUG] | Whoami Command Created
+2025-04-09 19:30:14 [DEBUG] | Type Command Created
+2025-04-09 19:30:14 [DEBUG] | More Command Created
+2025-04-09 19:30:14 [DEBUG] | Quit Command Created
+2025-04-09 19:30:14 [DEBUG] | Help Command Created
+2025-04-09 19:30:14 [DEBUG] | Built-In Manager Created
+2025-04-09 19:30:14 [DEBUG] | Command Processor Created
+2025-04-09 19:30:14 [Test] | Testing processor: echo Hello World
+2025-04-09 19:30:14 [DEBUG] | Input Tokenised
+2025-04-09 19:30:14 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
+2025-04-09 19:30:14 [INFO] | Echo Command Input: Hello World 
+2025-04-09 19:30:14 [DEBUG] | Echo Command Executed
+2025-04-09 19:30:14 [Test] | Test Case 6 Completed
+2025-04-09 19:30:14 [DEBUG] | Whoami Command Destroyed
+2025-04-09 19:30:14 [DEBUG] | Type Command Destroyed
+2025-04-09 19:30:14 [DEBUG] | Quit Command Destroyed
+2025-04-09 19:30:14 [DEBUG] | Pause Command Destroyed
+2025-04-09 19:30:14 [DEBUG] | More Command Destroyed
+2025-04-09 19:30:14 [DEBUG] | Help Command Destroyed
+2025-04-09 19:30:14 [DEBUG] | Echo Command Destroyed
+2025-04-09 19:30:14 [DEBUG] | Clear Command Destroyed
+2025-04-09 19:30:14 [DEBUG] | Cd Command destroyed
+2025-04-09 19:30:14 [DEBUG] | Command Executor Destroyed
 
 -- Test Case 7: Create and Run Commands --
-Mon Apr  7 16:50:56 2025 [DEBUG] | Shell Engine Created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Built-In Manager Created
-
--- Test Case: Create and Run cls --
-Mon Apr  7 16:50:56 2025 [DEBUG] | Command Found: cls
-Mon Apr  7 16:50:56 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Clear Command Created
-Mon Apr  7 16:50:56 2025 [Test] | Executing command: cls
-Mon Apr  7 16:50:56 2025 [DEBUG] | Clear Command Executed
-Mon Apr  7 16:50:56 2025 [DEBUG] | Clear Command Destroyed
+2025-04-09 19:30:14 [DEBUG] | Echo Command Created
+2025-04-09 19:30:14 [DEBUG] | Cd Command created
+2025-04-09 19:30:14 [DEBUG] | Clear Command Created
+2025-04-09 19:30:14 [DEBUG] | Pause Command Created
+2025-04-09 19:30:14 [DEBUG] | Whoami Command Created
+2025-04-09 19:30:14 [DEBUG] | Type Command Created
+2025-04-09 19:30:14 [DEBUG] | More Command Created
+2025-04-09 19:30:14 [DEBUG] | Quit Command Created
+2025-04-09 19:30:14 [DEBUG] | Help Command Created
+2025-04-09 19:30:14 [DEBUG] | Built-In Manager Created
 
 -- Test Case: Create and Run pause --
-Mon Apr  7 16:50:56 2025 [DEBUG] | Command Found: pause
-Mon Apr  7 16:50:56 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:56 2025 [DEBUG] | Pause Command Created
-Mon Apr  7 16:50:56 2025 [Test] | Executing command: pause
-Mon Apr  7 16:50:57 2025 [DEBUG] | Pause Command Executed
-Mon Apr  7 16:50:57 2025 [DEBUG] | Pause Command Destroyed
+2025-04-09 19:30:14 [Test] | Executing command: pause
+2025-04-09 19:30:19 [DEBUG] | Pause Command Executed
 
 -- Test Case: Create and Run whoami --
-Mon Apr  7 16:50:57 2025 [DEBUG] | Command Found: whoami
-Mon Apr  7 16:50:57 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Whoami Command Created
-Mon Apr  7 16:50:57 2025 [Test] | Executing command: whoami
-Mon Apr  7 16:50:57 2025 [DEBUG] | Whoami Command Executed
-Mon Apr  7 16:50:57 2025 [DEBUG] | Whoami Command Destroyed
+2025-04-09 19:30:19 [Test] | Executing command: whoami
+2025-04-09 19:30:19 [DEBUG] | Whoami Command Executed
 
 -- Test Case: Create and Run help --
-Mon Apr  7 16:50:57 2025 [DEBUG] | Command Found: help
-Mon Apr  7 16:50:57 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Help Command Created
-Mon Apr  7 16:50:57 2025 [Test] | Executing command: help
-Mon Apr  7 16:50:57 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Cd Command created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Cd Command destroyed
-Mon Apr  7 16:50:57 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Clear Command Created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Clear Command Destroyed
-Mon Apr  7 16:50:57 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Echo Command Created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Echo Command Destroyed
-Mon Apr  7 16:50:57 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Help Command Created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Help Command Destroyed
-Mon Apr  7 16:50:57 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:57 2025 [DEBUG] | File Command created
-Mon Apr  7 16:50:57 2025 [DEBUG] | More Command Created
-Mon Apr  7 16:50:57 2025 [DEBUG] | More Command Destroyed
-Mon Apr  7 16:50:57 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Pause Command Created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Pause Command Destroyed
-Mon Apr  7 16:50:57 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Quit Command Created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Quit Command Destroyed
-Mon Apr  7 16:50:57 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:57 2025 [DEBUG] | File Command created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Type Command Created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Type Command Destroyed
-Mon Apr  7 16:50:57 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Whoami Command Created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Whoami Command Destroyed
-Mon Apr  7 16:50:57 2025 [INFO] | Help Command executed
-Mon Apr  7 16:50:57 2025 [DEBUG] | Help Command Destroyed
+2025-04-09 19:30:19 [Test] | Executing command: help
+2025-04-09 19:30:19 [INFO] | Help Command executed
 
 -- Test Case: Create and Run Unknown Command --
-Mon Apr  7 16:50:57 2025 [WARNING] | Unknown command: slc
-Mon Apr  7 16:50:57 2025 [WARNING] | Command not found: slc
+2025-04-09 19:30:19 [WARNING] | Command not found: slc
 
 -- Test Case: Create and Run quit --
-Mon Apr  7 16:50:57 2025 [DEBUG] | Command Found: quit
-Mon Apr  7 16:50:57 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Quit Command Created
-Mon Apr  7 16:50:57 2025 [Test] | Executing command: quit
-Mon Apr  7 16:50:57 2025 [DEBUG] | Quit Command Executed
-Mon Apr  7 16:50:57 2025 [DEBUG] | Quit Command Destroyed
-Mon Apr  7 16:50:57 2025 [Test] | Test Case 7 completed
-Mon Apr  7 16:50:57 2025 [DEBUG] | Shell Engine Destroyed
-Mon Apr  7 16:50:57 2025 [INFO] | Ending test execution
+2025-04-09 19:30:19 [Test] | Executing command: quit
+2025-04-09 19:30:19 [DEBUG] | Quit Command Executed
+
+-- Test Case: Create and Run cls --
+2025-04-09 19:30:19 [Test] | Executing command: cls
+2025-04-09 19:30:19 [DEBUG] | Clear Command Executed
+2025-04-09 19:30:19 [Test] | Test Case 7 completed
+2025-04-09 19:30:19 [DEBUG] | Whoami Command Destroyed
+2025-04-09 19:30:19 [DEBUG] | Type Command Destroyed
+2025-04-09 19:30:19 [DEBUG] | Quit Command Destroyed
+2025-04-09 19:30:19 [DEBUG] | Pause Command Destroyed
+2025-04-09 19:30:19 [DEBUG] | More Command Destroyed
+2025-04-09 19:30:19 [DEBUG] | Help Command Destroyed
+2025-04-09 19:30:19 [DEBUG] | Echo Command Destroyed
+2025-04-09 19:30:19 [DEBUG] | Clear Command Destroyed
+2025-04-09 19:30:19 [DEBUG] | Cd Command destroyed
+2025-04-09 19:30:19 [INFO] | Ending test execution
 
 -- Starting Shell Execution --
-Mon Apr  7 16:50:57 2025 [DEBUG] | Command Executor Created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Shell Engine Created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Built-In Manager Created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Command Processor Created
-Mon Apr  7 16:50:57 2025 [DEBUG] | Shell Engine main loop running
-Mon Apr  7 16:51:15 2025 [DEBUG] | Input Tokenised
-Mon Apr  7 16:51:15 2025 [DEBUG] | Command Found: more
-Mon Apr  7 16:51:15 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:51:15 2025 [DEBUG] | File Command created
-Mon Apr  7 16:51:15 2025 [DEBUG] | More Command Created
-Mon Apr  7 16:51:15 2025 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
-Mon Apr  7 16:51:15 2025 [DEBUG] | More Command Executed
-Mon Apr  7 16:51:15 2025 [DEBUG] | More Command Destroyed
-Mon Apr  7 16:51:15 2025 [DEBUG] | Shell Engine main loop running
-Mon Apr  7 16:51:27 2025 [DEBUG] | Input Tokenised
-Mon Apr  7 16:51:27 2025 [DEBUG] | Command Found: echo
-Mon Apr  7 16:51:27 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:51:27 2025 [DEBUG] | Echo Command Created
-Mon Apr  7 16:51:27 2025 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
-Mon Apr  7 16:51:27 2025 [INFO] | Echo Command Input: hello world 
-Mon Apr  7 16:51:27 2025 [DEBUG] | Echo Command Executed
-Mon Apr  7 16:51:27 2025 [DEBUG] | Echo Command Destroyed
-Mon Apr  7 16:51:27 2025 [DEBUG] | Shell Engine main loop running
-Mon Apr  7 16:51:30 2025 [DEBUG] | Input Tokenised
-Mon Apr  7 16:51:30 2025 [DEBUG] | Command Found: cls
-Mon Apr  7 16:51:30 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:51:30 2025 [DEBUG] | Clear Command Created
-Mon Apr  7 16:51:30 2025 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
-Mon Apr  7 16:51:30 2025 [DEBUG] | Clear Command Executed
-Mon Apr  7 16:51:30 2025 [DEBUG] | Clear Command Destroyed
-Mon Apr  7 16:51:30 2025 [DEBUG] | Shell Engine main loop running
-Mon Apr  7 16:51:39 2025 [DEBUG] | Input Tokenised
-Mon Apr  7 16:51:39 2025 [DEBUG] | Command Found: whoami
-Mon Apr  7 16:51:39 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:51:39 2025 [DEBUG] | Whoami Command Created
-Mon Apr  7 16:51:39 2025 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
-Mon Apr  7 16:51:39 2025 [DEBUG] | Whoami Command Executed
-Mon Apr  7 16:51:39 2025 [DEBUG] | Whoami Command Destroyed
-Mon Apr  7 16:51:39 2025 [DEBUG] | Shell Engine main loop running
-Mon Apr  7 16:51:48 2025 [DEBUG] | Input Tokenised
-Mon Apr  7 16:51:48 2025 [DEBUG] | Command Found: help
-Mon Apr  7 16:51:48 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:51:48 2025 [DEBUG] | Help Command Created
-Mon Apr  7 16:51:48 2025 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
-Mon Apr  7 16:51:48 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:51:48 2025 [DEBUG] | Cd Command created
-Mon Apr  7 16:51:48 2025 [DEBUG] | Cd Command destroyed
-Mon Apr  7 16:51:48 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:51:48 2025 [DEBUG] | Clear Command Created
-Mon Apr  7 16:51:48 2025 [DEBUG] | Clear Command Destroyed
-Mon Apr  7 16:51:48 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:51:48 2025 [DEBUG] | Echo Command Created
-Mon Apr  7 16:51:48 2025 [DEBUG] | Echo Command Destroyed
-Mon Apr  7 16:51:48 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:51:48 2025 [DEBUG] | Help Command Created
-Mon Apr  7 16:51:48 2025 [DEBUG] | Help Command Destroyed
-Mon Apr  7 16:51:48 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:51:48 2025 [DEBUG] | File Command created
-Mon Apr  7 16:51:48 2025 [DEBUG] | More Command Created
-Mon Apr  7 16:51:48 2025 [DEBUG] | More Command Destroyed
-Mon Apr  7 16:51:48 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:51:48 2025 [DEBUG] | Pause Command Created
-Mon Apr  7 16:51:48 2025 [DEBUG] | Pause Command Destroyed
-Mon Apr  7 16:51:48 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:51:48 2025 [DEBUG] | Quit Command Created
-Mon Apr  7 16:51:48 2025 [DEBUG] | Quit Command Destroyed
-Mon Apr  7 16:51:48 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:51:48 2025 [DEBUG] | File Command created
-Mon Apr  7 16:51:48 2025 [DEBUG] | Type Command Created
-Mon Apr  7 16:51:48 2025 [DEBUG] | Type Command Destroyed
-Mon Apr  7 16:51:48 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:51:48 2025 [DEBUG] | Whoami Command Created
-Mon Apr  7 16:51:48 2025 [DEBUG] | Whoami Command Destroyed
-Mon Apr  7 16:51:48 2025 [INFO] | Help Command executed
-Mon Apr  7 16:51:48 2025 [DEBUG] | Help Command Destroyed
-Mon Apr  7 16:51:48 2025 [DEBUG] | Shell Engine main loop running
-Mon Apr  7 16:51:52 2025 [DEBUG] | Input Tokenised
-Mon Apr  7 16:51:52 2025 [DEBUG] | Command Found: pause
-Mon Apr  7 16:51:52 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:51:52 2025 [DEBUG] | Pause Command Created
-Mon Apr  7 16:51:52 2025 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
-Mon Apr  7 16:51:52 2025 [DEBUG] | Pause Command Executed
-Mon Apr  7 16:51:52 2025 [DEBUG] | Pause Command Destroyed
-Mon Apr  7 16:51:52 2025 [DEBUG] | Shell Engine main loop running
-Mon Apr  7 16:51:58 2025 [DEBUG] | Input Tokenised
-Mon Apr  7 16:51:58 2025 [DEBUG] | Command Found: cd
-Mon Apr  7 16:51:58 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:51:58 2025 [DEBUG] | Cd Command created
-Mon Apr  7 16:51:58 2025 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
-Mon Apr  7 16:51:58 2025 [DEBUG] | Cd Command Executed
-Mon Apr  7 16:51:58 2025 [DEBUG] | Cd Command destroyed
-Mon Apr  7 16:51:58 2025 [DEBUG] | Shell Engine main loop running
-Mon Apr  7 16:52:02 2025 [DEBUG] | Input Tokenised
-Mon Apr  7 16:52:02 2025 [DEBUG] | Command Found: more
-Mon Apr  7 16:52:02 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:52:02 2025 [DEBUG] | File Command created
-Mon Apr  7 16:52:02 2025 [DEBUG] | More Command Created
-Mon Apr  7 16:52:02 2025 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
-Mon Apr  7 16:52:02 2025 [INFO] | prompt: "MyShell> "
-Mon Apr  7 16:52:02 2025 [INFO] | version: "1.0.0"
-Mon Apr  7 16:52:02 2025 [INFO] | welcome_message: "Welcome to MyShell! Ready for commands."
-Mon Apr  7 16:52:02 2025 [DEBUG] | File Closed
-Mon Apr  7 16:52:02 2025 [DEBUG] | More Command Executed
-Mon Apr  7 16:52:02 2025 [DEBUG] | More Command Destroyed
-Mon Apr  7 16:52:02 2025 [DEBUG] | Shell Engine main loop running
-Mon Apr  7 16:52:08 2025 [DEBUG] | Input Tokenised
-Mon Apr  7 16:52:08 2025 [DEBUG] | Command Found: type
-Mon Apr  7 16:52:08 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:52:08 2025 [DEBUG] | File Command created
-Mon Apr  7 16:52:08 2025 [DEBUG] | Type Command Created
-Mon Apr  7 16:52:08 2025 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
-Mon Apr  7 16:52:08 2025 [INFO] | prompt: "MyShell> "
-Mon Apr  7 16:52:08 2025 [INFO] | version: "1.0.0"
-Mon Apr  7 16:52:08 2025 [INFO] | welcome_message: "Welcome to MyShell! Ready for commands."
-Mon Apr  7 16:52:08 2025 [DEBUG] | File Closed
-Mon Apr  7 16:52:08 2025 [DEBUG] | Type Command Executed
-Mon Apr  7 16:52:08 2025 [DEBUG] | Type Command Destroyed
-Mon Apr  7 16:52:08 2025 [DEBUG] | Shell Engine main loop running
-Mon Apr  7 16:52:17 2025 [DEBUG] | Input Tokenised
-Mon Apr  7 16:52:17 2025 [DEBUG] | Command Found: quit
-Mon Apr  7 16:52:17 2025 [DEBUG] | Abstract Command created
-Mon Apr  7 16:52:17 2025 [DEBUG] | Quit Command Created
-Mon Apr  7 16:52:17 2025 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
-Mon Apr  7 16:52:17 2025 [DEBUG] | Quit Command Executed
-Mon Apr  7 16:52:17 2025 [DEBUG] | Quit Command Destroyed
-Mon Apr  7 16:52:17 2025 [INFO] | Shell Engine main loop exited
-Mon Apr  7 16:52:17 2025 [INFO] | Ending shell execution
-Mon Apr  7 16:52:17 2025 [DEBUG] | Shell Engine Destroyed
-Mon Apr  7 16:52:17 2025 [DEBUG] | Command Executor Destroyed
-Mon Apr  7 16:52:17 2025 [INFO] | Log file closing
+2025-04-09 19:30:19 [DEBUG] | Command Executor Created
+2025-04-09 19:30:19 [DEBUG] | Shell Engine Created
+2025-04-09 19:30:19 [DEBUG] | Echo Command Created
+2025-04-09 19:30:19 [DEBUG] | Cd Command created
+2025-04-09 19:30:19 [DEBUG] | Clear Command Created
+2025-04-09 19:30:19 [DEBUG] | Pause Command Created
+2025-04-09 19:30:19 [DEBUG] | Whoami Command Created
+2025-04-09 19:30:19 [DEBUG] | Type Command Created
+2025-04-09 19:30:19 [DEBUG] | More Command Created
+2025-04-09 19:30:19 [DEBUG] | Quit Command Created
+2025-04-09 19:30:19 [DEBUG] | Help Command Created
+2025-04-09 19:30:19 [DEBUG] | Built-In Manager Created
+2025-04-09 19:30:19 [DEBUG] | Command Processor Created
+2025-04-09 19:30:19 [DEBUG] | Shell Engine main loop running
+2025-04-09 19:30:23 [DEBUG] | Input Tokenised
+2025-04-09 19:30:23 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
+2025-04-09 19:30:23 [DEBUG] | Cd Command Executed
+2025-04-09 19:30:24 [DEBUG] | Input Tokenised
+2025-04-09 19:30:24 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
+2025-04-09 19:30:24 [DEBUG] | Cd Command Executed
+2025-04-09 19:30:27 [DEBUG] | Input Tokenised
+2025-04-09 19:30:27 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
+2025-04-09 19:30:27 [DEBUG] | Clear Command Executed
+2025-04-09 19:30:32 [DEBUG] | Input Tokenised
+2025-04-09 19:30:32 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
+2025-04-09 19:30:32 [INFO] | Echo Command Input: hello world 
+2025-04-09 19:30:32 [DEBUG] | Echo Command Executed
+2025-04-09 19:30:35 [DEBUG] | Input Tokenised
+2025-04-09 19:30:35 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
+2025-04-09 19:30:35 [INFO] | Help Command executed
+2025-04-09 19:30:45 [DEBUG] | Input Tokenised
+2025-04-09 19:30:45 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
+2025-04-09 19:30:45 [INFO] | version: "1.0.0"
+2025-04-09 19:30:45 [INFO] | 
+2025-04-09 19:30:45 [INFO] | show_time_on_start: true
+2025-04-09 19:30:45 [INFO] | show_logs_in_terminal: true
+2025-04-09 19:30:45 [INFO] | 
+2025-04-09 19:30:45 [INFO] | text_colour: green
+2025-04-09 19:30:45 [INFO] | background_colour: black
+2025-04-09 19:30:45 [INFO] | 
+2025-04-09 19:30:45 [INFO] | aliases:
+2025-04-09 19:30:45 [INFO] |   clear: cls
+2025-04-09 19:30:45 [INFO] |   q: quit
+2025-04-09 19:30:45 [INFO] |   h: help
+2025-04-09 19:30:45 [INFO] |   p: pause
+2025-04-09 19:30:45 [INFO] |   e: echo
+2025-04-09 19:30:45 [INFO] |   who: whoami
+2025-04-09 19:30:45 [INFO] | 
+2025-04-09 19:30:45 [INFO] | debug:
+2025-04-09 19:30:45 [INFO] |   show_tokens: true
+2025-04-09 19:30:45 [INFO] |   log_level: info
+2025-04-09 19:30:45 [DEBUG] | File Closed
+2025-04-09 19:30:45 [DEBUG] | More Command Executed
+2025-04-09 19:30:50 [DEBUG] | Input Tokenised
+2025-04-09 19:30:50 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
+2025-04-09 19:30:50 [INFO] | version: "1.0.0"
+2025-04-09 19:30:50 [INFO] | 
+2025-04-09 19:30:50 [INFO] | show_time_on_start: true
+2025-04-09 19:30:50 [INFO] | show_logs_in_terminal: true
+2025-04-09 19:30:50 [INFO] | 
+2025-04-09 19:30:50 [INFO] | text_colour: green
+2025-04-09 19:30:50 [INFO] | background_colour: black
+2025-04-09 19:30:50 [INFO] | 
+2025-04-09 19:30:50 [INFO] | aliases:
+2025-04-09 19:30:50 [INFO] |   clear: cls
+2025-04-09 19:30:50 [INFO] |   q: quit
+2025-04-09 19:30:50 [INFO] |   h: help
+2025-04-09 19:30:50 [INFO] |   p: pause
+2025-04-09 19:30:50 [INFO] |   e: echo
+2025-04-09 19:30:50 [INFO] |   who: whoami
+2025-04-09 19:30:50 [INFO] | 
+2025-04-09 19:30:50 [INFO] | debug:
+2025-04-09 19:30:50 [INFO] |   show_tokens: true
+2025-04-09 19:30:50 [INFO] |   log_level: info
+2025-04-09 19:30:50 [DEBUG] | File Closed
+2025-04-09 19:30:50 [DEBUG] | Type Command Executed
+2025-04-09 19:30:56 [DEBUG] | Input Tokenised
+2025-04-09 19:30:56 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
+2025-04-09 19:30:57 [DEBUG] | Pause Command Executed
+2025-04-09 19:30:59 [DEBUG] | Input Tokenised
+2025-04-09 19:30:59 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
+2025-04-09 19:30:59 [DEBUG] | Whoami Command Executed
+2025-04-09 19:31:00 [DEBUG] | Input Tokenised
+2025-04-09 19:31:00 [DEBUG] | Built-in Command Detected, Passed to Built-In Manager
+2025-04-09 19:31:00 [DEBUG] | Quit Command Executed
+2025-04-09 19:31:00 [INFO] | Shell Engine main loop exited
+2025-04-09 19:31:00 [INFO] | Ending shell execution
+2025-04-09 19:31:00 [DEBUG] | Whoami Command Destroyed
+2025-04-09 19:31:00 [DEBUG] | Type Command Destroyed
+2025-04-09 19:31:00 [DEBUG] | Quit Command Destroyed
+2025-04-09 19:31:00 [DEBUG] | Pause Command Destroyed
+2025-04-09 19:31:00 [DEBUG] | More Command Destroyed
+2025-04-09 19:31:00 [DEBUG] | Help Command Destroyed
+2025-04-09 19:31:00 [DEBUG] | Echo Command Destroyed
+2025-04-09 19:31:00 [DEBUG] | Clear Command Destroyed
+2025-04-09 19:31:00 [DEBUG] | Cd Command destroyed
+2025-04-09 19:31:00 [DEBUG] | Shell Engine Destroyed
+2025-04-09 19:31:00 [DEBUG] | Command Executor Destroyed
+2025-04-09 19:31:00 [INFO] | Log file closing

@@ -1,7 +1,7 @@
 #ifndef CLSCOMMAND_H
 #define CLSCOMMAND_H
 
-#include "Command.h"
+class Command;
 
 class ClsCommand : public Command
 {

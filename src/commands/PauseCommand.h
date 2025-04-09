@@ -1,7 +1,7 @@
 #ifndef PAUSECOMMAND_H
 #define PAUSECOMMAND_H
 
-#include "Command.h"
+class Command;
 
 class PauseCommand : public Command
 {

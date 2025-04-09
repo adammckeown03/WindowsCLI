@@ -1,3 +1,4 @@
+#include "Command.h"
 #include "ClsCommand.h"
 #include "Logger.h"
 

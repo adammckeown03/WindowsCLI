@@ -1,3 +1,4 @@
+#include "Command.h"
 #include "QuitCommand.h"
 #include "ShellState.h"
 #include "Logger.h"

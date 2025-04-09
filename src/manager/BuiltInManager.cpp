@@ -17,30 +17,21 @@ using namespace std;
 
 BuiltInManager::BuiltInManager()
 {
-    _registry["echo"] = []() { return new EchoCommand(); };
-    _registry["cd"] = []() { return new CdCommand(); };
-    _registry["cls"] = []() { return new ClsCommand(); };
-    _registry["pause"] = []() { return new PauseCommand(); };
-    _registry["whoami"] = []() { return new WhoamiCommand(); };
-    _registry["type"] = []() { return new TypeCommand(); };
-    _registry["more"] = []() { return new MoreCommand(); };
-    _registry["quit"] = []() { return new QuitCommand(); };
-    _registry["help"] = [this]() { return new HelpCommand(*this); };
+    _registry["echo"] = make_unique<EchoCommand>();
+    _registry["cd"] = make_unique<CdCommand>();
+    _registry["cls"] = make_unique<ClsCommand>();
+    _registry["pause"] = make_unique<PauseCommand>();
+    _registry["whoami"] = make_unique<WhoamiCommand>();
+    _registry["type"] = make_unique<TypeCommand>();
+    _registry["more"] = make_unique<MoreCommand>();
+    _registry["quit"] = make_unique<QuitCommand>();
+    _registry["help"] = make_unique<HelpCommand>(*this);
 
     Logger::log(Logger::LogLevel::Debug, "Built-In Manager Created");
 }
 
-Command* BuiltInManager::createCommand(const string& name) const
+Command* BuiltInManager::getCommand(const std::string& name)
 {
     auto it = _registry.find(name);
-    if (it != _registry.cend())
-    {
-        Logger::log(Logger::LogLevel::Debug, "Command Found: " + name);
-        return it->second();
-    }
-    else
-    {
-        Logger::log(Logger::LogLevel::Warning, "Unknown command: " + name);
-        return nullptr;
-    }
+    return (it != _registry.cend()) ? it->second.get() : nullptr;
 }

@@ -28,13 +28,12 @@ void ShellEngine::initialise(CommandProcessor& processor, ShellConfig& config)
 void ShellEngine::run()
 {
     ShellUtils::welcome();
-    
     ShellState::reset();
+
+    Logger::log(Logger::LogLevel::Debug, "Shell Engine main loop running");
 
     while (ShellState::isRunning())
     {
-        Logger::log(Logger::LogLevel::Debug, "Shell Engine main loop running");
-
         cout << ShellUtils::getCurrentDirectory() << " > ";
 
         getline(cin, _inputLine);

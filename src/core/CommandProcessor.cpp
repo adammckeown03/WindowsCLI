@@ -42,17 +42,16 @@ void CommandProcessor::processInput(const string& input)
 
     if (_tokens.empty()) return;
 
-    string _cmdName = _tokens[0];
+    const string& _cmdName = _tokens[0];
 
     if (_builtInManager.isBuiltIn(_cmdName))
     {
-        Command* cmd = _builtInManager.createCommand(_cmdName);
+        Command* cmd = _builtInManager.getCommand(_cmdName);
         if (cmd)
         {
             Logger::log(Logger::LogLevel::Debug, "Built-in Command Detected, Passed to Built-In Manager");
 
             cmd->execute(_tokens);
-            delete cmd;
         }
     }
     else
