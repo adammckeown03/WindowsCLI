@@ -15,8 +15,7 @@
 
 using namespace std;
 
-BuiltInManager::BuiltInManager(bool* isRunning) :
-    _isRunning(isRunning)
+BuiltInManager::BuiltInManager()
 {
     _registry["echo"] = []() { return new EchoCommand(); };
     _registry["cd"] = []() { return new CdCommand(); };
@@ -25,10 +24,7 @@ BuiltInManager::BuiltInManager(bool* isRunning) :
     _registry["whoami"] = []() { return new WhoamiCommand(); };
     _registry["type"] = []() { return new TypeCommand(); };
     _registry["more"] = []() { return new MoreCommand(); };
-    _registry["quit"] = [this]()
-    {
-        return new QuitCommand(_isRunning);
-    };
+    _registry["quit"] = []() { return new QuitCommand(); };
     _registry["help"] = [this]() { return new HelpCommand(*this); };
 
     Logger::log(Logger::LogLevel::Debug, "Built-In Manager Created");

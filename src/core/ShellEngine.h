@@ -3,9 +3,9 @@
 
 #include <string>
 
-#include "CommandProcessor.h"
+class CommandProcessor;
 //class HistoryManager;
-#include "ShellConfig.h"
+class ShellConfig;
 
 class ShellEngine
 {
@@ -15,7 +15,6 @@ public:
 
     void initialise(CommandProcessor& processor, ShellConfig& config);
     void run();
-    bool* getRunningFlag() { return &_isRunning; }
 
 private:
     CommandProcessor* _processor = nullptr;
@@ -23,7 +22,6 @@ private:
     ShellConfig* _config = nullptr;
 
     std::string _inputLine;
-    bool _isRunning = false;
 };
 
 #endif

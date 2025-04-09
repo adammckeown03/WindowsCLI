@@ -1,8 +1,6 @@
 #ifndef TESTCASES_H
 #define TESTCASES_H
 
-#include <string>
-
 class BuiltInManager;
 
 namespace TestCases

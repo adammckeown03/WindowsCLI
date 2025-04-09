@@ -10,7 +10,7 @@
 class BuiltInManager
 {
 public:
-    BuiltInManager(bool* isRunning);
+    BuiltInManager();
 
     bool isBuiltIn(const std::string& name) const { return _registry.find(name) != _registry.cend(); }
     Command* createCommand(const std::string& name) const;
@@ -19,7 +19,6 @@ public:
 private:
     std::map<std::string, std::function<Command*()>> _registry;
 
-    bool* _isRunning = nullptr;
 };
 
 #endif

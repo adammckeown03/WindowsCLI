@@ -3,6 +3,7 @@
 #include "ShellEngine.h"
 #include "ShellUtils.h"
 #include "ShellConfig.h"
+#include "ShellState.h"
 #include "CommandProcessor.h"
 #include "Logger.h"
 
@@ -26,20 +27,22 @@ void ShellEngine::initialise(CommandProcessor& processor, ShellConfig& config)
 
 void ShellEngine::run()
 {
-    _isRunning = true;
-
     ShellUtils::welcome();
+    
+    ShellState::reset();
 
-    while (_isRunning)
+    while (ShellState::isRunning())
     {
         Logger::log(Logger::LogLevel::Debug, "Shell Engine main loop running");
 
         cout << ShellUtils::getCurrentDirectory() << " > ";
 
         getline(cin, _inputLine);
-        if (_inputLine.empty()) continue;
 
-        _processor->processInput(_inputLine);
+        if (!_inputLine.empty())
+        {
+            _processor->processInput(_inputLine);
+        }
     }
     Logger::log(Logger::LogLevel::Info, "Shell Engine main loop exited");
 }

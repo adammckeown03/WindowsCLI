@@ -1,5 +1,3 @@
-#include <iostream>
-
 #include "ClsCommand.h"
 #include "Logger.h"
 

@@ -84,9 +84,8 @@ namespace TestCases
     {
         Logger::header("Test Case 6: Processing Input");
 
-        ShellEngine engine;
         CommandExecutor executor;
-        BuiltInManager manager(engine.getRunningFlag());
+        BuiltInManager manager;
         CommandProcessor processor(manager, executor);
         
         Logger::log(Logger::LogLevel::Test, "Testing processor: echo Hello World");
@@ -99,8 +98,7 @@ namespace TestCases
     {
         Logger::header("Test Case 7: Create and Run Commands");
 
-        ShellEngine shell;
-        BuiltInManager manager(shell.getRunningFlag());
+        BuiltInManager manager;
 
         Logger::header("Test Case: Create and Run pause");
         ShellUtils::CreateAndRunCommand(manager, "pause");

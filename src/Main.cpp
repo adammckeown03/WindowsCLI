@@ -32,7 +32,7 @@ int main()
 
     CommandExecutor executor;
     ShellEngine shell;
-    BuiltInManager manager(shell.getRunningFlag());
+    BuiltInManager manager;
     CommandProcessor processor(manager, executor);
 
     shell.initialise(processor, config);
