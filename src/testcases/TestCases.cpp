@@ -17,8 +17,6 @@
 #include "HelpCommand.h"
 #include "QuitCommand.h"
 
-using namespace std;
-
 namespace TestCases
 {
     void testCase1_CreateCommandsOnStack()

@@ -8,7 +8,7 @@ class QuitCommand : public Command
 {
 public:
     QuitCommand(bool* isRunning);
-    ~QuitCommand() override;
+    virtual ~QuitCommand() override;
 
     void execute(const std::vector<std::string>& args) override;
 

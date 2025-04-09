@@ -7,7 +7,7 @@ class WhoamiCommand : public Command
 {
 public:
     WhoamiCommand();
-    ~WhoamiCommand() override;
+    virtual ~WhoamiCommand() override;
 
     void execute(const std::vector<std::string>& args) override;
 };

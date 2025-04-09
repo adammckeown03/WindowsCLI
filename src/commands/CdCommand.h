@@ -7,7 +7,7 @@ class CdCommand : public Command
 {
 public:
     CdCommand();
-    ~CdCommand() override;
+    virtual ~CdCommand() override;
 
     void execute(const std::vector<std::string>& args) override;
 };

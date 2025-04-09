@@ -4,6 +4,8 @@
 #include "ShellUtils.h"
 #include "Logger.h"
 
+using namespace std;
+
 WhoamiCommand::WhoamiCommand() :
     Command("whoami", "displays current user")
 {
@@ -15,9 +17,9 @@ WhoamiCommand::~WhoamiCommand()
     Logger::log(Logger::LogLevel::Debug, "Whoami Command Destroyed");
 }
 
-void WhoamiCommand::execute(const std::vector<std::string>& args)
+void WhoamiCommand::execute(const vector<string>& args)
 {
-    std::cout << "Current user: " << ShellUtils::getUsername() << std::endl;
+    cout << "Current user: " << ShellUtils::getUsername() << endl;
 
     Logger::log(Logger::LogLevel::Debug, "Whoami Command Executed");
 }

@@ -5,15 +5,18 @@
 
 #include "Logger.h"
 #include "ShellUtils.h"
+#include "ShellConfig.h"
 
-std::ofstream Logger::_logFile;
+using namespace std;
+
+ofstream Logger::_logFile;
 
 Logger::Logger()
 {
-    _logFile.open("logs/Logs.txt", std::ios::trunc);
+    _logFile.open("logs/Logs.txt", ios::trunc);
     if (!_logFile.is_open())
     {
-        std::cerr << "Error opening log file" << std::endl;
+        cerr << "Error opening log file" << endl;
     }
     else
     {
@@ -30,7 +33,7 @@ Logger::~Logger()
     }
 }
 
-std::string Logger::logLevelToString(const LogLevel level)
+string Logger::logLevelToString(const LogLevel level)
 {
     switch (level)
     {
@@ -43,30 +46,30 @@ std::string Logger::logLevelToString(const LogLevel level)
     }
 }
 
-void Logger::log(const LogLevel& loglevel, const std::string& message)
+void Logger::log(const LogLevel& loglevel, const string& message)
 {
-    std::string timestamp = ShellUtils::getCurrentTime();
+    string timestamp = ShellUtils::getCurrentTime();
     
-    std::string levelTag = logLevelToString(loglevel);
-    std::string logMessage = timestamp + " " + levelTag + " | " + message;
+    string levelTag = logLevelToString(loglevel);
+    string logMessage = timestamp + " " + levelTag + " | " + message;
 
 
     if (_logFile.is_open())
     {
-        _logFile << logMessage << std::endl;
+        _logFile << logMessage << endl;
     }
     else
     {
-        std::cerr << "Error: log file is not open" << std::endl;
+        cerr << "Error: log file is not open" << endl;
     }
 }
 
-void Logger::header(const std::string& testCaseName)
+void Logger::header(const string& testCaseName)
 {
-    std::string header = "\n-- " + testCaseName + " --";
+    string header = "\n-- " + testCaseName + " --";
 
     if (_logFile.is_open())
     {
-        _logFile << header << std::endl;
+        _logFile << header << endl;
     }
 }

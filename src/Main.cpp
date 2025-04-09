@@ -27,17 +27,15 @@ int main()
     Logger::header("Starting Shell Execution");
 
     ShellConfig config;
+    config.load("shell_config.yaml");
+    ShellConfig::setInstance(&config);
+
     CommandExecutor executor;
-
     ShellEngine shell;
-
     BuiltInManager manager(shell.getRunningFlag());
-
     CommandProcessor processor(manager, executor);
 
     shell.initialise(processor, config);
-
-    config.load("shell_config.yaml");
     shell.run();
 
     Logger::log(Logger::LogLevel::Info, "Ending shell execution");

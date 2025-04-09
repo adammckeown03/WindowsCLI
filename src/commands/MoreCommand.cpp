@@ -3,6 +3,8 @@
 #include "MoreCommand.h"
 #include "Logger.h"
 
+using namespace std;
+
 MoreCommand::MoreCommand() :
     FileCommand("more", "displays 20 lines of output from textfile")
 {
@@ -14,14 +16,14 @@ MoreCommand::~MoreCommand()
     Logger::log(Logger::LogLevel::Debug, "More Command Destroyed");
 }
 
-void MoreCommand::execute(const std::vector<std::string>& args)
+void MoreCommand::execute(const vector<string>& args)
 {
     if (args.size() < 2)
     {
-        std::cerr << "Usage: more <filename>\n";
+        cerr << "Usage: more <filename>\n";
         return;
     }
-    const std::string& filePath = args[1];
+    const string& filePath = args[1];
     
     printPaged(filePath, _maxLines);
 

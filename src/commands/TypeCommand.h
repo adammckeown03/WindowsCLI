@@ -7,7 +7,7 @@ class TypeCommand : public FileCommand
 {
 public:
     TypeCommand();
-    ~TypeCommand() override;
+    virtual ~TypeCommand() override;
 
     void execute(const std::vector<std::string>& args) override;
 };

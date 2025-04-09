@@ -13,6 +13,8 @@
 #include "HelpCommand.h"
 #include "QuitCommand.h"
 
+using namespace std;
+
 BuiltInManager::BuiltInManager(bool* isRunning) :
     _isRunning(isRunning)
 {
@@ -24,18 +26,18 @@ BuiltInManager::BuiltInManager(bool* isRunning) :
     _registry["type"] = []() { return new TypeCommand(); };
     _registry["more"] = []() { return new MoreCommand(); };
     _registry["quit"] = [this]()
-        {
-            return new QuitCommand(_isRunning);
-        };
+    {
+        return new QuitCommand(_isRunning);
+    };
     _registry["help"] = [this]() { return new HelpCommand(*this); };
 
     Logger::log(Logger::LogLevel::Debug, "Built-In Manager Created");
 }
 
-Command* BuiltInManager::createCommand(const std::string& name) const
+Command* BuiltInManager::createCommand(const string& name) const
 {
     auto it = _registry.find(name);
-    if (it != _registry.end())
+    if (it != _registry.cend())
     {
         Logger::log(Logger::LogLevel::Debug, "Command Found: " + name);
         return it->second();

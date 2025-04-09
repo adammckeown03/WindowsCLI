@@ -3,6 +3,8 @@
 #include "TypeCommand.h"
 #include "Logger.h"
 
+using namespace std;
+
 TypeCommand::TypeCommand() :
     FileCommand("type", "displays contents of a text file")
 {
@@ -14,14 +16,14 @@ TypeCommand::~TypeCommand()
     Logger::log(Logger::LogLevel::Debug, "Type Command Destroyed");
 }
 
-void TypeCommand::execute(const std::vector<std::string>& args)
+void TypeCommand::execute(const vector<string>& args)
 {
     if (args.size() < 2)
     {
-        std::cerr << "Usage: more <filename>\n";
+        cerr << "Usage: more <filename>\n";
         return;
     }
-    const std::string& filePath = args[1];
+    const string& filePath = args[1];
 
     printFile(filePath);
 

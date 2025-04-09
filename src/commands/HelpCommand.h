@@ -9,12 +9,12 @@ class HelpCommand : public Command
 {
 public:
     HelpCommand(BuiltInManager& manager);
-    ~HelpCommand() override;
+    virtual ~HelpCommand() override;
 
     void execute(const std::vector<std::string>& args) override;
 
 private:
-    BuiltInManager &_builtInManager;
+    BuiltInManager& _builtInManager;
 };
 
 #endif

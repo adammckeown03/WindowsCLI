@@ -4,6 +4,8 @@
 #include "BuiltInManager.h"
 #include "Logger.h"
 
+using namespace std;
+
 HelpCommand::HelpCommand(BuiltInManager& manager) : 
     Command("help", "displays all available built-in commands"),
     _builtInManager(manager)
@@ -16,17 +18,17 @@ HelpCommand::~HelpCommand()
     Logger::log(Logger::LogLevel::Debug, "Help Command Destroyed");
 }
 
-void HelpCommand::execute(const std::vector<std::string>& args)
+void HelpCommand::execute(const vector<string>& args)
 {
-    std::cout << "\nBUILT-IN COMMANDS\n==================\n";
+    cout << "\nBUILT-IN COMMANDS\n==================" << endl;
 
     for (const auto& [name, factory] : _builtInManager.getRegistry())
     {
         Command* cmd = factory();
         if (cmd)
         {
-            std::cout << "\nNAME\n    " << cmd->getName() << "\n";
-            std::cout << "\nSYNOPSIS\n    " << cmd->getDescription() << "\n";
+            cout << "\nNAME\n    " << cmd->getName() << endl;
+            cout << "\nSYNOPSIS\n    " << cmd->getDescription() << endl;
             delete cmd;
         }
     }

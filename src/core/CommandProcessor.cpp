@@ -6,18 +6,20 @@
 #include "CommandExecutor.h"
 #include "Logger.h"
 
+using namespace std;
+
 CommandProcessor::CommandProcessor(BuiltInManager& builtInManager, CommandExecutor& executor) :
     _builtInManager(builtInManager),  _executor(executor)
 {
     Logger::log(Logger::LogLevel::Debug, "Command Processor Created");
 }
 
-void CommandProcessor::tokeniseInput(const std::string& input)
+void CommandProcessor::tokeniseInput(const string& input)
 {
     _tokens.clear();
 
     // Breaks up input into tokens
-    std::istringstream stream(input);
+    istringstream stream(input);
 
     // Checks all tokens from the input
     while (stream >> _token)
@@ -34,13 +36,13 @@ void CommandProcessor::tokeniseInput(const std::string& input)
     Logger::log(Logger::LogLevel::Debug, "Input Tokenised");
 }
 
-void CommandProcessor::processInput(const std::string& input)
+void CommandProcessor::processInput(const string& input)
 {
     tokeniseInput(input);
 
     if (_tokens.empty()) return;
 
-    std::string _cmdName = _tokens[0];
+    string _cmdName = _tokens[0];
 
     if (_builtInManager.isBuiltIn(_cmdName))
     {

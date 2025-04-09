@@ -5,6 +5,8 @@
 #include "CdCommand.h"
 #include "Logger.h"
 
+using namespace std;
+
 CdCommand::CdCommand() : 
     Command("cd", "Changes the current working directory")
 {
@@ -16,24 +18,24 @@ CdCommand::~CdCommand()
     Logger::log(Logger::LogLevel::Debug, "Cd Command destroyed");
 }
 
-void CdCommand::execute(const std::vector<std::string>& args)
+void CdCommand::execute(const vector<string>& args)
 {
     if (args.size() < 2)
     {
-        std::cerr << "Usage: cd <directory>\n";
+        cerr << "Usage: cd <directory>" << endl;
         return;
     }
 
-    std::string path = args[1];
+    string path = args[1];
 
     if (path == ".")
     {
-        path = std::filesystem::current_path().parent_path().string();
+        path = filesystem::current_path().parent_path().string();
     }
 
-    if (!std::filesystem::exists(path))
+    if (!filesystem::exists(path))
     {
-        std::cerr << "cd: no such directory: " << path << std::endl;
+        cerr << "cd: no such directory: " << path << endl;
         return;
     }
 

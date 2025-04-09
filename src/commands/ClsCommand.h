@@ -7,7 +7,7 @@ class ClsCommand : public Command
 {
 public:
     ClsCommand();
-    ~ClsCommand() override;
+    virtual ~ClsCommand() override;
 
     void execute(const std::vector<std::string>& args) override;
 };

@@ -7,7 +7,7 @@ class PauseCommand : public Command
 {
 public:
     PauseCommand();
-    ~PauseCommand() override;
+    virtual ~PauseCommand() override;
 
     void execute(const std::vector<std::string>& args) override;
 };

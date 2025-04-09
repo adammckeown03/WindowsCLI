@@ -3,6 +3,8 @@
 #include "ClsCommand.h"
 #include "Logger.h"
 
+using namespace std;
+
 ClsCommand::ClsCommand() : 
     Command("cls", "clears the consoles screen")
 {
@@ -14,7 +16,7 @@ ClsCommand::~ClsCommand()
     Logger::log(Logger::LogLevel::Debug, "Clear Command Destroyed");
 }
 
-void ClsCommand::execute(const std::vector<std::string>& args)
+void ClsCommand::execute(const vector<string>& args)
 {
 #ifdef _WIN32
     system("cls");

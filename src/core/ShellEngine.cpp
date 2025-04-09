@@ -2,8 +2,11 @@
 
 #include "ShellEngine.h"
 #include "ShellUtils.h"
+#include "ShellConfig.h"
 #include "CommandProcessor.h"
 #include "Logger.h"
+
+using namespace std;
 
 ShellEngine::ShellEngine()
 {
@@ -31,9 +34,9 @@ void ShellEngine::run()
     {
         Logger::log(Logger::LogLevel::Debug, "Shell Engine main loop running");
 
-        std::cout << ShellUtils::getCurrentDirectory() << " > ";
+        cout << ShellUtils::getCurrentDirectory() << " > ";
 
-        std::getline(std::cin, _inputLine);
+        getline(cin, _inputLine);
         if (_inputLine.empty()) continue;
 
         _processor->processInput(_inputLine);

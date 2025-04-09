@@ -12,7 +12,7 @@ class BuiltInManager
 public:
     BuiltInManager(bool* isRunning);
 
-    bool isBuiltIn(const std::string& name) const { return _registry.find(name) != _registry.end(); }
+    bool isBuiltIn(const std::string& name) const { return _registry.find(name) != _registry.cend(); }
     Command* createCommand(const std::string& name) const;
     const std::map<std::string, std::function<Command* ()>>& getRegistry() const { return _registry; }
 

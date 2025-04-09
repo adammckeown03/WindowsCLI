@@ -6,23 +6,25 @@
 #include "FileCommand.h"
 #include "Logger.h"
 
-bool FileCommand::fileExists(const std::string& path) const
+using namespace std;
+
+bool FileCommand::fileExists(const string& path) const
 {
     if (!&path)
     {
-        std::cerr << "File does not Exist" << std::endl;
+        cerr << "File does not Exist" << endl;
         return false;
     }
     return _file.good();
 }
 
-bool FileCommand::openFile(const std::string& path)
+bool FileCommand::openFile(const string& path)
 {
     _file.open(path);
 
     if (!fileExists(path))
     {
-        std::cerr << "Failed to open file: " << path << std::endl;
+        cerr << "Failed to open file: " << path << endl;
         return false;
     }
     return true;
@@ -40,26 +42,26 @@ void FileCommand::closeFile()
     }
 }
 
-void FileCommand::printFile(const std::string& path)
+void FileCommand::printFile(const string& path)
 {
     openFile(path);
 
-    while (std::getline(_file, _line))
+    while (getline(_file, _line))
     {
-        std::cout << _line << std::endl;
+        cout << _line << endl;
 
         Logger::log(Logger::LogLevel::Info, _line);
     }
     closeFile();
 }
 
-void FileCommand::printPaged(const std::string& path, size_t _maxLines)
+void FileCommand::printPaged(const string& path, size_t _maxLines)
 {
     openFile(path);
 
-    while (std::getline(_file, _line))
+    while (getline(_file, _line))
     {
-        std::cout << _line << std::endl;
+        cout << _line << endl;
 
         Logger::log(Logger::LogLevel::Info, _line);
 
@@ -67,10 +69,10 @@ void FileCommand::printPaged(const std::string& path, size_t _maxLines)
 
         if (_lineCount % _maxLines == 0)
         {
-            std::cout << "-- More -- (press Enter to continue)" << std::flush;
+            cout << "-- More -- (press Enter to continue)" << flush;
             Logger::log(Logger::LogLevel::Debug, "Max Lines Reached (press Enter to continue)");
 
-            std::cin.get();
+            cin.get();
 
             Logger::log(Logger::LogLevel::Debug, "Enter pressed, Continue Printing");
         }
@@ -78,7 +80,7 @@ void FileCommand::printPaged(const std::string& path, size_t _maxLines)
 
     if (_lineCount == 0)
     {
-        std::cout << "File is empty or unreadable" << std::endl;
+        cout << "File is empty or unreadable" << endl;
     }
     closeFile();
 }

@@ -3,8 +3,8 @@ version: "1.0.0"
 show_time_on_start: true
 show_logs_in_terminal: true
 
-text_color: green
-background_color: black
+text_colour: green
+background_colour: black
 
 aliases:
   clear: cls

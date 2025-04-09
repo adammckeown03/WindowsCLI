@@ -4,6 +4,8 @@
 #include "PauseCommand.h"
 #include "Logger.h"
 
+using namespace std;
+
 PauseCommand::PauseCommand() :
     Command("pause", "pauses the shell enviornment")
 {
@@ -15,7 +17,7 @@ PauseCommand::~PauseCommand()
     Logger::log(Logger::LogLevel::Debug, "Pause Command Destroyed");
 }
 
-void PauseCommand::execute(const std::vector<std::string>& args)
+void PauseCommand::execute(const vector<string>& args)
 {
     system("pause");
 

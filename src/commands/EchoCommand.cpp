@@ -4,6 +4,8 @@
 #include "EchoCommand.h"
 #include "Logger.h"
 
+using namespace std;
+
 EchoCommand::EchoCommand() :
     Command("echo", "writes arguments to standard output")
 {
@@ -15,17 +17,17 @@ EchoCommand::~EchoCommand()
     Logger::log(Logger::LogLevel::Debug, "Echo Command Destroyed");
 }
 
-void EchoCommand::execute(const std::vector<std::string>& args)
+void EchoCommand::execute(const vector<string>& args)
 {
-    std::ostringstream oss;
+    ostringstream oss;
 
     for (size_t i = 1; i < args.size(); i++)
     {
-        std::cout << args[i] << " ";
+        cout << args[i] << " ";
         oss << args[i] << " ";
 
     }
-    std::cout << std::endl;
+    cout << endl;
 
     Logger::log(Logger::LogLevel::Info, "Echo Command Input: " + oss.str());
 
