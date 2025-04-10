@@ -9,7 +9,8 @@
 
 using namespace std;
 
-ShellEngine::ShellEngine()
+ShellEngine::ShellEngine(CommandProcessor& processor, ShellConfig& config) :
+    _processor(processor), _config(config)
 {
     Logger::log(Logger::LogLevel::Debug, "Shell Engine Created");
 }
@@ -17,12 +18,6 @@ ShellEngine::ShellEngine()
 ShellEngine::~ShellEngine()
 {
     Logger::log(Logger::LogLevel::Debug, "Shell Engine Destroyed");
-}
-
-void ShellEngine::initialise(CommandProcessor& processor, ShellConfig& config)
-{
-    _processor = &processor;
-    _config = &config;
 }
 
 void ShellEngine::run()
@@ -40,7 +35,7 @@ void ShellEngine::run()
 
         if (!_inputLine.empty())
         {
-            _processor->processInput(_inputLine);
+            _processor.processInput(_inputLine);
         }
     }
     Logger::log(Logger::LogLevel::Info, "Shell Engine main loop exited");

@@ -31,11 +31,10 @@ int main()
     ShellConfig::setInstance(&config);
 
     CommandExecutor executor;
-    ShellEngine shell;
     BuiltInManager manager;
     CommandProcessor processor(manager, executor);
+    ShellEngine shell(processor, config);
 
-    shell.initialise(processor, config);
     shell.run();
 
     Logger::log(Logger::LogLevel::Info, "Ending shell execution");

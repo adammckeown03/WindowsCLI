@@ -10,16 +10,15 @@ class ShellConfig;
 class ShellEngine
 {
 public:
-    ShellEngine();
+    ShellEngine(CommandProcessor& processor, ShellConfig& config);
     ~ShellEngine();
 
-    void initialise(CommandProcessor& processor, ShellConfig& config);
     void run();
 
 private:
-    CommandProcessor* _processor = nullptr;
+    CommandProcessor& _processor;
     //HistoryManager& _history;
-    ShellConfig* _config = nullptr;
+    ShellConfig& _config;
 
     std::string _inputLine;
 };
