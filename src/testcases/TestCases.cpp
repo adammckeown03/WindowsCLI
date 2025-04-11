@@ -5,7 +5,6 @@
 #include "ShellUtils.h"
 #include "ShellConfig.h"
 #include "CommandProcessor.h"
-#include "CommandExecutor.h"
 #include "FileCommand.h"
 #include "EchoCommand.h"
 #include "CdCommand.h"
@@ -84,9 +83,8 @@ namespace TestCases
     {
         Logger::header("Test Case 6: Processing Input");
 
-        CommandExecutor executor;
         BuiltInManager manager;
-        CommandProcessor processor(manager, executor);
+        CommandProcessor processor(manager);
         
         Logger::log(Logger::LogLevel::Test, "Testing processor: echo Hello World");
         processor.processInput("echo Hello World");

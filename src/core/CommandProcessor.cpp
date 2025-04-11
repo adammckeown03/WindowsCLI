@@ -8,8 +8,8 @@
 
 using namespace std;
 
-CommandProcessor::CommandProcessor(BuiltInManager& builtInManager, CommandExecutor& executor) :
-    _builtInManager(builtInManager),  _executor(executor)
+CommandProcessor::CommandProcessor(BuiltInManager& builtInManager) :
+    _builtInManager(builtInManager)
 {
     Logger::log(Logger::LogLevel::Debug, "Command Processor Created");
 }
@@ -40,7 +40,10 @@ void CommandProcessor::processInput(const string& input)
 {
     tokeniseInput(input);
 
-    if (_tokens.empty()) return;
+    if (_tokens.empty())
+    {
+        return;
+    }
 
     const string& _cmdName = _tokens[0];
 
@@ -56,8 +59,7 @@ void CommandProcessor::processInput(const string& input)
     }
     else
     {
-        Logger::log(Logger::LogLevel::Debug, "External Command Detected, Passed to Command Executor");
-
-        _executor.execute(_tokens);
+        Logger::log(Logger::LogLevel::Error, "Unknown Command Detected");
+        cerr << "'" + _cmdName + "' is not recognised as an internal command, operable program or batch file.\n type 'help' for usable commands" << endl;
     }
 }

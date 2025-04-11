@@ -1,33 +1,45 @@
 #include <iostream>
 #include <stdexcept>
+#include <filesystem>
 
 #include "FileCommand.h"
 #include "Logger.h"
 
 using namespace std;
 
-bool FileCommand::fileExists(const string& path) const
+bool FileCommand::fileExists(const std::string& path) const
 {
-    if (!&path)
-    {
-        cerr << "File does not Exist" << endl;
-        return false;
-    }
-    return _file.good();
+    namespace fs = std::filesystem;
+
+    return fs::exists(path) && fs::is_regular_file(path);
 }
 
-bool FileCommand::openFile(const string& path)
+bool FileCommand::openFile(const std::string& path)
 {
-    _file.open(path);
+    namespace fs = std::filesystem;
 
     if (!fileExists(path))
     {
-        cerr << "Failed to open file: " << path << endl;
+        std::cerr << "File doesn't exist: " << path << std::endl;
         return false;
     }
-    return true;
 
-    Logger::log(Logger::LogLevel::Debug, "File Opened for Reading");
+    const std::uintmax_t maxAllowedSize = 5 * 1024 * 1024;
+
+    if (fs::file_size(path) > maxAllowedSize)
+    {
+        std::cerr << "File is too large to display: " << path << std::endl;
+        return false;
+    }
+
+    _file.open(path);
+    if (!_file.is_open())
+    {
+        std::cerr << "Failed to open file : " << path << std::endl;
+        return false;
+    }
+
+    return true;
 }
 
 void FileCommand::closeFile()

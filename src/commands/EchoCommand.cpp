@@ -22,6 +22,12 @@ void EchoCommand::execute(const vector<string>& args)
 {
     ostringstream oss;
 
+    if (args.size() < 2)
+    {
+        cerr << "Usage: echo <string>\n";
+        return;
+    }
+
     for (size_t i = 1; i < args.size(); i++)
     {
         cout << args[i] << " ";

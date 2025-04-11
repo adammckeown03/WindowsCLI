@@ -5,18 +5,16 @@
 #include <vector>
 
 class BuiltInManager;
-class CommandExecutor;
 
 class CommandProcessor
 {
 public:
-    CommandProcessor(BuiltInManager& builtInManager, CommandExecutor& executor);
+    CommandProcessor(BuiltInManager& builtInManager);
     
     void processInput(const std::string& input);
 
 private:
     BuiltInManager& _builtInManager;
-    CommandExecutor& _executor;
 
     void tokeniseInput(const std::string& input);
 

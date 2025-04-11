@@ -3,7 +3,6 @@
 #include "Logger.h"
 #include "ShellConfig.h"
 #include "BuiltInManager.h"
-#include "CommandExecutor.h"
 #include "CommandProcessor.h"
 #include "ShellEngine.h"
 #include "TestCases.h"
@@ -33,9 +32,8 @@ int main()
     config.load("shell_config.yaml");
     ShellConfig::setInstance(&config);
 
-    CommandExecutor executor;
     BuiltInManager manager;
-    CommandProcessor processor(manager, executor);
+    CommandProcessor processor(manager);
     ShellEngine shell(processor, config);
 
     if (Command* cmd = manager.getCommand("quit"))
