@@ -14,6 +14,7 @@ public:
     ~ShellEngine();
 
     void run();
+    void requestShutdown();
 
 private:
     CommandProcessor& _processor;
@@ -21,6 +22,7 @@ private:
     ShellConfig& _config;
 
     std::string _inputLine;
+    bool _isRunning = true;
 };
 
 #endif

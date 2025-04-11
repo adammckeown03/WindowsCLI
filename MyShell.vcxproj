@@ -152,7 +152,6 @@
     <ClCompile Include="src\testcases\TestCases.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="src\utils\ShellState.h" />
     <ClInclude Include="src\commands\CdCommand.h" />
     <ClInclude Include="src\core\CommandExecutor.h" />
     <ClInclude Include="src\commands\ClsCommand.h" />

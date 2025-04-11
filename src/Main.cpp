@@ -1,3 +1,5 @@
+#include <iostream>
+
 #include "Logger.h"
 #include "ShellConfig.h"
 #include "BuiltInManager.h"
@@ -5,6 +7,7 @@
 #include "CommandProcessor.h"
 #include "ShellEngine.h"
 #include "TestCases.h"
+#include "QuitCommand.h"
 
 using namespace TestCases;
 
@@ -34,6 +37,14 @@ int main()
     BuiltInManager manager;
     CommandProcessor processor(manager, executor);
     ShellEngine shell(processor, config);
+
+    if (Command* cmd = manager.getCommand("quit"))
+    {
+        if (auto* quit = dynamic_cast<QuitCommand*>(cmd))
+        {
+            quit->setShellEngine(&shell);
+        }
+    }
 
     shell.run();
 

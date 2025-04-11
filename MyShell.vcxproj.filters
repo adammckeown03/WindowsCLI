@@ -178,9 +178,6 @@
     <ClInclude Include="src\testcases\TestCases.h">
       <Filter>Header Files\src\testcases</Filter>
     </ClInclude>
-    <ClInclude Include="src\utils\ShellState.h">
-      <Filter>Header Files\src\utils</Filter>
-    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include=".gitattributes" />

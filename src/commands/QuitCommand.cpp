@@ -1,6 +1,6 @@
 #include "Command.h"
 #include "QuitCommand.h"
-#include "ShellState.h"
+#include "ShellEngine.h"
 #include "Logger.h"
 
 using namespace std;
@@ -16,9 +16,20 @@ QuitCommand::~QuitCommand()
     Logger::log(Logger::LogLevel::Debug, "Quit Command Destroyed");
 }
 
+void QuitCommand::setShellEngine(ShellEngine* shell)
+{
+    _shell = shell;
+}
+
 void QuitCommand::execute(const vector<string>& args)
 {
     Logger::log(Logger::LogLevel::Debug, "Quit Command Executed");
-
-    ShellState::requestShutdown();
+    if (_shell)
+    {
+        _shell->requestShutdown();
+    }
+    else
+    {
+        Logger::log(Logger::LogLevel::Error, "ShellEngine not set in QuitCommand");
+    }
 }

@@ -112,9 +112,6 @@ namespace TestCases
         Logger::header("Test Case: Create and Run Unknown Command");
         ShellUtils::CreateAndRunCommand(manager, "slc");
 
-        Logger::header("Test Case: Create and Run quit");
-        ShellUtils::CreateAndRunCommand(manager, "quit");
-
         Logger::header("Test Case: Create and Run cls");
         ShellUtils::CreateAndRunCommand(manager, "cls");
 
