@@ -12,3 +12,13 @@ aliases:
   m: more
   t: type
   who: whoami
+
+chains:
+  hello:
+    - cls
+    - echo Welcome!
+    - help
+
+  bye:
+    - echo Thanks for using MyShell!
+    - quit

@@ -30,7 +30,7 @@ BuiltInManager::BuiltInManager()
     Logger::log(Logger::LogLevel::Debug, "Built-In Manager Created");
 }
 
-Command* BuiltInManager::getCommand(const std::string& name)
+Command* BuiltInManager::getCommand(const string& name)
 {
     auto it = _registry.find(name);
     return (it != _registry.cend()) ? it->second.get() : nullptr;

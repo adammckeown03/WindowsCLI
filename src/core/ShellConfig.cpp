@@ -2,6 +2,7 @@
 #include <yaml-cpp/yaml.h>
 
 #include "ShellConfig.h"
+#include "Logger.h"
 
 using namespace std;
 
@@ -46,12 +47,30 @@ bool ShellConfig::load(const string& path)
                 _aliases[alias.first.as<string>()] = alias.second.as<string>();
             }
         }
+
+        if (config["chains"])
+        {
+            YAML::Node chains = config["chains"];
+            for (const auto& chain : chains)
+            {
+                vector<string> steps;
+                for (const auto& cmd : chain.second)
+                {
+                    steps.push_back(cmd.as<string>());
+                }
+                _chains[chain.first.as<string>()] = steps;
+            }
+        }
+        Logger::log(Logger::LogLevel::Debug, "Config File Loaded");
+
         return true;
     }
 
     catch (const YAML::Exception& e)
     {
         cerr << "Error loading config: " << e.what() << endl;
+        Logger::log(Logger::LogLevel::Debug, "Failed to Load Config File");
+
         return false;
     }
 }
@@ -60,8 +79,20 @@ string ShellConfig::getAlias(string alias) const
 {
     if (_aliases.empty())
     {
-        std::cerr << "[DEBUG] Alias map is empty!" << std::endl;
+        Logger::log(Logger::LogLevel::Warning, "Alias map is empty");
     }
     auto it = _aliases.find(alias);
-    return (it != _aliases.cend()) ? it->second : alias;
+
+    if (it != _aliases.cend())
+    {
+        Logger::log(Logger::LogLevel::Debug, "Alias used: '" + alias + "' -> '" + it->second + "'");
+        return it->second;
+    }
+    return alias;
+}
+
+vector<string> ShellConfig::getCommandChain(const string& name) const
+{
+    auto it = _chains.find(name);
+    return (it != _chains.end()) ? it->second : vector<string>();
 }

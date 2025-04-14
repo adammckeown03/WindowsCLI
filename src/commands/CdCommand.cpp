@@ -24,6 +24,8 @@ void CdCommand::execute(const vector<string>& args)
     if (args.size() < 2)
     {
         cerr << "Usage: cd <directory>" << endl;
+        Logger::log(Logger::LogLevel::Error, "Not enough arguments");
+
         return;
     }
 

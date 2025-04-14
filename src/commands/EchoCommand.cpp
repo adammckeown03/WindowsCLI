@@ -25,6 +25,8 @@ void EchoCommand::execute(const vector<string>& args)
     if (args.size() < 2)
     {
         cerr << "Usage: echo <string>\n";
+        Logger::log(Logger::LogLevel::Error, "Not enough arguments");
+
         return;
     }
 
@@ -35,7 +37,5 @@ void EchoCommand::execute(const vector<string>& args)
     }
     cout << endl;
 
-    Logger::log(Logger::LogLevel::Info, "Echo Command Input: " + oss.str());
-
-    Logger::log(Logger::LogLevel::Debug, "Echo Command Executed");
+    Logger::log(Logger::LogLevel::Info, "Echo Command Executed. Input: " + oss.str());
 }

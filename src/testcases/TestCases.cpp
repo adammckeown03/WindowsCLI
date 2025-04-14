@@ -59,7 +59,7 @@ namespace TestCases
         Logger::header("Test Case 4: More Command Execution");
 
         MoreCommand more;
-        more.execute({ "more", "shell_config.yaml" });
+        more.execute({ "more", "test.txt" });
 
         Logger::log(Logger::LogLevel::Test, "Test Case 4 Completed");
     }

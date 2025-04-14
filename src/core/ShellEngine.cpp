@@ -21,7 +21,7 @@ ShellEngine::~ShellEngine()
 
 void ShellEngine::run()
 {
-    ShellUtils::getBackgroundColour();
+    ShellUtils::getBackgroundAndTextColour();
 
     ShellUtils::welcome();
 

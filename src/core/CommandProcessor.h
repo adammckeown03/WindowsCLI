@@ -12,6 +12,7 @@ public:
     CommandProcessor(BuiltInManager& builtInManager);
     
     void processInput(const std::string& input);
+    bool handleChainedCommand(const std::string& name);
 
 private:
     BuiltInManager& _builtInManager;

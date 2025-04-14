@@ -21,6 +21,8 @@ void MoreCommand::execute(const vector<string>& args)
     if (args.size() < 2)
     {
         cerr << "Usage: more <filename>\n";
+        Logger::log(Logger::LogLevel::Error, "Not enough arguments");
+
         return;
     }
     const string& filePath = args[1];

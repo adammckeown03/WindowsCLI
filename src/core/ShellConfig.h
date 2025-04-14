@@ -2,6 +2,7 @@
 #define SHELLCONFIG_H
 
 #include <string>
+#include <vector>
 #include <map>
 
 class ShellConfig {
@@ -18,6 +19,8 @@ public:
     const std::string& getBackgroundColour() const { return _backgroundColour; }
     bool isAlias(const std::string& alias) const { return _aliases.find(alias) != _aliases.cend(); }
     std::string getAlias(std::string alias) const;
+    bool isChainCommand(const std::string& name) const { return _chains.find(name) != _chains.end(); }
+    std::vector<std::string> getCommandChain(const std::string& name) const;
 
 private:
     static ShellConfig* _instance;
@@ -26,6 +29,7 @@ private:
     std::string _textColour;
     std::string _backgroundColour;
     std::map<std::string, std::string> _aliases;
+    std::map<std::string, std::vector<std::string>> _chains;
 };
 
 #endif

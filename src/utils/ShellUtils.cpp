@@ -76,7 +76,7 @@ void ShellUtils::CreateAndRunCommand(BuiltInManager& manager, const string& name
     if (cmd)
     {
         Logger::log(Logger::LogLevel::Test, "Executing command: " + name);
-        cmd->execute(std::vector<std::string>{ name });
+        cmd->execute(vector<string>{ name });
     }
     else
     {
@@ -84,7 +84,7 @@ void ShellUtils::CreateAndRunCommand(BuiltInManager& manager, const string& name
     }
 }
 
-void ShellUtils::getBackgroundColour()
+void ShellUtils::getBackgroundAndTextColour()
 {
 #ifdef _WIN32
     string bg = ShellConfig::get().getBackgroundColour();

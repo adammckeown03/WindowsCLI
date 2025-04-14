@@ -47,8 +47,12 @@ void CommandProcessor::processInput(const string& input)
     }
 
     _tokens[0] = ShellConfig::get().getAlias(string(_tokens[0]));
-
     const string& _cmdName = _tokens[0];
+
+    if (handleChainedCommand(_tokens[0]))
+    {
+        return;
+    }
 
     if (_builtInManager.isBuiltIn(_cmdName))
     {
@@ -65,4 +69,21 @@ void CommandProcessor::processInput(const string& input)
         Logger::log(Logger::LogLevel::Error, "Unknown Command Detected");
         cerr << "'" + _cmdName + "' is not recognised as an internal command, operable program or batch file.\n type 'help' for usable commands" << endl;
     }
+}
+
+bool CommandProcessor::handleChainedCommand(const string& name)
+{
+    if (!ShellConfig::get().isChainCommand(name))
+    {
+        return false;
+    }
+    const auto& chain = ShellConfig::get().getCommandChain(name);
+
+    for (const auto& cmd : chain)
+    {
+        Logger::log(Logger::LogLevel::Debug, "Executing chained command: " + cmd);
+        // recurisve call for chained commands
+        processInput(cmd);
+    }
+    return true;
 }

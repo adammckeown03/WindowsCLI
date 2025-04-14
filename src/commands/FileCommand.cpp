@@ -7,37 +7,44 @@
 
 using namespace std;
 
-bool FileCommand::fileExists(const std::string& path) const
+bool FileCommand::fileExists(const string& path) const
 {
-    namespace fs = std::filesystem;
+    namespace fs = filesystem;
 
     return fs::exists(path) && fs::is_regular_file(path);
 }
 
-bool FileCommand::openFile(const std::string& path)
+bool FileCommand::openFile(const string& path)
 {
-    namespace fs = std::filesystem;
+    namespace fs = filesystem;
 
     if (!fileExists(path))
     {
-        std::cerr << "File doesn't exist: " << path << std::endl;
-        return false;
+       cerr << "File doesn't exist: " << path << endl;
+       Logger::log(Logger::LogLevel::Error, "File doesn't exist");
+
+       return false;
     }
 
-    const std::uintmax_t maxAllowedSize = 5 * 1024 * 1024;
+    const uintmax_t maxAllowedSize = 5 * 1024 * 1024;
 
     if (fs::file_size(path) > maxAllowedSize)
     {
-        std::cerr << "File is too large to display: " << path << std::endl;
+        cerr << "File is too large to display: " << path << endl;
+        Logger::log(Logger::LogLevel::Error, "File is too large (>5mb)");
+
         return false;
     }
 
     _file.open(path);
     if (!_file.is_open())
     {
-        std::cerr << "Failed to open file : " << path << std::endl;
+        cerr << "Failed to open file : " << path << endl;
+        Logger::log(Logger::LogLevel::Error, "Failed to open file");
+
         return false;
     }
+    Logger::log(Logger::LogLevel::Debug, "File Opened");
 
     return true;
 }
