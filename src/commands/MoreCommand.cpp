@@ -6,7 +6,7 @@
 using namespace std;
 
 MoreCommand::MoreCommand() :
-    FileCommand("more", "displays 20 lines of output from textfile")
+    FileCommand("more (alias : m)", "displays 20 lines of output from textfile")
 {
     Logger::log(Logger::LogLevel::Debug, "More Command Created");
 }

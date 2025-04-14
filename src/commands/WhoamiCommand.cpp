@@ -8,7 +8,7 @@
 using namespace std;
 
 WhoamiCommand::WhoamiCommand() :
-    Command("whoami", "displays current user")
+    Command("whoami (alias : who)", "displays current user")
 {
     Logger::log(Logger::LogLevel::Debug, "Whoami Command Created");
 }

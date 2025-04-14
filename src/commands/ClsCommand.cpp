@@ -5,7 +5,7 @@
 using namespace std;
 
 ClsCommand::ClsCommand() : 
-    Command("cls", "clears the consoles screen")
+    Command("cls (alias : clear)", "clears the consoles screen")
 {
     Logger::log(Logger::LogLevel::Debug, "Clear Command Created");
 }

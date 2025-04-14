@@ -27,7 +27,8 @@ void ShellUtils::welcome()
     cout << "|           Version: " << left << setw(19) << ShellConfig::get().getVersion() << "|" << endl;
     cout << "|                                       |" << endl;
     cout << "+---------------------------------------+" << endl;
-    cout << getCurrentTime() << "\n" << endl;
+    cout << getCurrentTime() << endl;
+    cout << "type 'help' for usable commands\n" << endl;
 }
 
 string ShellUtils::getCurrentTime()
@@ -81,4 +82,15 @@ void ShellUtils::CreateAndRunCommand(BuiltInManager& manager, const string& name
     {
         Logger::log(Logger::LogLevel::Warning, "Command not found: " + name);
     }
+}
+
+void ShellUtils::getBackgroundColour()
+{
+#ifdef _WIN32
+    string bg = ShellConfig::get().getBackgroundColour();
+    string text = ShellConfig::get().getTextColour();
+
+    string command = "color " + bg + text;
+    system(command.c_str());
+#endif
 }

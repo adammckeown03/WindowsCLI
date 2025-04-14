@@ -4,6 +4,7 @@
 #include "CommandProcessor.h"
 #include "BuiltInManager.h"
 #include "CommandExecutor.h"
+#include "ShellConfig.h"
 #include "Logger.h"
 
 using namespace std;
@@ -44,6 +45,8 @@ void CommandProcessor::processInput(const string& input)
     {
         return;
     }
+
+    _tokens[0] = ShellConfig::get().getAlias(string(_tokens[0]));
 
     const string& _cmdName = _tokens[0];
 

@@ -8,7 +8,7 @@
 using namespace std;
 
 HelpCommand::HelpCommand(BuiltInManager& manager) : 
-    Command("help", "displays all available built-in commands"),
+    Command("help (alias : h)", "displays all available built-in commands"),
     _builtInManager(manager)
 {
     Logger::log(Logger::LogLevel::Debug, "Help Command Created");
@@ -28,5 +28,6 @@ void HelpCommand::execute(const vector<string>& args)
         cout << "\nNAME\n    " << cmdPtr->getName() << endl;
         cout << "\nSYNOPSIS\n    " << cmdPtr->getDescription() << endl;
     }
+    cout << endl;
     Logger::log(Logger::LogLevel::Info, "Help Command executed");
 }

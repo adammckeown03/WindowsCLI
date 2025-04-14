@@ -6,7 +6,7 @@
 using namespace std;
 
 TypeCommand::TypeCommand() :
-    FileCommand("type", "displays contents of a text file")
+    FileCommand("type (alias : t)", "displays contents of a text file")
 {
     Logger::log(Logger::LogLevel::Debug, "Type Command Created");
 }

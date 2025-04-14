@@ -21,6 +21,8 @@ ShellEngine::~ShellEngine()
 
 void ShellEngine::run()
 {
+    ShellUtils::getBackgroundColour();
+
     ShellUtils::welcome();
 
     Logger::log(Logger::LogLevel::Debug, "Shell Engine main loop running");

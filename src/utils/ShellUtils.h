@@ -10,6 +10,7 @@ public:
 	static std::string getCurrentTime();
 	static std::string getCurrentDirectory();
 	static std::string getUsername();
+	static void getBackgroundColour();
 	static void CreateAndRunCommand(BuiltInManager& manager, const std::string& name);
 
 private:

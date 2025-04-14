@@ -7,7 +7,7 @@
 using namespace std;
 
 PauseCommand::PauseCommand() :
-    Command("pause", "pauses the shell enviornment")
+    Command("pause (alias : p)", "pauses the shell enviornment")
 {
     Logger::log(Logger::LogLevel::Debug, "Pause Command Created");
 }

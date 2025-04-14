@@ -28,16 +28,6 @@ bool ShellConfig::load(const string& path)
             _version = config["version"].as<string>();
         }
 
-        if (config["show_time_on_start"])
-        {
-            _showTime = config["show_time_on_start"].as<bool>();
-        }
-
-        if (config["show_logs_in_terminal"])
-        {
-            _showLogs = config["show_logs_in_terminal"].as<bool>();
-        }
-
         if (config["text_colour"])
         {
             _textColour = config["text_colour"].as<string>();
@@ -56,21 +46,6 @@ bool ShellConfig::load(const string& path)
                 _aliases[alias.first.as<string>()] = alias.second.as<string>();
             }
         }
-
-        if (config["debug"])
-        {
-            YAML::Node debug = config["debug"];
-
-            if (debug["show_tokens"])
-            {
-                _showTokens = debug["show_tokens"].as<bool>();
-            }
-
-            if (debug["log_level"])
-            {
-                _logLevel = debug["log_level"].as<string>();
-            }
-        }
         return true;
     }
 
@@ -81,8 +56,12 @@ bool ShellConfig::load(const string& path)
     }
 }
 
-string ShellConfig::getAlias(const string& alias) const
+string ShellConfig::getAlias(string alias) const
 {
+    if (_aliases.empty())
+    {
+        std::cerr << "[DEBUG] Alias map is empty!" << std::endl;
+    }
     auto it = _aliases.find(alias);
     return (it != _aliases.cend()) ? it->second : alias;
 }

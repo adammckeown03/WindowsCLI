@@ -6,7 +6,7 @@
 using namespace std;
 
 QuitCommand::QuitCommand() :
-    Command("quit", "exits the terminal")
+    Command("quit (alias : q)", "exits the terminal")
 {
     Logger::log(Logger::LogLevel::Debug, "Quit Command Created");
 }

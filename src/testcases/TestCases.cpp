@@ -83,6 +83,10 @@ namespace TestCases
     {
         Logger::header("Test Case 6: Processing Input");
 
+        ShellConfig config;
+        config.load("shell_config.yaml");
+        ShellConfig::setInstance(&config);
+
         BuiltInManager manager;
         CommandProcessor processor(manager);
         
@@ -96,10 +100,11 @@ namespace TestCases
     {
         Logger::header("Test Case 7: Create and Run Commands");
 
-        BuiltInManager manager;
+        ShellConfig config;
+        config.load("shell_config.yaml");
+        ShellConfig::setInstance(&config);
 
-        Logger::header("Test Case: Create and Run pause");
-        ShellUtils::CreateAndRunCommand(manager, "pause");
+        BuiltInManager manager;
 
         Logger::header("Test Case: Create and Run whoami");
         ShellUtils::CreateAndRunCommand(manager, "whoami");

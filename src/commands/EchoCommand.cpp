@@ -8,7 +8,7 @@
 using namespace std;
 
 EchoCommand::EchoCommand() :
-    Command("echo", "writes arguments to standard output")
+    Command("echo (alias : e)", "writes arguments to standard output")
 {
     Logger::log(Logger::LogLevel::Debug, "Echo Command Created");
 }
