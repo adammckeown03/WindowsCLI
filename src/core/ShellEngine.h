@@ -4,7 +4,6 @@
 #include <string>
 
 class CommandProcessor;
-//class HistoryManager;
 class ShellConfig;
 
 class ShellEngine
@@ -18,7 +17,6 @@ public:
 
 private:
     CommandProcessor& _processor;
-    //HistoryManager& _history;
     ShellConfig& _config;
 
     std::string _inputLine;

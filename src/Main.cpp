@@ -4,9 +4,9 @@
 #include "ShellConfig.h"
 #include "BuiltInManager.h"
 #include "CommandProcessor.h"
+#include "QuitCommand.h"
 #include "ShellEngine.h"
 #include "TestCases.h"
-#include "QuitCommand.h"
 
 using namespace TestCases;
 
@@ -40,7 +40,7 @@ int main()
     {
         if (auto* quit = dynamic_cast<QuitCommand*>(cmd))
         {
-            quit->setShellEngine(&shell);
+            quit->setShutdownCallback([&shell]() { shell.requestShutdown(); });
         }
     }
 

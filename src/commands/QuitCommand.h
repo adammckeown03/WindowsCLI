@@ -1,8 +1,9 @@
 #ifndef QUITCOMMAND_H
 #define QUITCOMMAND_H
 
+#include <functional>
+
 class Command;
-class ShellEngine;
 
 class QuitCommand : public Command
 {
@@ -10,11 +11,11 @@ public:
     QuitCommand();
     virtual ~QuitCommand() override;
 
-    void setShellEngine(ShellEngine* shell);
     void execute(const std::vector<std::string>& args) override;
+    void setShutdownCallback(std::function<void()> callback);
 
 private:
-    ShellEngine* _shell = nullptr;
+    std::function<void()> _shutdownCallback;
 };
 
 #endif

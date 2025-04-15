@@ -76,6 +76,8 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalIncludeDirectories>C:\Users\amckeown\source\repos\MyShell\logs;C:\Users\amckeown\source\repos\MyShell\MyShell;C:\Users\amckeown\source\repos\MyShell\src;C:\Users\amckeown\source\repos\MyShell\x64;C:\Users\amckeown\source\repos\MyShell\src\commands;C:\Users\amckeown\source\repos\MyShell\src\core;C:\Users\amckeown\source\repos\MyShell\src\manager;C:\Users\amckeown\source\repos\MyShell\src\testcases;C:\Users\amckeown\source\repos\MyShell\src\utils;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>

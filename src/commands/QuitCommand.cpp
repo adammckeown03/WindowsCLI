@@ -1,6 +1,5 @@
 #include "Command.h"
 #include "QuitCommand.h"
-#include "ShellEngine.h"
 #include "Logger.h"
 
 using namespace std;
@@ -16,20 +15,21 @@ QuitCommand::~QuitCommand()
     Logger::log(Logger::LogLevel::Debug, "Quit Command Destroyed");
 }
 
-void QuitCommand::setShellEngine(ShellEngine* shell)
+void QuitCommand::setShutdownCallback(function<void()> callback)
 {
-    _shell = shell;
+    _shutdownCallback = move(callback);
 }
 
 void QuitCommand::execute(const vector<string>& args)
 {
-    Logger::log(Logger::LogLevel::Debug, "Quit Command Executed");
-    if (_shell)
+    Logger::log(Logger::LogLevel::Debug, "Quit Command executed");
+
+    if (_shutdownCallback)
     {
-        _shell->requestShutdown();
+        _shutdownCallback();
     }
     else
     {
-        Logger::log(Logger::LogLevel::Error, "ShellEngine not set in QuitCommand");
+        Logger::log(Logger::LogLevel::Error, "No shutdown callback set!");
     }
 }
