@@ -5,7 +5,6 @@
 
 #include "Logger.h"
 #include "ShellUtils.h"
-#include "ShellConfig.h"
 
 using namespace std;
 

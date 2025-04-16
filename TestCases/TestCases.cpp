@@ -59,7 +59,7 @@ namespace TestCases
         Logger::header("Test Case 4: More Command Execution");
 
         MoreCommand more;
-        more.execute({ "more", "shell_config.yaml" });
+        more.execute({ "more", "test.txt" });
 
         Logger::log(Logger::LogLevel::Test, "Test Case 4 Completed");
     }
@@ -78,7 +78,7 @@ namespace TestCases
         Logger::log(Logger::LogLevel::Test, "Testing processor: echo Hello World");
         processor.processInput("echo Hello World");
 
-        Logger::log(Logger::LogLevel::Test, "Test Case 6 Completed");
+        Logger::log(Logger::LogLevel::Test, "Test Case 5 Completed");
     }
 
     void testCase6_CreateAndRunCommands()
@@ -103,6 +103,6 @@ namespace TestCases
         Logger::header("Test Case: Create and Run cls");
         ShellUtils::CreateAndRunCommand(manager, "cls");
 
-        Logger::log(Logger::LogLevel::Test, "Test Case 7 completed");
+        Logger::log(Logger::LogLevel::Test, "Test Case 6 completed");
     }
 }

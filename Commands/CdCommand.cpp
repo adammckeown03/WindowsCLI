@@ -39,6 +39,8 @@ void CdCommand::execute(const vector<string>& args)
     if (!filesystem::exists(path))
     {
         cerr << "cd: no such directory: " << path << endl;
+        Logger::log(Logger::LogLevel::Error, "Directory doesn't exist");
+
         return;
     }
 

@@ -24,7 +24,7 @@ void EchoCommand::execute(const vector<string>& args)
 
     if (args.size() < 2)
     {
-        cerr << "Usage: echo <string>\n";
+        cerr << "Usage: echo <string>" << endl;
         Logger::log(Logger::LogLevel::Error, "Not enough arguments");
 
         return;

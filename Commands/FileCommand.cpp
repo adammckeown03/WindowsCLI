@@ -66,8 +66,6 @@ void FileCommand::printFile(const string& path)
     while (getline(_file, _line))
     {
         cout << _line << endl;
-
-        Logger::log(Logger::LogLevel::Info, _line);
     }
     closeFile();
 }
@@ -79,8 +77,6 @@ void FileCommand::printPaged(const string& path, size_t _maxLines)
     while (getline(_file, _line))
     {
         cout << _line << endl;
-
-        Logger::log(Logger::LogLevel::Info, _line);
 
         _lineCount++;
 

@@ -33,8 +33,6 @@ void CommandProcessor::tokeniseInput(const string& input)
     {
         return;
     }
-
-    Logger::log(Logger::LogLevel::Debug, "Input Tokenised");
 }
 
 void CommandProcessor::processInput(const string& input)
@@ -59,8 +57,6 @@ void CommandProcessor::processInput(const string& input)
         Command* cmd = _builtInManager.getCommand(_cmdName);
         if (cmd)
         {
-            Logger::log(Logger::LogLevel::Debug, "Built-in Command Detected, Passed to Built-In Manager");
-
             cmd->execute(_tokens);
         }
     }

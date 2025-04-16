@@ -7,9 +7,7 @@
 using namespace std;
 
 ShellConfig::ShellConfig() : 
-    _version("1.0.0"),
-    _textColour("A"),
-    _backgroundColour("0")
+    _version("1.0.0"), _textColour("A"), _backgroundColour("0")
 {
     _aliases = 
     {

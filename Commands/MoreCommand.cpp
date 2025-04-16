@@ -20,7 +20,7 @@ void MoreCommand::execute(const vector<string>& args)
 {
     if (args.size() < 2)
     {
-        cerr << "Usage: more <filename>\n";
+        cerr << "Usage: more <filename>" << endl;
         Logger::log(Logger::LogLevel::Error, "Not enough arguments");
 
         return;

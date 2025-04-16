@@ -20,7 +20,7 @@ void TypeCommand::execute(const vector<string>& args)
 {
     if (args.size() < 2)
     {
-        cerr << "Usage: type <filename>\n";
+        cerr << "Usage: type <filename>" << endl;
         Logger::log(Logger::LogLevel::Error, "Not enough arguments");
 
         return;

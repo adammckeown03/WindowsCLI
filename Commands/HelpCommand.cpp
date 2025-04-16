@@ -26,7 +26,7 @@ void HelpCommand::execute(const vector<string>& args)
     for (const auto& [name, cmdPtr] : _builtInManager.getAllCommands())
     {
         cout << "\nNAME\n    " << cmdPtr->getName() << endl;
-        cout << "\nSYNOPSIS\n    " << cmdPtr->getDescription() << endl;
+        cout << "\nDESCRIPTION\n    " << cmdPtr->getDescription() << endl;
     }
     cout << endl;
     Logger::log(Logger::LogLevel::Info, "Help Command executed");
