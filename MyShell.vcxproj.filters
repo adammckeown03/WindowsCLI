@@ -178,11 +178,13 @@
   <ItemGroup>
     <None Include=".gitattributes" />
     <None Include=".gitignore" />
-    <None Include="Core\shell_config.yaml">
-      <Filter>Core</Filter>
-    </None>
   </ItemGroup>
   <ItemGroup>
     <Text Include="Logs.log" />
+  </ItemGroup>
+  <ItemGroup>
+    <CopyFileToFolders Include="Core\shell_config.yaml">
+      <Filter>Core</Filter>
+    </CopyFileToFolders>
   </ItemGroup>
 </Project>

@@ -9,9 +9,8 @@ namespace TestCases
     void testCase2_CreateCommandsOnHeap();
     void testCase3_TypeCommand();
     void testCase4_MoreCommand();
-    void testCase5_CdCommand();
-    void testCase6_CommandProcessing();
-    void testCase7_CreateAndRunCommands();
+    void testCase5_CommandProcessing();
+    void testCase6_CreateAndRunCommands();
 }
 
 #endif

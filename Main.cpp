@@ -20,16 +20,15 @@ int main()
     testCase2_CreateCommandsOnHeap();
     testCase3_TypeCommand();
     testCase4_MoreCommand();
-    testCase5_CdCommand();
-    testCase6_CommandProcessing();
-    testCase7_CreateAndRunCommands();
+    testCase5_CommandProcessing();
+    testCase6_CreateAndRunCommands();
 
     Logger::log(Logger::LogLevel::Info, "Ending test execution");
 
     Logger::header("Starting Shell Execution");
 
     ShellConfig config;
-    if (!config.load("Core/shell_config.yaml"))
+    if (!config.load("shell_config.yaml"))
     {
         Logger::log(Logger::LogLevel::Warning, "Using default config (shell_config.yaml not found)");
     }

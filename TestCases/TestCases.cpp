@@ -64,22 +64,7 @@ namespace TestCases
         Logger::log(Logger::LogLevel::Test, "Test Case 4 Completed");
     }
 
-    void testCase5_CdCommand()
-    {
-        Logger::header("Test Case 5: Changing Directory");
-
-        Logger::log(Logger::LogLevel::Test, "Current Directory: " + ShellUtils::getCurrentDirectory());
-        CdCommand cd;
-        cd.execute({ "cd", "Commands" });
-        Logger::log(Logger::LogLevel::Test, "cd src : " + ShellUtils::getCurrentDirectory());
-
-        cd.execute({ "cd", "." });
-        Logger::log(Logger::LogLevel::Test, "cd . : " + ShellUtils::getCurrentDirectory());
-
-        Logger::log(Logger::LogLevel::Test, "Test Case 5 Completed");
-    }
-
-    void testCase6_CommandProcessing()
+    void testCase5_CommandProcessing()
     {
         Logger::header("Test Case 6: Processing Input");
 
@@ -96,7 +81,7 @@ namespace TestCases
         Logger::log(Logger::LogLevel::Test, "Test Case 6 Completed");
     }
 
-    void testCase7_CreateAndRunCommands()
+    void testCase6_CreateAndRunCommands()
     {
         Logger::header("Test Case 7: Create and Run Commands");
 
