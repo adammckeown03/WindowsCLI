@@ -59,14 +59,14 @@ namespace TestCases
         Logger::header("Test Case 4: More Command Execution");
 
         MoreCommand more;
-        more.execute({ "more", "test.txt" });
+        more.execute({ "more", "shell_config.yaml" });
 
         Logger::log(Logger::LogLevel::Test, "Test Case 4 Completed");
     }
 
     void testCase5_CommandProcessing()
     {
-        Logger::header("Test Case 6: Processing Input");
+        Logger::header("Test Case 5: Processing Input");
 
         ShellConfig config;
         config.load("shell_config.yaml");
@@ -83,7 +83,7 @@ namespace TestCases
 
     void testCase6_CreateAndRunCommands()
     {
-        Logger::header("Test Case 7: Create and Run Commands");
+        Logger::header("Test Case 6: Create and Run Commands");
 
         ShellConfig config;
         config.load("shell_config.yaml");
