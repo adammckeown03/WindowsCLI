@@ -13,7 +13,7 @@ ofstream Logger::_logFile;
 
 Logger::Logger()
 {
-    _logFile.open("logs/Logs.txt", ios::trunc);
+    _logFile.open("Logs.log", ios::trunc);
     if (!_logFile.is_open())
     {
         cerr << "Error opening log file" << endl;

@@ -70,7 +70,7 @@ namespace TestCases
 
         Logger::log(Logger::LogLevel::Test, "Current Directory: " + ShellUtils::getCurrentDirectory());
         CdCommand cd;
-        cd.execute({ "cd", "src" });
+        cd.execute({ "cd", "Commands" });
         Logger::log(Logger::LogLevel::Test, "cd src : " + ShellUtils::getCurrentDirectory());
 
         cd.execute({ "cd", "." });

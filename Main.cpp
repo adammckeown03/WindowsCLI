@@ -29,7 +29,10 @@ int main()
     Logger::header("Starting Shell Execution");
 
     ShellConfig config;
-    config.load("shell_config.yaml");
+    if (!config.load("Core/shell_config.yaml"))
+    {
+        Logger::log(Logger::LogLevel::Warning, "Using default config (shell_config.yaml not found)");
+    }
     ShellConfig::setInstance(&config);
 
     BuiltInManager manager;

@@ -7,7 +7,7 @@
 
 class ShellConfig {
 public:
-    ShellConfig() = default;
+    ShellConfig();
 
     static void setInstance(ShellConfig* instance);
     static const ShellConfig& get();

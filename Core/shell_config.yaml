@@ -1,7 +1,7 @@
 version: "1.0.0"
 
-text_colour: B
-background_colour: D
+text_colour: A
+background_colour: 0
 
 aliases:
   clear: cls

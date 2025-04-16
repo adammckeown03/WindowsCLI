@@ -6,6 +6,37 @@
 
 using namespace std;
 
+ShellConfig::ShellConfig() : 
+    _version("1.0.0"),
+    _textColour("A"),
+    _backgroundColour("0")
+{
+    _aliases = 
+    {
+        { "clear", "cls" },
+        { "q", "quit" },
+        { "h", "help" },
+        { "p", "pause" },
+        { "e", "echo" },
+        { "m", "more" },
+        { "t", "type" },
+        { "who", "whoami" },
+    };
+
+    _chains = 
+    {
+        { "hello", {
+            "cls",
+            "echo Welcome to MyShell!",
+            "help"
+        }},
+        { "bye", {
+            "echo Thanks for using MyShell!",
+            "quit"
+        }}
+    };
+}
+
 ShellConfig* ShellConfig::_instance = nullptr;
 
 void ShellConfig::setInstance(ShellConfig* instance)
@@ -66,11 +97,15 @@ bool ShellConfig::load(const string& path)
         return true;
     }
 
-    catch (const YAML::Exception& e)
+    catch (const YAML::BadFile& e) 
     {
-        cerr << "Error loading config: " << e.what() << endl;
-        Logger::log(Logger::LogLevel::Debug, "Failed to Load Config File");
-
+        cerr << "Config file not found: " << path << ". Using default settings." << endl;
+        return false;
+    }
+    
+    catch (const YAML::Exception& e) 
+    {
+        cerr << "Error loading config: " << e.what() << ". Using defaults." << endl;
         return false;
     }
 }
