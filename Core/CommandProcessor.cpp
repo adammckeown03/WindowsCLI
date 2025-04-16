@@ -3,7 +3,6 @@
 
 #include "CommandProcessor.h"
 #include "BuiltInManager.h"
-#include "CommandExecutor.h"
 #include "ShellConfig.h"
 #include "Logger.h"
 

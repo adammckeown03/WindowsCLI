@@ -48,7 +48,6 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Main.cpp" />
     <ClCompile Include="Commands\CdCommand.cpp">
       <Filter>Commands\Source Files</Filter>
     </ClCompile>
@@ -109,6 +108,7 @@
     <ClCompile Include="Utils\ShellUtils.cpp">
       <Filter>Utils\Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="Main.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Commands\CdCommand.h">
@@ -176,15 +176,13 @@
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
+    <None Include="Core\shell_config.yaml">
+      <Filter>Core\Source Files</Filter>
+    </None>
     <None Include=".gitattributes" />
     <None Include=".gitignore" />
   </ItemGroup>
   <ItemGroup>
     <Text Include="Logs.log" />
-  </ItemGroup>
-  <ItemGroup>
-    <CopyFileToFolders Include="Core\shell_config.yaml">
-      <Filter>Core</Filter>
-    </CopyFileToFolders>
   </ItemGroup>
 </Project>

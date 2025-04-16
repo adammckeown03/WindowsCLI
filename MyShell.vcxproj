@@ -18,6 +18,60 @@
       <Platform>x64</Platform>
     </ProjectConfiguration>
   </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Commands\CdCommand.cpp" />
+    <ClCompile Include="Commands\ClsCommand.cpp" />
+    <ClCompile Include="Commands\EchoCommand.cpp" />
+    <ClCompile Include="Commands\FileCommand.cpp" />
+    <ClCompile Include="Commands\HelpCommand.cpp" />
+    <ClCompile Include="Commands\MoreCommand.cpp" />
+    <ClCompile Include="Commands\PauseCommand.cpp" />
+    <ClCompile Include="Commands\QuitCommand.cpp" />
+    <ClCompile Include="Commands\TypeCommand.cpp" />
+    <ClCompile Include="Commands\WhoamiCommand.cpp" />
+    <ClCompile Include="Core\CommandExecutor.cpp" />
+    <ClCompile Include="Core\CommandProcessor.cpp" />
+    <ClCompile Include="Core\ShellConfig.cpp" />
+    <ClCompile Include="Core\ShellEngine.cpp" />
+    <ClCompile Include="Main.cpp" />
+    <ClCompile Include="Manager\BuiltInManager.cpp" />
+    <ClCompile Include="Manager\HistoryManager.cpp" />
+    <ClCompile Include="Manager\IOManager.cpp" />
+    <ClCompile Include="TestCases\TestCases.cpp" />
+    <ClCompile Include="Utils\Logger.cpp" />
+    <ClCompile Include="Utils\ShellUtils.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Commands\CdCommand.h" />
+    <ClInclude Include="Commands\ClsCommand.h" />
+    <ClInclude Include="Commands\Command.h" />
+    <ClInclude Include="Commands\EchoCommand.h" />
+    <ClInclude Include="Commands\FileCommand.h" />
+    <ClInclude Include="Commands\HelpCommand.h" />
+    <ClInclude Include="Commands\MoreCommand.h" />
+    <ClInclude Include="Commands\PauseCommand.h" />
+    <ClInclude Include="Commands\QuitCommand.h" />
+    <ClInclude Include="Commands\TypeCommand.h" />
+    <ClInclude Include="Commands\WhoamiCommand.h" />
+    <ClInclude Include="Core\CommandExecutor.h" />
+    <ClInclude Include="Core\CommandProcessor.h" />
+    <ClInclude Include="Core\ShellConfig.h" />
+    <ClInclude Include="Core\ShellEngine.h" />
+    <ClInclude Include="Manager\BuiltInManager.h" />
+    <ClInclude Include="Manager\HistoryManager.h" />
+    <ClInclude Include="Manager\IOManager.h" />
+    <ClInclude Include="TestCases\TestCases.h" />
+    <ClInclude Include="Utils\Logger.h" />
+    <ClInclude Include="Utils\ShellUtils.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".gitattributes" />
+    <None Include=".gitignore" />
+    <None Include="Core\shell_config.yaml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="Logs.log" />
+  </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
@@ -93,7 +147,7 @@
       <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp17</LanguageStandard>
-      <AdditionalIncludeDirectories>C:\Users\amckeown\source\repos\MyShell;C:\Users\amckeown\source\repos\MyShell\Builds;C:\Users\amckeown\source\repos\MyShell\Commands;C:\Users\amckeown\source\repos\MyShell\Core;C:\Users\amckeown\source\repos\MyShell\Manager;C:\Users\amckeown\source\repos\MyShell\TestCases;C:\Users\amckeown\source\repos\MyShell\Utils;C:\Users\amckeown\vcpkg</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir)\Commands;$(ProjectDir)\Core;$(ProjectDir)\Manager;$(ProjectDir)\Utils;$(ProjectDir)\TestCases;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -108,7 +162,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <AdditionalIncludeDirectories>C:\Users\amckeown\source\repos\MyShell;C:\Users\amckeown\source\repos\MyShell\Builds;C:\Users\amckeown\source\repos\MyShell\Commands;C:\Users\amckeown\source\repos\MyShell\Core;C:\Users\amckeown\source\repos\MyShell\Manager;C:\Users\amckeown\source\repos\MyShell\TestCases;C:\Users\amckeown\source\repos\MyShell\Utils;C:\Users\amckeown\vcpkg</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir)\Commands;$(ProjectDir)\Core;$(ProjectDir)\Manager;$(ProjectDir)\Utils;$(ProjectDir)\TestCases;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <LanguageStandard>stdcpp17</LanguageStandard>
     </ClCompile>
     <Link>
@@ -124,7 +178,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <AdditionalIncludeDirectories>C:\Users\amckeown\source\repos\MyShell;C:\Users\amckeown\source\repos\MyShell\Builds;C:\Users\amckeown\source\repos\MyShell\Commands;C:\Users\amckeown\source\repos\MyShell\Core;C:\Users\amckeown\source\repos\MyShell\Manager;C:\Users\amckeown\source\repos\MyShell\TestCases;C:\Users\amckeown\source\repos\MyShell\Utils;C:\Users\amckeown\vcpkg</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir)\Commands;$(ProjectDir)\Core;$(ProjectDir)\Manager;$(ProjectDir)\Utils;$(ProjectDir)\TestCases;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <LanguageStandard>stdcpp17</LanguageStandard>
     </ClCompile>
     <Link>
@@ -140,7 +194,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <AdditionalIncludeDirectories>C:\Users\amckeown\source\repos\MyShell;C:\Users\amckeown\source\repos\MyShell\Builds;C:\Users\amckeown\source\repos\MyShell\Commands;C:\Users\amckeown\source\repos\MyShell\Core;C:\Users\amckeown\source\repos\MyShell\Manager;C:\Users\amckeown\source\repos\MyShell\TestCases;C:\Users\amckeown\source\repos\MyShell\Utils;C:\Users\amckeown\vcpkg</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir)\Commands;$(ProjectDir)\Core;$(ProjectDir)\Manager;$(ProjectDir)\Utils;$(ProjectDir)\TestCases;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <LanguageStandard>stdcpp17</LanguageStandard>
     </ClCompile>
     <Link>
@@ -150,66 +204,6 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
   </ItemDefinitionGroup>
-  <ItemGroup>
-    <ClCompile Include="Commands\CdCommand.cpp" />
-    <ClCompile Include="Core\CommandExecutor.cpp" />
-    <ClCompile Include="Commands\ClsCommand.cpp" />
-    <ClCompile Include="Commands\EchoCommand.cpp" />
-    <ClCompile Include="Commands\FileCommand.cpp" />
-    <ClCompile Include="Commands\HelpCommand.cpp" />
-    <ClCompile Include="Commands\MoreCommand.cpp" />
-    <ClCompile Include="Commands\PauseCommand.cpp" />
-    <ClCompile Include="Commands\QuitCommand.cpp" />
-    <ClCompile Include="Commands\WhoamiCommand.cpp" />
-    <ClCompile Include="Commands\TypeCommand.cpp" />
-    <ClCompile Include="Core\CommandProcessor.cpp" />
-    <ClCompile Include="Core\ShellConfig.cpp" />
-    <ClCompile Include="Core\ShellEngine.cpp" />
-    <ClCompile Include="Main.cpp" />
-    <ClCompile Include="Manager\BuiltInManager.cpp" />
-    <ClCompile Include="Manager\HistoryManager.cpp" />
-    <ClCompile Include="Manager\IOManager.cpp" />
-    <ClCompile Include="Utils\Logger.cpp" />
-    <ClCompile Include="Utils\ShellUtils.cpp" />
-    <ClCompile Include="TestCases\TestCases.cpp" />
-  </ItemGroup>
-  <ItemGroup>
-    <ClInclude Include="Commands\CdCommand.h" />
-    <ClInclude Include="Core\CommandExecutor.h" />
-    <ClInclude Include="Commands\ClsCommand.h" />
-    <ClInclude Include="Commands\Command.h" />
-    <ClInclude Include="Commands\EchoCommand.h" />
-    <ClInclude Include="Commands\FileCommand.h" />
-    <ClInclude Include="Commands\HelpCommand.h" />
-    <ClInclude Include="Commands\MoreCommand.h" />
-    <ClInclude Include="Commands\PauseCommand.h" />
-    <ClInclude Include="Commands\QuitCommand.h" />
-    <ClInclude Include="Commands\WhoamiCommand.h" />
-    <ClInclude Include="Commands\TypeCommand.h" />
-    <ClInclude Include="Core\CommandProcessor.h" />
-    <ClInclude Include="Core\ShellConfig.h" />
-    <ClInclude Include="Core\ShellEngine.h" />
-    <ClInclude Include="Manager\BuiltInManager.h" />
-    <ClInclude Include="Manager\HistoryManager.h" />
-    <ClInclude Include="Manager\IOManager.h" />
-    <ClInclude Include="Utils\Logger.h" />
-    <ClInclude Include="Utils\ShellUtils.h" />
-    <ClInclude Include="TestCases\TestCases.h" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include=".gitattributes" />
-    <CopyFileToFolders Include="Core\shell_config.yaml">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</ExcludedFromBuild>
-      <FileType>Document</FileType>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
-    </CopyFileToFolders>
-    <None Include=".gitignore" />
-  </ItemGroup>
-  <ItemGroup>
-    <Text Include="Logs.log" />
-  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
