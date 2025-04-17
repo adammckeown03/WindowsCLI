@@ -160,11 +160,23 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
     <PostBuildEvent>
-      <Command>if "$(Configuration)"=="Debug" (
-    xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\debug\bin\yaml-cppd.dll" "$(OutDir)"
-) else (
-    xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\bin\yaml-cpp.dll" "$(OutDir)"
-)</Command>
+      <Command>setlocal
+
+if "$(Configuration)"=="Debug" (
+    if "$(Platform)"=="x64" (
+        xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\debug\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else if "$(Platform)"=="Win32" (
+        xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x86-windows\debug\bin\yaml-cppd.dll" "$(OutDir)"
+    )
+) else if "$(Configuration)"=="Release" (
+    if "$(Platform)"=="x64" (
+        xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\bin\yaml-cpp.dll" "$(OutDir)"
+    ) else if "$(Platform)"=="Win32" (
+        xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x86-windows\bin\yaml-cpp.dll" "$(OutDir)"
+    )
+)
+
+endlocal</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
@@ -185,11 +197,23 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
     <PostBuildEvent>
-      <Command>if "$(Configuration)"=="Debug" (
-    xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\debug\bin\yaml-cppd.dll" "$(OutDir)"
-) else (
-    xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\bin\yaml-cpp.dll" "$(OutDir)"
-)</Command>
+      <Command>setlocal
+
+if "$(Configuration)"=="Debug" (
+    if "$(Platform)"=="x64" (
+        xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\debug\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else if "$(Platform)"=="Win32" (
+        xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x86-windows\debug\bin\yaml-cppd.dll" "$(OutDir)"
+    )
+) else if "$(Configuration)"=="Release" (
+    if "$(Platform)"=="x64" (
+        xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\bin\yaml-cpp.dll" "$(OutDir)"
+    ) else if "$(Platform)"=="Win32" (
+        xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x86-windows\bin\yaml-cpp.dll" "$(OutDir)"
+    )
+)
+
+endlocal</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
@@ -206,11 +230,23 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
     <PostBuildEvent>
-      <Command>if "$(Configuration)"=="Debug" (
-    xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\debug\bin\yaml-cppd.dll" "$(OutDir)"
-) else (
-    xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\bin\yaml-cpp.dll" "$(OutDir)"
-)</Command>
+      <Command>setlocal
+
+if "$(Configuration)"=="Debug" (
+    if "$(Platform)"=="x64" (
+        xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\debug\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else if "$(Platform)"=="Win32" (
+        xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x86-windows\debug\bin\yaml-cppd.dll" "$(OutDir)"
+    )
+) else if "$(Configuration)"=="Release" (
+    if "$(Platform)"=="x64" (
+        xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\bin\yaml-cpp.dll" "$(OutDir)"
+    ) else if "$(Platform)"=="Win32" (
+        xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x86-windows\bin\yaml-cpp.dll" "$(OutDir)"
+    )
+)
+
+endlocal</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -231,11 +267,23 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
     <PostBuildEvent>
-      <Command>if "$(Configuration)"=="Debug" (
-    xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\debug\bin\yaml-cppd.dll" "$(OutDir)"
-) else (
-    xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\bin\yaml-cpp.dll" "$(OutDir)"
-)</Command>
+      <Command>setlocal
+
+if "$(Configuration)"=="Debug" (
+    if "$(Platform)"=="x64" (
+        xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\debug\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else if "$(Platform)"=="Win32" (
+        xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x86-windows\debug\bin\yaml-cppd.dll" "$(OutDir)"
+    )
+) else if "$(Configuration)"=="Release" (
+    if "$(Platform)"=="x64" (
+        xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\bin\yaml-cpp.dll" "$(OutDir)"
+    ) else if "$(Platform)"=="Win32" (
+        xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x86-windows\bin\yaml-cpp.dll" "$(OutDir)"
+    )
+)
+
+endlocal</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
