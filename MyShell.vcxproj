@@ -159,6 +159,13 @@
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
+    <PostBuildEvent>
+      <Command>if "$(Configuration)"=="Debug" (
+    xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\debug\bin\yaml-cppd.dll" "$(OutDir)"
+) else (
+    xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\bin\yaml-cpp.dll" "$(OutDir)"
+)</Command>
+    </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
     <ClCompile>
@@ -177,6 +184,13 @@
       <OptimizeReferences>true</OptimizeReferences>
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
+    <PostBuildEvent>
+      <Command>if "$(Configuration)"=="Debug" (
+    xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\debug\bin\yaml-cppd.dll" "$(OutDir)"
+) else (
+    xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\bin\yaml-cpp.dll" "$(OutDir)"
+)</Command>
+    </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
@@ -191,6 +205,13 @@
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
+    <PostBuildEvent>
+      <Command>if "$(Configuration)"=="Debug" (
+    xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\debug\bin\yaml-cppd.dll" "$(OutDir)"
+) else (
+    xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\bin\yaml-cpp.dll" "$(OutDir)"
+)</Command>
+    </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <ClCompile>
@@ -209,6 +230,13 @@
       <OptimizeReferences>true</OptimizeReferences>
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
+    <PostBuildEvent>
+      <Command>if "$(Configuration)"=="Debug" (
+    xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\debug\bin\yaml-cppd.dll" "$(OutDir)"
+) else (
+    xcopy /Y /D "C:\Users\amckeown\vcpkg\installed\x64-windows\bin\yaml-cpp.dll" "$(OutDir)"
+)</Command>
+    </PostBuildEvent>
   </ItemDefinitionGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
