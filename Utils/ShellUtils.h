@@ -10,8 +10,9 @@ public:
 	static std::string getCurrentTime();
 	static std::string getCurrentDirectory();
 	static std::string getUsername();
-	static void getBackgroundAndTextColour();
 	static void CreateAndRunCommand(BuiltInManager& manager, const std::string& name);
+	static std::string getExecutableDirectory();
+	static void getBackgroundAndTextColour();
 
 private:
 	ShellUtils() = delete;

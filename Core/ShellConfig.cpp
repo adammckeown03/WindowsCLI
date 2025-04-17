@@ -1,10 +1,14 @@
 #include <iostream>
 #include <yaml-cpp/yaml.h>
+#include <filesystem>
+#include <fstream>
 
 #include "ShellConfig.h"
+#include "ShellUtils.h"
 #include "Logger.h"
 
 using namespace std;
+namespace fs = std::filesystem;
 
 ShellConfig::ShellConfig() : 
     _version("1.0.0"), _textColour("A"), _backgroundColour("0")
@@ -47,31 +51,69 @@ const ShellConfig& ShellConfig::get()
     return *_instance;
 }
 
-bool ShellConfig::load(const string& path)
+bool ShellConfig::load()
 {
+    fs::path exeDir = ShellUtils::getExecutableDirectory();
+    fs::path configPath = exeDir / "shell_config.yaml";
+
+    if (!fs::exists(configPath))
+    {
+        // Use default values already in object (set in constructor)
+        YAML::Emitter out;
+        out << YAML::BeginMap;
+        out << YAML::Comment("Auto-generated shell_config.yaml");
+
+        out << YAML::Key << "version" << YAML::Value << _version;
+        out << YAML::Key << "text_colour" << YAML::Value << _textColour;
+        out << YAML::Key << "background_colour" << YAML::Value << _backgroundColour;
+
+        out << YAML::Key << "aliases" << YAML::Value << YAML::BeginMap;
+        for (const auto& [alias, command] : _aliases)
+        {
+            out << YAML::Key << alias << YAML::Value << command;
+        }
+        out << YAML::EndMap;
+
+        out << YAML::Key << "chains" << YAML::Value << YAML::BeginMap;
+        for (const auto& [chainName, commands] : _chains)
+        {
+            out << YAML::Key << chainName << YAML::Value << YAML::BeginSeq;
+            for (const auto& cmd : commands)
+            {
+                out << cmd;
+            }
+            out << YAML::EndSeq;
+        }
+        out << YAML::EndMap;
+
+        out << YAML::EndMap;
+
+        ofstream configFile(configPath);
+        if (configFile.is_open())
+        {
+            configFile << out.c_str();
+            configFile.close();
+            Logger::log(Logger::LogLevel::Info, "Default config file created: " + configPath.string());
+            return true;
+        }
+        else
+        {
+            cerr << "Failed to create config file at: " << configPath << endl;
+            return false;
+        }
+    }
     try
     {
-        YAML::Node config = YAML::LoadFile(path);
+        YAML::Node config = YAML::LoadFile(configPath.string());
 
-        if (config["version"])
-        {
-            _version = config["version"].as<string>();
-        }
-
-        if (config["text_colour"])
-        {
-            _textColour = config["text_colour"].as<string>();
-        }
-
-        if (config["background_colour"])
-        {
-            _backgroundColour = config["background_colour"].as<string>();
-        }
+        if (config["version"]) _version = config["version"].as<string>();
+        if (config["text_colour"]) _textColour = config["text_colour"].as<string>();
+        if (config["background_colour"]) _backgroundColour = config["background_colour"].as<string>();
 
         if (config["aliases"])
         {
-            YAML::Node aliases = config["aliases"];
-            for (const auto& alias : aliases)
+            _aliases.clear();
+            for (const auto& alias : config["aliases"])
             {
                 _aliases[alias.first.as<string>()] = alias.second.as<string>();
             }
@@ -79,8 +121,8 @@ bool ShellConfig::load(const string& path)
 
         if (config["chains"])
         {
-            YAML::Node chains = config["chains"];
-            for (const auto& chain : chains)
+            _chains.clear();
+            for (const auto& chain : config["chains"])
             {
                 vector<string> steps;
                 for (const auto& cmd : chain.second)
@@ -90,18 +132,10 @@ bool ShellConfig::load(const string& path)
                 _chains[chain.first.as<string>()] = steps;
             }
         }
-        Logger::log(Logger::LogLevel::Debug, "Config File Loaded");
-
+        Logger::log(Logger::LogLevel::Debug, "Config file loaded: " + configPath.string());
         return true;
     }
-
-    catch (const YAML::BadFile& e) 
-    {
-        cerr << "Config file not found: " << path << ". Using default settings." << endl;
-        return false;
-    }
-    
-    catch (const YAML::Exception& e) 
+    catch (const YAML::Exception& e)
     {
         cerr << "Error loading config: " << e.what() << ". Using defaults." << endl;
         return false;

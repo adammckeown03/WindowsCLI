@@ -28,7 +28,7 @@ int main()
     Logger::header("Starting Shell Execution");
 
     ShellConfig config;
-    if (!config.load("shell_config.yaml"))
+    if (!config.load())
     {
         Logger::log(Logger::LogLevel::Warning, "Using default config (shell_config.yaml not found)");
     }

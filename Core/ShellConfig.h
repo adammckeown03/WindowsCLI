@@ -12,7 +12,7 @@ public:
     static void setInstance(ShellConfig* instance);
     static const ShellConfig& get();
 
-    bool load(const std::string& path);
+    bool load();
 
     const std::string& getVersion() const { return _version; }
     const std::string& getTextColour() const { return _textColour; }

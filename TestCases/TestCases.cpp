@@ -69,7 +69,7 @@ namespace TestCases
         Logger::header("Test Case 5: Processing Input");
 
         ShellConfig config;
-        config.load("shell_config.yaml");
+        config.load();
         ShellConfig::setInstance(&config);
 
         BuiltInManager manager;
@@ -86,7 +86,7 @@ namespace TestCases
         Logger::header("Test Case 6: Create and Run Commands");
 
         ShellConfig config;
-        config.load("shell_config.yaml");
+        config.load();
         ShellConfig::setInstance(&config);
 
         BuiltInManager manager;

@@ -12,10 +12,13 @@ ofstream Logger::_logFile;
 
 Logger::Logger()
 {
-    _logFile.open("Logs.log", ios::trunc);
+    std::filesystem::path exeDir = ShellUtils::getExecutableDirectory();
+    std::filesystem::path logPath = exeDir / "Logs.log";
+
+    _logFile.open(logPath, ios::trunc);
     if (!_logFile.is_open())
     {
-        cerr << "Error opening log file" << endl;
+        cerr << "Error opening log file at: " << logPath << endl;
     }
     else
     {

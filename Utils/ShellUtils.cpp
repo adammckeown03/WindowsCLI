@@ -6,6 +6,7 @@
 #include <string>
 #include <direct.h>
 #include <windows.h>
+#include <filesystem>
 #include <cstdlib> 
 #include <iomanip> 
 
@@ -82,6 +83,14 @@ void ShellUtils::CreateAndRunCommand(BuiltInManager& manager, const string& name
     {
         Logger::log(Logger::LogLevel::Warning, "Command not found: " + name);
     }
+}
+
+std::string ShellUtils::getExecutableDirectory()
+{
+    char buffer[MAX_PATH];
+    GetModuleFileNameA(nullptr, buffer, MAX_PATH);
+    std::filesystem::path exePath(buffer);
+    return exePath.parent_path().string();
 }
 
 void ShellUtils::getBackgroundAndTextColour()
