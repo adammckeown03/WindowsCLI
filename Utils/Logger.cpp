@@ -13,7 +13,7 @@ ofstream Logger::_logFile;
 Logger::Logger()
 {
     std::filesystem::path exeDir = ShellUtils::getExecutableDirectory();
-    std::filesystem::path logPath = exeDir / "Logs.log";
+    std::filesystem::path logPath = exeDir / "MyShell.log";
 
     _logFile.open(logPath, ios::trunc);
     if (!_logFile.is_open())

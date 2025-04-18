@@ -29,7 +29,7 @@ void ShellEngine::run()
 
     while (_isRunning)
     {
-        cout << ShellUtils::getCurrentDirectory() << " > ";
+        cout << ShellUtils::getCurrentDirectory() << "> ";
 
         getline(cin, _inputLine);
 

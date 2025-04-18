@@ -10,6 +10,8 @@
 using namespace std;
 namespace fs = std::filesystem;
 
+const string ShellConfig::_configFile = "MyShell.yaml";
+
 ShellConfig::ShellConfig() : 
     _version("1.0.0"), _textColour("A"), _backgroundColour("0")
 {
@@ -54,14 +56,14 @@ const ShellConfig& ShellConfig::get()
 bool ShellConfig::load()
 {
     fs::path exeDir = ShellUtils::getExecutableDirectory();
-    fs::path configPath = exeDir / "shell_config.yaml";
+    fs::path configPath = exeDir / ShellConfig::get().getConfigFile();
 
     if (!fs::exists(configPath))
     {
         // Use default values already in object (set in constructor)
         YAML::Emitter out;
         out << YAML::BeginMap;
-        out << YAML::Comment("Auto-generated shell_config.yaml");
+        out << YAML::Comment("Auto-generated " + ShellConfig::get().getConfigFile());
 
         out << YAML::Key << "version" << YAML::Value << _version;
         out << YAML::Key << "text_colour" << YAML::Value << _textColour;

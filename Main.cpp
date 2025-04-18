@@ -30,7 +30,7 @@ int main()
     ShellConfig config;
     if (!config.load())
     {
-        Logger::log(Logger::LogLevel::Warning, "Using default config (shell_config.yaml not found)");
+        Logger::log(Logger::LogLevel::Warning, "Using default config" + ShellConfig::get().getConfigFile() + " not found)");
     }
     ShellConfig::setInstance(&config);
 

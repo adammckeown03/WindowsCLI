@@ -1,4 +1,5 @@
 #include <iostream>
+#include <iomanip> 
 
 #include "Command.h"
 #include "HelpCommand.h"
@@ -25,8 +26,7 @@ void HelpCommand::execute(const vector<string>& args)
 
     for (const auto& [name, cmdPtr] : _builtInManager.getAllCommands())
     {
-        cout << "\nNAME\n    " << cmdPtr->getName() << endl;
-        cout << "\nDESCRIPTION\n    " << cmdPtr->getDescription() << endl;
+        cout << left << setw(21) << cmdPtr->getName() << " " << cmdPtr->getDescription() << endl;
     }
     cout << endl;
     Logger::log(Logger::LogLevel::Info, "Help Command executed");

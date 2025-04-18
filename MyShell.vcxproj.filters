@@ -180,10 +180,7 @@
     <None Include=".gitignore" />
   </ItemGroup>
   <ItemGroup>
-    <Text Include="Logs.log" />
-  </ItemGroup>
-  <ItemGroup>
-    <CopyFileToFolders Include="Core\shell_config.yaml">
+    <CopyFileToFolders Include="Core\MyShell.yaml">
       <Filter>Core\Source Files</Filter>
     </CopyFileToFolders>
   </ItemGroup>

@@ -67,16 +67,13 @@
   <ItemGroup>
     <None Include=".gitattributes" />
     <None Include=".gitignore" />
-    <CopyFileToFolders Include="Core\shell_config.yaml">
+    <CopyFileToFolders Include="Core\MyShell.yaml">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
       <FileType>Document</FileType>
     </CopyFileToFolders>
-  </ItemGroup>
-  <ItemGroup>
-    <Text Include="Logs.log" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
@@ -158,14 +155,23 @@
     <Link>
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalLibraryDirectories>$(SolutionDir)Libs;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>$(SolutionDir)Libs\$(Platform)\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalDependencies>yaml-cpp.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
     <PostBuildEvent>
-      <Command>if "$(Configuration)"=="Debug" (
-    xcopy /Y /D "$(SolutionDir)Libs\yaml-cppd.dll" "$(OutDir)"
-) else (
-    xcopy /Y /D "$(SolutionDir)Libs\yaml-cpp.dll" "$(OutDir)"
+      <Command>@echo off
+if "$(Platform)"=="x64" (
+    if "$(Configuration)"=="Debug" (
+        xcopy /Y /D "$(SolutionDir)Libs\x64\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else (
+        xcopy /Y /D "$(SolutionDir)Libs\x64\bin\yaml-cpp.dll" "$(OutDir)"
+    )
+) else if "$(Platform)"=="Win32" (
+    if "$(Configuration)"=="Debug" (
+        xcopy /Y /D "$(SolutionDir)Libs\x86\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else (
+        xcopy /Y /D "$(SolutionDir)Libs\x86\bin\yaml-cpp.dll" "$(OutDir)"
+    )
 )</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
@@ -185,14 +191,23 @@
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalLibraryDirectories>$(SolutionDir)Libs;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>$(SolutionDir)Libs\$(Platform)\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalDependencies>yaml-cpp.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
     <PostBuildEvent>
-      <Command>if "$(Configuration)"=="Debug" (
-    xcopy /Y /D "$(SolutionDir)Libs\yaml-cppd.dll" "$(OutDir)"
-) else (
-    xcopy /Y /D "$(SolutionDir)Libs\yaml-cpp.dll" "$(OutDir)"
+      <Command>@echo off
+if "$(Platform)"=="x64" (
+    if "$(Configuration)"=="Debug" (
+        xcopy /Y /D "$(SolutionDir)Libs\x64\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else (
+        xcopy /Y /D "$(SolutionDir)Libs\x64\bin\yaml-cpp.dll" "$(OutDir)"
+    )
+) else if "$(Platform)"=="Win32" (
+    if "$(Configuration)"=="Debug" (
+        xcopy /Y /D "$(SolutionDir)Libs\x86\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else (
+        xcopy /Y /D "$(SolutionDir)Libs\x86\bin\yaml-cpp.dll" "$(OutDir)"
+    )
 )</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
@@ -208,14 +223,23 @@
     <Link>
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalLibraryDirectories>$(SolutionDir)Libs;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>$(SolutionDir)Libs\$(Platform)\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalDependencies>yaml-cpp.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
     <PostBuildEvent>
-      <Command>if "$(Configuration)"=="Debug" (
-    xcopy /Y /D "$(SolutionDir)Libs\yaml-cppd.dll" "$(OutDir)"
-) else (
-    xcopy /Y /D "$(SolutionDir)Libs\yaml-cpp.dll" "$(OutDir)"
+      <Command>@echo off
+if "$(Platform)"=="x64" (
+    if "$(Configuration)"=="Debug" (
+        xcopy /Y /D "$(SolutionDir)Libs\x64\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else (
+        xcopy /Y /D "$(SolutionDir)Libs\x64\bin\yaml-cpp.dll" "$(OutDir)"
+    )
+) else if "$(Platform)"=="Win32" (
+    if "$(Configuration)"=="Debug" (
+        xcopy /Y /D "$(SolutionDir)Libs\x86\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else (
+        xcopy /Y /D "$(SolutionDir)Libs\x86\bin\yaml-cpp.dll" "$(OutDir)"
+    )
 )</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
@@ -235,14 +259,23 @@
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalLibraryDirectories>$(SolutionDir)Libs;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>$(SolutionDir)Libs\$(Platform)\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalDependencies>yaml-cpp.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
     <PostBuildEvent>
-      <Command>if "$(Configuration)"=="Debug" (
-    xcopy /Y /D "$(SolutionDir)Libs\yaml-cppd.dll" "$(OutDir)"
-) else (
-    xcopy /Y /D "$(SolutionDir)Libs\yaml-cpp.dll" "$(OutDir)"
+      <Command>@echo off
+if "$(Platform)"=="x64" (
+    if "$(Configuration)"=="Debug" (
+        xcopy /Y /D "$(SolutionDir)Libs\x64\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else (
+        xcopy /Y /D "$(SolutionDir)Libs\x64\bin\yaml-cpp.dll" "$(OutDir)"
+    )
+) else if "$(Platform)"=="Win32" (
+    if "$(Configuration)"=="Debug" (
+        xcopy /Y /D "$(SolutionDir)Libs\x86\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else (
+        xcopy /Y /D "$(SolutionDir)Libs\x86\bin\yaml-cpp.dll" "$(OutDir)"
+    )
 )</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>

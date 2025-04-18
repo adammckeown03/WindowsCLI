@@ -49,7 +49,7 @@ namespace TestCases
         Logger::header("Test Case 3: Type Command Execution");
 
         TypeCommand type;
-        type.execute({ "type", "shell_config.yaml" });
+        type.execute({ "type", ShellConfig::get().getConfigFile() });
 
         Logger::log(Logger::LogLevel::Test, "Test Case 3 Completed");
     }

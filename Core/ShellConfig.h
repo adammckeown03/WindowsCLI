@@ -11,6 +11,7 @@ public:
 
     static void setInstance(ShellConfig* instance);
     static const ShellConfig& get();
+    static const std::string& getConfigFile() { return _configFile; }
 
     bool load();
 
@@ -24,6 +25,7 @@ public:
 
 private:
     static ShellConfig* _instance;
+    static const std::string _configFile;
 
     std::string _version;
     std::string _textColour;
