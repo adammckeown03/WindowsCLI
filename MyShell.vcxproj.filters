@@ -1,0 +1,187 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Commands">
+      <UniqueIdentifier>{75215730-c7a6-4731-ac3a-2d7350df5fac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core">
+      <UniqueIdentifier>{0e3f80d7-7305-4c43-838a-55f1ff1d5df0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Manager">
+      <UniqueIdentifier>{3e0ecd94-ad82-4aaf-be9a-833770b0dd97}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Testcases">
+      <UniqueIdentifier>{a16fbf99-855b-412c-b3a2-acb3d29fe974}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utils">
+      <UniqueIdentifier>{2b85619b-8e40-493a-ae0d-4c61533cd5d3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Commands\Source Files">
+      <UniqueIdentifier>{d61793b3-ad38-4b3c-8004-02842c57cc81}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Commands\Header Files">
+      <UniqueIdentifier>{15598e68-28a1-4448-8421-8c2ea116d3db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Source Files">
+      <UniqueIdentifier>{db52f643-1757-4009-a0b8-344ff0511767}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Header Files">
+      <UniqueIdentifier>{76b622e6-a429-4c2b-8fff-1f3d98fb5714}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Manager\Source Files">
+      <UniqueIdentifier>{1411ca82-6c96-4777-aaab-b2458c1e2659}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Manager\Header Files">
+      <UniqueIdentifier>{7d8d96fd-2d0d-4536-be4d-7d549f443832}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Testcases\Source Files">
+      <UniqueIdentifier>{3fb6df93-4855-4b8b-87cf-68f6f1dfd2b1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Testcases\Header Files">
+      <UniqueIdentifier>{2945ae8b-c617-4205-a904-45b14adfaba9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utils\Source Files">
+      <UniqueIdentifier>{2c715e91-4776-4784-83fc-2c027d2e2600}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utils\Header Files">
+      <UniqueIdentifier>{1184d670-7727-4577-8c3e-118a27487ec5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Commands\CdCommand.cpp">
+      <Filter>Commands\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\ClsCommand.cpp">
+      <Filter>Commands\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\EchoCommand.cpp">
+      <Filter>Commands\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\FileCommand.cpp">
+      <Filter>Commands\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\HelpCommand.cpp">
+      <Filter>Commands\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\MoreCommand.cpp">
+      <Filter>Commands\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\PauseCommand.cpp">
+      <Filter>Commands\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\QuitCommand.cpp">
+      <Filter>Commands\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\TypeCommand.cpp">
+      <Filter>Commands\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\WhoamiCommand.cpp">
+      <Filter>Commands\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Core\CommandExecutor.cpp">
+      <Filter>Core\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Core\CommandProcessor.cpp">
+      <Filter>Core\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Core\ShellConfig.cpp">
+      <Filter>Core\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Core\ShellEngine.cpp">
+      <Filter>Core\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Manager\BuiltInManager.cpp">
+      <Filter>Manager\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Manager\HistoryManager.cpp">
+      <Filter>Manager\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Manager\IOManager.cpp">
+      <Filter>Manager\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TestCases\TestCases.cpp">
+      <Filter>Testcases\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\Logger.cpp">
+      <Filter>Utils\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\ShellUtils.cpp">
+      <Filter>Utils\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Main.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Commands\CdCommand.h">
+      <Filter>Commands\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\ClsCommand.h">
+      <Filter>Commands\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\Command.h">
+      <Filter>Commands\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\EchoCommand.h">
+      <Filter>Commands\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\FileCommand.h">
+      <Filter>Commands\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\HelpCommand.h">
+      <Filter>Commands\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\MoreCommand.h">
+      <Filter>Commands\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\PauseCommand.h">
+      <Filter>Commands\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\QuitCommand.h">
+      <Filter>Commands\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\TypeCommand.h">
+      <Filter>Commands\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\WhoamiCommand.h">
+      <Filter>Commands\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\CommandExecutor.h">
+      <Filter>Core\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\CommandProcessor.h">
+      <Filter>Core\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\ShellConfig.h">
+      <Filter>Core\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\ShellEngine.h">
+      <Filter>Core\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Manager\BuiltInManager.h">
+      <Filter>Manager\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Manager\HistoryManager.h">
+      <Filter>Manager\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Manager\IOManager.h">
+      <Filter>Manager\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TestCases\TestCases.h">
+      <Filter>Testcases\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\Logger.h">
+      <Filter>Utils\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\ShellUtils.h">
+      <Filter>Utils\Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".gitattributes" />
+    <None Include=".gitignore" />
+  </ItemGroup>
+  <ItemGroup>
+    <CopyFileToFolders Include="Core\MyShell.yaml">
+      <Filter>Core\Source Files</Filter>
+    </CopyFileToFolders>
+  </ItemGroup>
+</Project>

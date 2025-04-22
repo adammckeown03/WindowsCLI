@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Commands\CdCommand.cpp" />
+    <ClCompile Include="Commands\ClsCommand.cpp" />
+    <ClCompile Include="Commands\EchoCommand.cpp" />
+    <ClCompile Include="Commands\FileCommand.cpp" />
+    <ClCompile Include="Commands\HelpCommand.cpp" />
+    <ClCompile Include="Commands\MoreCommand.cpp" />
+    <ClCompile Include="Commands\PauseCommand.cpp" />
+    <ClCompile Include="Commands\QuitCommand.cpp" />
+    <ClCompile Include="Commands\TypeCommand.cpp" />
+    <ClCompile Include="Commands\WhoamiCommand.cpp" />
+    <ClCompile Include="Core\CommandExecutor.cpp" />
+    <ClCompile Include="Core\CommandProcessor.cpp" />
+    <ClCompile Include="Core\ShellConfig.cpp" />
+    <ClCompile Include="Core\ShellEngine.cpp" />
+    <ClCompile Include="Main.cpp" />
+    <ClCompile Include="Manager\BuiltInManager.cpp" />
+    <ClCompile Include="Manager\HistoryManager.cpp" />
+    <ClCompile Include="Manager\IOManager.cpp" />
+    <ClCompile Include="TestCases\TestCases.cpp" />
+    <ClCompile Include="Utils\Logger.cpp" />
+    <ClCompile Include="Utils\ShellUtils.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Commands\CdCommand.h" />
+    <ClInclude Include="Commands\ClsCommand.h" />
+    <ClInclude Include="Commands\Command.h" />
+    <ClInclude Include="Commands\EchoCommand.h" />
+    <ClInclude Include="Commands\FileCommand.h" />
+    <ClInclude Include="Commands\HelpCommand.h" />
+    <ClInclude Include="Commands\MoreCommand.h" />
+    <ClInclude Include="Commands\PauseCommand.h" />
+    <ClInclude Include="Commands\QuitCommand.h" />
+    <ClInclude Include="Commands\TypeCommand.h" />
+    <ClInclude Include="Commands\WhoamiCommand.h" />
+    <ClInclude Include="Core\CommandExecutor.h" />
+    <ClInclude Include="Core\CommandProcessor.h" />
+    <ClInclude Include="Core\ShellConfig.h" />
+    <ClInclude Include="Core\ShellEngine.h" />
+    <ClInclude Include="Manager\BuiltInManager.h" />
+    <ClInclude Include="Manager\HistoryManager.h" />
+    <ClInclude Include="Manager\IOManager.h" />
+    <ClInclude Include="TestCases\TestCases.h" />
+    <ClInclude Include="Utils\Logger.h" />
+    <ClInclude Include="Utils\ShellUtils.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".gitattributes" />
+    <None Include=".gitignore" />
+    <CopyFileToFolders Include="Core\MyShell.yaml">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+      <FileType>Document</FileType>
+    </CopyFileToFolders>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{74ba16d8-3ec8-47b7-94bb-7061290f524d}</ProjectGuid>
+    <RootNamespace>MyShell</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(SolutionDir)Builds\$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(SolutionDir)Builds\$(Configuration)\$(Platform)\obj\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(SolutionDir)Builds\$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(SolutionDir)Builds\$(Configuration)\$(Platform)\obj\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(SolutionDir)Builds\$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(SolutionDir)Builds\$(Configuration)\$(Platform)\obj\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(SolutionDir)Builds\$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(SolutionDir)Builds\$(Configuration)\$(Platform)\obj\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)\Commands;$(ProjectDir)\Core;$(ProjectDir)\Manager;$(ProjectDir)\Utils;$(ProjectDir)\TestCases;$(ProjectDir)\Libs;$(ProjectDir)\Libs\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(SolutionDir)Libs\$(Platform)\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <PostBuildEvent>
+      <Command>@echo off
+if "$(Platform)"=="x64" (
+    if "$(Configuration)"=="Debug" (
+        xcopy /Y /D "$(SolutionDir)Libs\x64\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else (
+        xcopy /Y /D "$(SolutionDir)Libs\x64\bin\yaml-cpp.dll" "$(OutDir)"
+    )
+) else if "$(Platform)"=="Win32" (
+    if "$(Configuration)"=="Debug" (
+        xcopy /Y /D "$(SolutionDir)Libs\x86\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else (
+        xcopy /Y /D "$(SolutionDir)Libs\x86\bin\yaml-cpp.dll" "$(OutDir)"
+    )
+)</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir)\Commands;$(ProjectDir)\Core;$(ProjectDir)\Manager;$(ProjectDir)\Utils;$(ProjectDir)\TestCases;$(ProjectDir)\Libs;$(ProjectDir)\Libs\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(SolutionDir)Libs\$(Platform)\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <PostBuildEvent>
+      <Command>@echo off
+if "$(Platform)"=="x64" (
+    if "$(Configuration)"=="Debug" (
+        xcopy /Y /D "$(SolutionDir)Libs\x64\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else (
+        xcopy /Y /D "$(SolutionDir)Libs\x64\bin\yaml-cpp.dll" "$(OutDir)"
+    )
+) else if "$(Platform)"=="Win32" (
+    if "$(Configuration)"=="Debug" (
+        xcopy /Y /D "$(SolutionDir)Libs\x86\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else (
+        xcopy /Y /D "$(SolutionDir)Libs\x86\bin\yaml-cpp.dll" "$(OutDir)"
+    )
+)</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir)\Commands;$(ProjectDir)\Core;$(ProjectDir)\Manager;$(ProjectDir)\Utils;$(ProjectDir)\TestCases;$(ProjectDir)\Libs;$(ProjectDir)\Libs\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(SolutionDir)Libs\$(Platform)\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <PostBuildEvent>
+      <Command>@echo off
+if "$(Platform)"=="x64" (
+    if "$(Configuration)"=="Debug" (
+        xcopy /Y /D "$(SolutionDir)Libs\x64\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else (
+        xcopy /Y /D "$(SolutionDir)Libs\x64\bin\yaml-cpp.dll" "$(OutDir)"
+    )
+) else if "$(Platform)"=="Win32" (
+    if "$(Configuration)"=="Debug" (
+        xcopy /Y /D "$(SolutionDir)Libs\x86\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else (
+        xcopy /Y /D "$(SolutionDir)Libs\x86\bin\yaml-cpp.dll" "$(OutDir)"
+    )
+)</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir)\Commands;$(ProjectDir)\Core;$(ProjectDir)\Manager;$(ProjectDir)\Utils;$(ProjectDir)\TestCases;$(ProjectDir)\Libs;$(ProjectDir)\Libs\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(SolutionDir)Libs\$(Platform)\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <PostBuildEvent>
+      <Command>@echo off
+if "$(Platform)"=="x64" (
+    if "$(Configuration)"=="Debug" (
+        xcopy /Y /D "$(SolutionDir)Libs\x64\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else (
+        xcopy /Y /D "$(SolutionDir)Libs\x64\bin\yaml-cpp.dll" "$(OutDir)"
+    )
+) else if "$(Platform)"=="Win32" (
+    if "$(Configuration)"=="Debug" (
+        xcopy /Y /D "$(SolutionDir)Libs\x86\bin\yaml-cppd.dll" "$(OutDir)"
+    ) else (
+        xcopy /Y /D "$(SolutionDir)Libs\x86\bin\yaml-cpp.dll" "$(OutDir)"
+    )
+)</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

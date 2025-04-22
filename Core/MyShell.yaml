@@ -1,0 +1,24 @@
+version: "1.0.0"
+
+text_colour: A
+background_colour: 0
+
+aliases:
+  clear: cls
+  q: quit
+  h: help
+  p: pause
+  e: echo
+  m: more
+  t: type
+  who: whoami
+
+chains:
+  hello:
+    - cls
+    - echo Welcome!
+    - help
+
+  bye:
+    - echo Thanks for using MyShell!
+    - quit
