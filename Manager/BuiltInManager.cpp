@@ -24,7 +24,6 @@ BuiltInManager::BuiltInManager()
     _registry["whoami"] = make_unique<WhoamiCommand>();
     _registry["type"] = make_unique<TypeCommand>();
     _registry["more"] = make_unique<MoreCommand>();
-    _registry["quit"] = make_unique<QuitCommand>();
     _registry["help"] = make_unique<HelpCommand>(*this);
 
     Logger::log(Logger::LogLevel::Debug, "Built-In Manager Created");
@@ -34,4 +33,9 @@ Command* BuiltInManager::getCommand(const string& name)
 {
     auto it = _registry.find(name);
     return (it != _registry.cend()) ? it->second.get() : nullptr;
+}
+
+void BuiltInManager::registerCommand(const std::string& name, std::unique_ptr<Command> cmd)
+{
+    _registry[name] = std::move(cmd);
 }

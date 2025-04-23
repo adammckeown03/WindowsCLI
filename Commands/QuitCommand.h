@@ -4,17 +4,19 @@
 #include <functional>
 
 class Command;
+class ShellController;
 
 class QuitCommand : public Command
 {
 public:
-    QuitCommand();
+    explicit QuitCommand(ShellController& controller);
     virtual ~QuitCommand() override;
 
     void execute(const std::vector<std::string>& args) override;
-    void setShutdownCallback(std::function<void()> callback);
 
 private:
+    ShellController& _controller;
+
     std::function<void()> _shutdownCallback;
 };
 

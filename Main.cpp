@@ -36,15 +36,7 @@ int main()
 
     BuiltInManager manager;
     CommandProcessor processor(manager);
-    ShellEngine shell(processor, config);
-
-    if (Command* cmd = manager.getCommand("quit"))
-    {
-        if (auto* quit = dynamic_cast<QuitCommand*>(cmd))
-        {
-            quit->setShutdownCallback([&shell]() { shell.requestShutdown(); });
-        }
-    }
+    ShellEngine shell(processor, config, manager);
 
     shell.run();
 

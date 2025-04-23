@@ -4,12 +4,14 @@
 #include "ShellUtils.h"
 #include "ShellConfig.h"
 #include "CommandProcessor.h"
+#include "BuiltInManager.h"
+#include "QuitCommand.h"
 #include "Logger.h"
 
 using namespace std;
 
-ShellEngine::ShellEngine(CommandProcessor& processor, ShellConfig& config) :
-    _processor(processor), _config(config)
+ShellEngine::ShellEngine(CommandProcessor& processor, ShellConfig& config, BuiltInManager& manager) :
+    _processor(processor), _config(config), _manager(manager)
 {
     Logger::log(Logger::LogLevel::Debug, "Shell Engine Created");
 }
@@ -26,6 +28,8 @@ void ShellEngine::run()
     ShellUtils::welcome();
 
     Logger::log(Logger::LogLevel::Debug, "Shell Engine main loop running");
+
+    _manager.registerCommand("quit", std::make_unique<QuitCommand>(*this));
 
     while (_isRunning)
     {

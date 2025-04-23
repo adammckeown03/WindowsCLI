@@ -60,6 +60,7 @@
     <ClInclude Include="Manager\BuiltInManager.h" />
     <ClInclude Include="Manager\HistoryManager.h" />
     <ClInclude Include="Manager\IOManager.h" />
+    <ClInclude Include="Core\ShellController.h" />
     <ClInclude Include="TestCases\TestCases.h" />
     <ClInclude Include="Utils\Logger.h" />
     <ClInclude Include="Utils\ShellUtils.h" />
